@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2026-12-10T14:39:57.991Z",
+  "updatedAt": "2026-12-11T15:29:41.323Z",
   "articles": [
-    {
-      "id": "ai-https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkt0TzVnbjRvVUk1Qm5wWXFjT084aEp6ZC00ZF9fbW9NdWNObFJwNnZYN0haejFndUdVVVdzTmpxeUhLZWl3VEVZalJSdXEtTFhFQWNGR2ZEUHNfcGs0S3FtakFxX0hXOEpLdFROSzNaLUh3ZUtHTnVTZFU3YkE0ZmR3eWZoRXNmVndHR1E0T2w5Qi1BaF9acFBaV2hXLXF1SDlPQ1ozYk1GODF6VUE?oc=5",
-      "title": "Artificial intelligence - Machine Learning, Robotics, Algorithms - Britannica",
-      "description": "Artificial intelligence - Machine Learning, Robotics, Algorithms&nbsp;&nbsp;Britannica",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkt0TzVnbjRvVUk1Qm5wWXFjT084aEp6ZC00ZF9fbW9NdWNObFJwNnZYN0haejFndUdVVVdzTmpxeUhLZWl3VEVZalJSdXEtTFhFQWNGR2ZEUHNfcGs0S3FtakFxX0hXOEpLdFROSzNaLUh3ZUtHTnVTZFU3YkE0ZmR3eWZoRXNmVndHR1E0T2w5Qi1BaF9acFBaV2hXLXF1SDlPQ1ozYk1GODF6VUE?oc=5",
-      "source": "Google News",
-      "topic": "ai",
-      "topicLabel": "AI",
-      "publishedAt": "2026-12-10T08:45:40.000Z"
-    },
-    {
-      "id": "ai-https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTnRQclNlTXRFTG5HLTNaRzNNdW1oS01xbVFlR2dSZTFpTWlBdWtsVlVyRUw5WWg3SkwzYlhZM3h3NXZVNk9ZSmV3N0R5SjhOMm5WS3dxdjdGVTJ2NmdPRFhycGJfUk93cUhRNzJuMWt5UkduZmlMcFRTZF9MeTJsQ3VVczR5Y0JhQ192dVF4YnAzVExpNjRNaEdCUWM2RVdkaTNxeU16dnZyVGdOX0lUYmVWZTRyUjV4WHQyY0pTVjVRd0htekZlNWoyYXRDZGFYVVFGeDB1WVE3WkdJU3J2OWtyemRwQkZ6Nk9XYUx0ZkJVQjhm0gH6AUFVX3lxTE4xOFlLSzVBMGp2aXhaczhfRXBZcHYzZ2RTbUp5NnRKS2RxVl81NWZwOXM1QzFiTW55ZnZWd2JfM1hqcXpqdEtHQ28yQzRWU2RHUWYzVTd3b012Q1RNbXdFWXc5NUo3cUNUT2ZJN18ydlc1Wlk4YncyOTBXZk1MV0hxVUhETXNoeTdpdmxqeEFobGNMT2hndHAyNEQtVGJzb1hfWnF2MDhBeWZfRGdLaTlXbndybktlNkpBT2RvV3daeXd1VTJld3MwdGRZc2tiSko5aHVvMlFUMURRQU9VWTBaZWdxQmZiNTEzTzR1aGxWNGVIWU0xOW0wRnc?oc=5",
-      "title": "IIT Roorkee Opens Admissions for 12th Batch of Post Graduate Certificate in Data Science, Machine Learning and Generative AI - TheWire.in",
-      "description": "IIT Roorkee Opens Admissions for 12th Batch of Post Graduate Certificate in Data Science, Machine Learning and Generative AI&nbsp;&nbsp;TheWire.in",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTnRQclNlTXRFTG5HLTNaRzNNdW1oS01xbVFlR2dSZTFpTWlBdWtsVlVyRUw5WWg3SkwzYlhZM3h3NXZVNk9ZSmV3N0R5SjhOMm5WS3dxdjdGVTJ2NmdPRFhycGJfUk93cUhRNzJuMWt5UkduZmlMcFRTZF9MeTJsQ3VVczR5Y0JhQ192dVF4YnAzVExpNjRNaEdCUWM2RVdkaTNxeU16dnZyVGdOX0lUYmVWZTRyUjV4WHQyY0pTVjVRd0htekZlNWoyYXRDZGFYVVFGeDB1WVE3WkdJU3J2OWtyemRwQkZ6Nk9XYUx0ZkJVQjhm0gH6AUFVX3lxTE4xOFlLSzVBMGp2aXhaczhfRXBZcHYzZ2RTbUp5NnRKS2RxVl81NWZwOXM1QzFiTW55ZnZWd2JfM1hqcXpqdEtHQ28yQzRWU2RHUWYzVTd3b012Q1RNbXdFWXc5NUo3cUNUT2ZJN18ydlc1Wlk4YncyOTBXZk1MV0hxVUhETXNoeTdpdmxqeEFobGNMT2hndHAyNEQtVGJzb1hfWnF2MDhBeWZfRGdLaTlXbndybktlNkpBT2RvV3daeXd1VTJld3MwdGRZc2tiSko5aHVvMlFUMURRQU9VWTBaZWdxQmZiNTEzTzR1aGxWNGVIWU0xOW0wRnc?oc=5",
-      "source": "Google News",
-      "topic": "ai",
-      "topicLabel": "AI",
-      "publishedAt": "2026-12-10T05:43:38.000Z"
-    },
-    {
-      "id": "ai-https://news.google.com/rss/articles/CBMivAFBVV95cUxNTmw0LUNQUW83aVMtTmpfS2JPUlBtUWdsTWFSVHRoT2l6dzk2MWdSRmg5Zk5BOHpSS0ExcGJBSDljUWpTSHNqY3MweFJBSEJmd3JXQkcyOWdQeDlxTTZuN2ptYnM2U0tEbzJ0V1RmUWN6akdLV2ZETmxzbDIzNWtYa2Q5OE5HRDV5bTR1Qm5UYnFDYl9nVmJjdi01blRZcW52TFIwU2pGYWFxM3Fwal90cVRYU3Q4MzZXbXMzYdIBwgFBVV95cUxNRHpQMTBpMHZ3MFRYRGU1RW1wSGx1d2prT1FYU0V6VXBoWW1LYW5NZEZSWTlpTjBsMG94UlBuZ1p3eDJreExLRTYtWFptZjkxeUZZc1NIdHRxa2tuYVJLeTN0U1NxTUdEZzg4RWoyS19yMzRYaHdIc3hONS1TRWZkck1laVR6RlZsZXp6YjhBNzgwc3gyV0RiS216NFVpc0RnY1FwVFdxYzJ6RDc5dzlreTctb05XV0xJdktIWElER3k3Zw?oc=5",
-      "title": "Who knows the basics when routine tasks are done by AI? - ETHRWorld.com",
-      "description": "Who knows the basics when routine tasks are done by AI?&nbsp;&nbsp;ETHRWorld.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTmw0LUNQUW83aVMtTmpfS2JPUlBtUWdsTWFSVHRoT2l6dzk2MWdSRmg5Zk5BOHpSS0ExcGJBSDljUWpTSHNqY3MweFJBSEJmd3JXQkcyOWdQeDlxTTZuN2ptYnM2U0tEbzJ0V1RmUWN6akdLV2ZETmxzbDIzNWtYa2Q5OE5HRDV5bTR1Qm5UYnFDYl9nVmJjdi01blRZcW52TFIwU2pGYWFxM3Fwal90cVRYU3Q4MzZXbXMzYdIBwgFBVV95cUxNRHpQMTBpMHZ3MFRYRGU1RW1wSGx1d2prT1FYU0V6VXBoWW1LYW5NZEZSWTlpTjBsMG94UlBuZ1p3eDJreExLRTYtWFptZjkxeUZZc1NIdHRxa2tuYVJLeTN0U1NxTUdEZzg4RWoyS19yMzRYaHdIc3hONS1TRWZkck1laVR6RlZsZXp6YjhBNzgwc3gyV0RiS216NFVpc0RnY1FwVFdxYzJ6RDc5dzlreTctb05XV0xJdktIWElER3k3Zw?oc=5",
-      "source": "Google News",
-      "topic": "ai",
-      "topicLabel": "AI",
-      "publishedAt": "2026-12-10T08:35:12.000Z"
-    },
-    {
-      "id": "ai-https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTDNCQmhTS0pFRC1BYTBhY2hHR1JvdDhUOEpId2hiVmxYWTFyRDVqdlJDZWhPLXRqWXRLS2ctTjBKamJKX2FZU01YRHBUUjJ5Q3NjVkRaV1d6YndxVTlBcWZXcV9DQnpyUWFWUm43ZzJTeFRURFFJUmtxRWctWkhQUUpyWmI2YXdfNUpwbC1YZmxsUWFiQWJhRFJoU0I1RTJTdGV1SWNzRHo0TV90b0NveU9IQVJKc1JyV2NTVmFSTUlST0tfWXl6Y1ozc1lKcG9hX1BJcG5fanZqXzlPU3psSkphZE5VQ2IyeXBYY9IB8gFBVV95cUxOZnllSHVGTGs1Nlkwc0tSNUt5SV9BLU80Q1hGS2FKZDB0RWhNM0MtVEF1RUdWYThadXo0MWxINklBWXlINlFsbjBKQ0hVMV9FZFVBRXc4U2JHLWlUT1dSSkw5VE5zbksxOWR6N1doM2dYQzR4UHFfTTFYalJya1ZpUVBObWRoWV94cV9MQ1J2WmVZdkFHZGJKWEdRTWpiRlRhQWNtTF9jdkZYR0pFenZKM2stRFZBckp3akVHN3VDbm5NY000d0NxRGZEZ25CVlM0U3g3MktWb1FkVnc2WXkzS2RZa2tiQUdzU21sUUozUkc1dw?oc=5",
-      "title": "TNSPARK: Inside Tamil Nadu’s draft AI curriculum, machine learning, coding, Python for Classes 9, 10 - Careers360",
-      "description": "TNSPARK: Inside Tamil Nadu’s draft AI curriculum, machine learning, coding, Python for Classes 9, 10&nbsp;&nbsp;Careers360",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTDNCQmhTS0pFRC1BYTBhY2hHR1JvdDhUOEpId2hiVmxYWTFyRDVqdlJDZWhPLXRqWXRLS2ctTjBKamJKX2FZU01YRHBUUjJ5Q3NjVkRaV1d6YndxVTlBcWZXcV9DQnpyUWFWUm43ZzJTeFRURFFJUmtxRWctWkhQUUpyWmI2YXdfNUpwbC1YZmxsUWFiQWJhRFJoU0I1RTJTdGV1SWNzRHo0TV90b0NveU9IQVJKc1JyV2NTVmFSTUlST0tfWXl6Y1ozc1lKcG9hX1BJcG5fanZqXzlPU3psSkphZE5VQ2IyeXBYY9IB8gFBVV95cUxOZnllSHVGTGs1Nlkwc0tSNUt5SV9BLU80Q1hGS2FKZDB0RWhNM0MtVEF1RUdWYThadXo0MWxINklBWXlINlFsbjBKQ0hVMV9FZFVBRXc4U2JHLWlUT1dSSkw5VE5zbksxOWR6N1doM2dYQzR4UHFfTTFYalJya1ZpUVBObWRoWV94cV9MQ1J2WmVZdkFHZGJKWEdRTWpiRlRhQWNtTF9jdkZYR0pFenZKM2stRFZBckp3akVHN3VDbm5NY000d0NxRGZEZ25CVlM0U3g3MktWb1FkVnc2WXkzS2RZa2tiQUdzU21sUUozUkc1dw?oc=5",
-      "source": "Google News",
-      "topic": "ai",
-      "topicLabel": "AI",
-      "publishedAt": "2026-12-10T10:36:52.000Z"
-    },
     {
       "id": "ai-https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfejQtdEJiS1ZKR1Npc2l6U19tQ1pOWWN1cVlKNDZ2X3Y3WjVWajhZWWw0bWRWbFBLWFpqVlowSWRyR3N0S2xlZGJPNjdGQ3o4RmxsTWJxZXZPMWY5dndwc1Vn?oc=5",
       "title": "Geoffrey Hinton - Britannica",
@@ -49,197 +9,237 @@
       "source": "Google News",
       "topic": "ai",
       "topicLabel": "AI",
-      "publishedAt": "2026-12-10T08:45:40.000Z"
+      "publishedAt": "2026-12-11T08:55:12.000Z"
     },
     {
-      "id": "ai-https://news.google.com/rss/articles/CBMigwFBVV95cUxQZjdncGppUVFMVHdnLVFELTZyYnl4NDQwVGF6U1VxVjFQSTdJZUpRV0twckNjR01DQm9QeHhXRjY0Q0pBUUFUV01GYkplVzBPSlBobDN2bnVKNHZXN2RXb0c2ZFBqNnJYSGNSTUhvWUhlMkdjdFFXc1pkdGpwRXgySW5vaw?oc=5",
-      "title": "Rahul Kapil Appointed Chief AI Officer at Newgen Software - hrtoday.in",
-      "description": "Rahul Kapil Appointed Chief AI Officer at Newgen Software&nbsp;&nbsp;hrtoday.in",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZjdncGppUVFMVHdnLVFELTZyYnl4NDQwVGF6U1VxVjFQSTdJZUpRV0twckNjR01DQm9QeHhXRjY0Q0pBUUFUV01GYkplVzBPSlBobDN2bnVKNHZXN2RXb0c2ZFBqNnJYSGNSTUhvWUhlMkdjdFFXc1pkdGpwRXgySW5vaw?oc=5",
+      "id": "ai-https://news.google.com/rss/articles/CBMiX0FVX3lxTE52ZDJlTmsyWnlPVWVtRXlSMlYzNEdiVGxjMkpuSENxZ3lLX3lMTUZKZHdyT3lvUzRtR21QQThmRmk3NFduazdNaEIydFRsNno5S0ZScllaTVhRa2cxamg4?oc=5",
+      "title": "Explainability could matter differently in congenital hearts: a narrative review of explainable artificial intelligence across the CHD care pathway - Nature",
+      "description": "Explainability could matter differently in congenital hearts: a narrative review of explainable artificial intelligence across the CHD care pathway&nbsp;&nbsp;Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52ZDJlTmsyWnlPVWVtRXlSMlYzNEdiVGxjMkpuSENxZ3lLX3lMTUZKZHdyT3lvUzRtR21QQThmRmk3NFduazdNaEIydFRsNno5S0ZScllaTVhRa2cxamg4?oc=5",
       "source": "Google News",
       "topic": "ai",
       "topicLabel": "AI",
-      "publishedAt": "2026-12-10T13:53:08.000Z"
+      "publishedAt": "2026-12-11T06:10:46.000Z"
     },
     {
-      "id": "ai-https://news.google.com/rss/articles/CBMiW0FVX3lxTFBreVBmd2plTkRqcmVCOFRWLThneW0yT1BoYm44cndVQm5Xc1lqSnhkZGU2X2hHX0hWREd0bm9BU3hWN3MzbG5KZnRuQUt2OGNfT2RDNUlFN25vdFE?oc=5",
-      "title": "Sans AI font designed to read as \"complete nonsense\" for machine learning - Dezeen",
-      "description": "Sans AI font designed to read as \"complete nonsense\" for machine learning&nbsp;&nbsp;Dezeen",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBreVBmd2plTkRqcmVCOFRWLThneW0yT1BoYm44cndVQm5Xc1lqSnhkZGU2X2hHX0hWREd0bm9BU3hWN3MzbG5KZnRuQUt2OGNfT2RDNUlFN25vdFE?oc=5",
+      "id": "ai-https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1RRN2ZLUlZrSDN2RDluUDlaLTQ0UzN6YTJ6V3B0RElVeVdOSXJocFV4a3U3WTZKUGFBWGozNXc0NW1obTRzRkF5Q052TUVsNkc1XzR4dGhNTVZsVU53R05zRjRraFNldmtRQ19Dd0RwSzBIaXNtZUQ0U19uZFFkcUdubW9vXzNWdk92aUpMWXY3WHZIVHlIdVVwdzdITndXWnpLMmNEemNMeXPSAbgBQVVfeXFMUFNPdWcxNk1QX0t5N2dOVHFiUVJNQjczN1NFdHpWaF9fdGlMdkJUU0VvX3NfOHBBRjJoZ1dQWVFjRGtqaHQ4cDBrMGRHcmg5QzMwZ1hTYktqWDdHZGdjdW5OTzJtNHVsNnZVQ0NrZnZkYWgwZTB5TVVtX1F5YUMxMDZ6NVR1cGlRcDlFQzJVNkRicUprT08zWlNXTFBoVGdBZkRLd1JLbDR4TkRIRTVfbTh6M05XVjlNaA?oc=5",
+      "title": "AI hiring picks up pace, Hyderabad emerges as top metro for job growth - The Pioneer",
+      "description": "AI hiring picks up pace, Hyderabad emerges as top metro for job growth&nbsp;&nbsp;The Pioneer",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1RRN2ZLUlZrSDN2RDluUDlaLTQ0UzN6YTJ6V3B0RElVeVdOSXJocFV4a3U3WTZKUGFBWGozNXc0NW1obTRzRkF5Q052TUVsNkc1XzR4dGhNTVZsVU53R05zRjRraFNldmtRQ19Dd0RwSzBIaXNtZUQ0U19uZFFkcUdubW9vXzNWdk92aUpMWXY3WHZIVHlIdVVwdzdITndXWnpLMmNEemNMeXPSAbgBQVVfeXFMUFNPdWcxNk1QX0t5N2dOVHFiUVJNQjczN1NFdHpWaF9fdGlMdkJUU0VvX3NfOHBBRjJoZ1dQWVFjRGtqaHQ4cDBrMGRHcmg5QzMwZ1hTYktqWDdHZGdjdW5OTzJtNHVsNnZVQ0NrZnZkYWgwZTB5TVVtX1F5YUMxMDZ6NVR1cGlRcDlFQzJVNkRicUprT08zWlNXTFBoVGdBZkRLd1JLbDR4TkRIRTVfbTh6M05XVjlNaA?oc=5",
       "source": "Google News",
       "topic": "ai",
       "topicLabel": "AI",
-      "publishedAt": "2026-12-10T06:00:00.000Z"
+      "publishedAt": "2026-12-11T13:47:59.000Z"
     },
     {
-      "id": "ai-https://news.google.com/rss/articles/CBMikAFBVV95cUxQRUpGWWpJWDlVdUVsdV8yS3FnZ242R3Vwb0pBQ0x3dlNRLTgtWFppYUpQelpzX1I1X1Y2S0ZNQm0zMXMxSXJEeU5vek5vdEV6YUVzclItdHQxOC1sWVZHQUNOeklRbEJmMHNad01iTmRTZGd3V2VRQUxKLU1yUWJpTkMyR3JHSmVmazhBY1lBd3c?oc=5",
-      "title": "Artificial Intelligence focus in STEM education - Frontiers",
-      "description": "Artificial Intelligence focus in STEM education&nbsp;&nbsp;Frontiers",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRUpGWWpJWDlVdUVsdV8yS3FnZ242R3Vwb0pBQ0x3dlNRLTgtWFppYUpQelpzX1I1X1Y2S0ZNQm0zMXMxSXJEeU5vek5vdEV6YUVzclItdHQxOC1sWVZHQUNOeklRbEJmMHNad01iTmRTZGd3V2VRQUxKLU1yUWJpTkMyR3JHSmVmazhBY1lBd3c?oc=5",
+      "id": "ai-https://news.google.com/rss/articles/CBMi9AFBVV95cUxPekV0MjB2RXFlaU45Nk9jSFA5bEgzSGVpbG91dlRubTF1WVRQYkNZTFo0UnNLcElubkhXVzdUZXZYaFpmekpIWHlwa3JPUHljRGpvTUs1NTNwN2I5YTgtT0dYMmN4MGlJSlFWN3Q2ekE4YjZHQ1l1TFNGeEI2Wml5Slk1OUVpQ1RNdjBFZ1NZZGhGQjVuOXgxb0xHLU9GYmhaQkdpaXFsTmJXd3I1ODh0UlU0NXcxeExPZy1BclBDQndGMnFmWE9HcFlsZWVYVGhFcVd2a2ZYNVVWNl9Pb280NHFUR2lraWoxRWF3T25UVXF4MTNH0gH0AUFVX3lxTE96RXQyMHZFcWVpTjk2T2NIUDlsSDNIZWlsb3V2VG5tMXVZVFBiQ1lMWjRSc0twSW5uSFdXN1RldlhoWmZ6SkhYeXBrck9QeWNEam9NSzU1M3A3YjlhOC1PR1gyY3gwaUlKUVY3dDZ6QThiNkdDWXVMU0Z4QjZaaXlKWTU5RWlDVE12MEVnU1lkaEZCNW45eDFvTEctT0ZiaFpCR2lpcWxOYld3cjU4OHRSVTQ1dzF4TE9nLUFyUENCd0YycWZYT0dwWWxlZVhUaEVxV3ZrZlg1VVY2X09vbzQ0cVRHaWtpajFFYXdPblRVcXgxM0c?oc=5",
+      "title": "AI in 2026: How open-weight challenged dominance of proprietary models - Business Standard",
+      "description": "AI in 2026: How open-weight challenged dominance of proprietary models&nbsp;&nbsp;Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPekV0MjB2RXFlaU45Nk9jSFA5bEgzSGVpbG91dlRubTF1WVRQYkNZTFo0UnNLcElubkhXVzdUZXZYaFpmekpIWHlwa3JPUHljRGpvTUs1NTNwN2I5YTgtT0dYMmN4MGlJSlFWN3Q2ekE4YjZHQ1l1TFNGeEI2Wml5Slk1OUVpQ1RNdjBFZ1NZZGhGQjVuOXgxb0xHLU9GYmhaQkdpaXFsTmJXd3I1ODh0UlU0NXcxeExPZy1BclBDQndGMnFmWE9HcFlsZWVYVGhFcVd2a2ZYNVVWNl9Pb280NHFUR2lraWoxRWF3T25UVXF4MTNH0gH0AUFVX3lxTE96RXQyMHZFcWVpTjk2T2NIUDlsSDNIZWlsb3V2VG5tMXVZVFBiQ1lMWjRSc0twSW5uSFdXN1RldlhoWmZ6SkhYeXBrck9QeWNEam9NSzU1M3A3YjlhOC1PR1gyY3gwaUlKUVY3dDZ6QThiNkdDWXVMU0Z4QjZaaXlKWTU5RWlDVE12MEVnU1lkaEZCNW45eDFvTEctT0ZiaFpCR2lpcWxOYld3cjU4OHRSVTQ1dzF4TE9nLUFyUENCd0YycWZYT0dwWWxlZVhUaEVxV3ZrZlg1VVY2X09vbzQ0cVRHaWtpajFFYXdPblRVcXgxM0c?oc=5",
       "source": "Google News",
       "topic": "ai",
       "topicLabel": "AI",
-      "publishedAt": "2026-12-09T23:02:39.000Z"
+      "publishedAt": "2026-12-11T11:24:34.000Z"
     },
     {
-      "id": "tech-https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "description": "Article URL: https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/\nComments URL: https://news.ycombinator.com/item?id=50838361\nPoints: 7\n# Comments: 0",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "id": "ai-https://news.google.com/rss/articles/CBMingFBVV95cUxPejZNaFV3T05LbHp1enhBSHVlOHdoT1pHWm9POFh4T0l0SE1iUzhQTThrbk1yekpBSU1oZm14SVlEeWk5eHlaQ1FMN1JrdWttX0Fyd0JVS2xYNmZOb2VBb3JPbWFoTldIRk54VEg3U1N4X3JMR0FsaHJZS1ZtR05vXzNmR1FIYVd5OHo2TzExMmEtQTltSlg0Ui1aTThuUQ?oc=5",
+      "title": "UC researcher uses AI to uncover hidden communities in social networks - University of Cincinnati",
+      "description": "UC researcher uses AI to uncover hidden communities in social networks&nbsp;&nbsp;University of Cincinnati",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPejZNaFV3T05LbHp1enhBSHVlOHdoT1pHWm9POFh4T0l0SE1iUzhQTThrbk1yekpBSU1oZm14SVlEeWk5eHlaQ1FMN1JrdWttX0Fyd0JVS2xYNmZOb2VBb3JPbWFoTldIRk54VEg3U1N4X3JMR0FsaHJZS1ZtR05vXzNmR1FIYVd5OHo2TzExMmEtQTltSlg0Ui1aTThuUQ?oc=5",
+      "source": "Google News",
+      "topic": "ai",
+      "topicLabel": "AI",
+      "publishedAt": "2026-12-11T11:08:48.000Z"
+    },
+    {
+      "id": "ai-https://news.google.com/rss/articles/CBMitgFBVV95cUxPR05vQXVpWW1oX0FsUnFVdnBza01DNnJ4Ykp1ZmpHTkZiZnVVbV9uR25XaGU0Z1lCZk9jZ3drc2VBSG56NFI4cDJzanFaVWk0MmRYUlhLRHdpQ043RnJEYmp2emV2WjYwWThtempESW8xUXo2YWxLdFhGem41TVZvTVVRaHZadXVGQ2pyTEp2Wjh5eHJqZWx6TGtzVFFNV0x6RnJsMWpnTEphcGptTnI4MDUzMnAyQQ?oc=5",
+      "title": "Can Artificial Intelligence Teach Reading? At Alpha School, Answer Could Be Yes - The 74 Million",
+      "description": "Can Artificial Intelligence Teach Reading? At Alpha School, Answer Could Be Yes&nbsp;&nbsp;The 74 Million",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR05vQXVpWW1oX0FsUnFVdnBza01DNnJ4Ykp1ZmpHTkZiZnVVbV9uR25XaGU0Z1lCZk9jZ3drc2VBSG56NFI4cDJzanFaVWk0MmRYUlhLRHdpQ043RnJEYmp2emV2WjYwWThtempESW8xUXo2YWxLdFhGem41TVZvTVVRaHZadXVGQ2pyTEp2Wjh5eHJqZWx6TGtzVFFNV0x6RnJsMWpnTEphcGptTnI4MDUzMnAyQQ?oc=5",
+      "source": "Google News",
+      "topic": "ai",
+      "topicLabel": "AI",
+      "publishedAt": "2026-12-11T11:30:00.000Z"
+    },
+    {
+      "id": "ai-https://news.google.com/rss/articles/CBMiswFBVV95cUxNbm1Ha0FsNzRraHFfV0lWcGRQdndFQkRYOWxkbWxQT29MNTdULWpueUdnaVdxMjMtS2ZXRkJlU3RPS09HS2g4dEVnVGlURTc1a1ptQnFtZ3pMbEZ3d0RsTm5nZWJUUjJ4UTBxWWdIY3Ryc1gxeS1BVVVRM2tpel9GRWtmcFZxNEQwelctOFdQMzlQZGRZTDNTTjd0MlhFZElOdjFhWlgySWhZeWk5eGpCM254aw?oc=5",
+      "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer - Amazon Web Services (AWS)",
+      "description": "Accelerate data preparation with the Amazon SageMaker AI optimizer&nbsp;&nbsp;Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbm1Ha0FsNzRraHFfV0lWcGRQdndFQkRYOWxkbWxQT29MNTdULWpueUdnaVdxMjMtS2ZXRkJlU3RPS09HS2g4dEVnVGlURTc1a1ptQnFtZ3pMbEZ3d0RsTm5nZWJUUjJ4UTBxWWdIY3Ryc1gxeS1BVVVRM2tpel9GRWtmcFZxNEQwelctOFdQMzlQZGRZTDNTTjd0MlhFZElOdjFhWlgySWhZeWk5eGpCM254aw?oc=5",
+      "source": "Google News",
+      "topic": "ai",
+      "topicLabel": "AI",
+      "publishedAt": "2026-12-10T17:09:29.000Z"
+    },
+    {
+      "id": "ai-https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNVhQdDVyTUdVYzJWRVQ1YlAtbXZpbHoxRW9UcW0zWjFCOGVfckU3bGFra1YyRnFJOW5xbzZKM1dld3FhdDF4bjB6b2VqTGc4RUFmVDNaaXI5cndXZHFQdzIyN0dPQXBnNFFzWi1DSlR3Y0hXMVp3c0hyYktzbkxlUEs2NmZ1dEZTMDl4ZTZldkpMclRFcW95WVlfMS1Sb2xjam5UbUhZLWtTX0UxeTFmVXZCdDZ1M3FNRUt1aGJxZkdHM2F6dGp4cV9UaENJWThXSTNZTzdROXpJZEE1ZkR5a1FmOHo2UWhrNGw40gHwAUFVX3lxTE9vQWtZSTZzcC15Y0tnX3NEYWxwdGxfQWRsckl5Y001QnlVcUFsSWU4NVU1RXBUbkczN3FNUV9vSUxpaGlQUXVMMG44LWhxcUNYRGtWOHhjRWRjWDh1dzZjNTczaHRQXzZNdmpWTE0wVEFURkpOWXVuZGtsd3V6Q25sU2JXY0hjVnU4Wm5TZS1wd0pZM1c0bEg2YzVFQW5JaGxCakd6TlY3WWlqSGRXMkZKc2hBM0piNEx4YXl6U2hjUFZYX1diNzVsSGZnVDY5T2l0Y1BicEktRG9jTmUxaHd1b083WmVmU2RUNDdoZlBWag?oc=5",
+      "title": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market - Deccan Chronicle",
+      "description": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market&nbsp;&nbsp;Deccan Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNVhQdDVyTUdVYzJWRVQ1YlAtbXZpbHoxRW9UcW0zWjFCOGVfckU3bGFra1YyRnFJOW5xbzZKM1dld3FhdDF4bjB6b2VqTGc4RUFmVDNaaXI5cndXZHFQdzIyN0dPQXBnNFFzWi1DSlR3Y0hXMVp3c0hyYktzbkxlUEs2NmZ1dEZTMDl4ZTZldkpMclRFcW95WVlfMS1Sb2xjam5UbUhZLWtTX0UxeTFmVXZCdDZ1M3FNRUt1aGJxZkdHM2F6dGp4cV9UaENJWThXSTNZTzdROXpJZEE1ZkR5a1FmOHo2UWhrNGw40gHwAUFVX3lxTE9vQWtZSTZzcC15Y0tnX3NEYWxwdGxfQWRsckl5Y001QnlVcUFsSWU4NVU1RXBUbkczN3FNUV9vSUxpaGlQUXVMMG44LWhxcUNYRGtWOHhjRWRjWDh1dzZjNTczaHRQXzZNdmpWTE0wVEFURkpOWXVuZGtsd3V6Q25sU2JXY0hjVnU4Wm5TZS1wd0pZM1c0bEg2YzVFQW5JaGxCakd6TlY3WWlqSGRXMkZKc2hBM0piNEx4YXl6U2hjUFZYX1diNzVsSGZnVDY5T2l0Y1BicEktRG9jTmUxaHd1b083WmVmU2RUNDdoZlBWag?oc=5",
+      "source": "Google News",
+      "topic": "ai",
+      "topicLabel": "AI",
+      "publishedAt": "2026-12-11T06:54:20.000Z"
+    },
+    {
+      "id": "tech-https://earendil.com/posts/radius/",
+      "title": "Radius",
+      "description": "Article URL: https://earendil.com/posts/radius/\nComments URL: https://news.ycombinator.com/item?id=50853931\nPoints: 12\n# Comments: 3",
+      "url": "https://earendil.com/posts/radius/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-10T14:04:16.000Z"
+      "publishedAt": "2026-12-11T14:57:28.000Z"
     },
     {
-      "id": "tech-https://github.com/QwenLM/Qwen-SVG",
-      "title": "Qwen-SVG",
-      "description": "Article URL: https://github.com/QwenLM/Qwen-SVG\nComments URL: https://news.ycombinator.com/item?id=50837516\nPoints: 144\n# Comments: 29",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "id": "tech-https://twitter.com/GergelyOrosz/status/2131369752366821563",
+      "title": "HashiCorp hasn't updated about the breach since 44 hours",
+      "description": "Article URL: https://twitter.com/GergelyOrosz/status/2131369752366821563\nComments URL: https://news.ycombinator.com/item?id=50852885\nPoints: 54\n# Comments: 12",
+      "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-10T12:50:21.000Z"
+      "publishedAt": "2026-12-11T13:44:03.000Z"
     },
     {
-      "id": "tech-https://wassimulator.com/blog/programming-vehicles-in-games",
-      "title": "Programming Vehicles in Games",
-      "description": "Article URL: https://wassimulator.com/blog/programming-vehicles-in-games\nComments URL: https://news.ycombinator.com/item?id=50837498\nPoints: 47\n# Comments: 6",
-      "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+      "id": "tech-https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+      "description": "Article URL: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants\nComments URL: https://news.ycombinator.com/item?id=50852005\nPoints: 991\n# Comments: 412",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-10T12:48:51.000Z"
+      "publishedAt": "2026-12-11T12:28:05.000Z"
     },
     {
-      "id": "tech-https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
-      "title": "Unpatched Critical Vulnerabilities in Orjson",
-      "description": "Article URL: https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/\nComments URL: https://news.ycombinator.com/item?id=50837317\nPoints: 22\n# Comments: 2",
-      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "id": "tech-https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "description": "Article URL: https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/\nComments URL: https://news.ycombinator.com/item?id=50851912\nPoints: 253\n# Comments: 97",
+      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-10T12:32:16.000Z"
+      "publishedAt": "2026-12-11T12:16:48.000Z"
     },
     {
-      "id": "tech-https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "description": "Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/\nComments URL: https://news.ycombinator.com/item?id=50837118\nPoints: 1031\n# Comments: 194",
-      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "id": "tech-https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
+      "title": "Don McLean has died",
+      "description": "Article URL: https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/\nComments URL: https://news.ycombinator.com/item?id=50850750\nPoints: 182\n# Comments: 89",
+      "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-10T12:11:35.000Z"
+      "publishedAt": "2026-12-11T09:42:28.000Z"
     },
     {
-      "id": "tech-https://maccus.fr/en/theta-danish-social-network/",
-      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-      "description": "Article URL: https://maccus.fr/en/theta-danish-social-network/\nComments URL: https://news.ycombinator.com/item?id=50836606\nPoints: 369\n# Comments: 175",
-      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "id": "tech-https://www.anthropic.com/news/risk-report-updates",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "description": "Article URL: https://www.anthropic.com/news/risk-report-updates\nComments URL: https://news.ycombinator.com/item?id=50850547\nPoints: 104\n# Comments: 84",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-10T11:14:54.000Z"
+      "publishedAt": "2026-12-11T09:13:04.000Z"
     },
     {
-      "id": "tech-https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "description": "Article URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/\nComments URL: https://news.ycombinator.com/item?id=50836021\nPoints: 560\n# Comments: 325",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "id": "tech-https://openface.co/",
+      "title": "OpenFace – a permanent archive for open-source AI models",
+      "description": "Article URL: https://openface.co/\nComments URL: https://news.ycombinator.com/item?id=50850418\nPoints: 219\n# Comments: 58",
+      "url": "https://openface.co/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-10T10:10:33.000Z"
+      "publishedAt": "2026-12-11T08:57:01.000Z"
     },
     {
-      "id": "tech-https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
-      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
-      "description": "Article URL: https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x\nComments URL: https://news.ycombinator.com/item?id=50835970\nPoints: 49\n# Comments: 12",
-      "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+      "id": "tech-https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "description": "Article URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/\nComments URL: https://news.ycombinator.com/item?id=50850084\nPoints: 247\n# Comments: 80",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-10T10:04:07.000Z"
+      "publishedAt": "2026-12-11T08:17:03.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rb1NqVjJZMDJoYTg4akRnaWFUVllwaDJUc3JjQmlkX3dlblo5dXQ0emJYSnRmOVhXRGdUSC1TREdLQmJSc3ZuSl9Sdw?oc=5",
-      "title": "Drishti IAS State PCS Current Affairs for PCS Exam Preparation - Drishti IAS",
-      "description": "Drishti IAS State PCS Current Affairs for PCS Exam Preparation&nbsp;&nbsp;Drishti IAS",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rb1NqVjJZMDJoYTg4akRnaWFUVllwaDJUc3JjQmlkX3dlblo5dXQ0emJYSnRmOVhXRGdUSC1TREdLQmJSc3ZuSl9Sdw?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRWxOODdveVo1NVJkSU1lN0RlaWtIdzg5Yzk1b3dnb0pFOXNFMGpYZ3pyNlhXQzhiajRtdXBCZzJhdlpYbVBLMXFwX3FDdWV5QUFZV1FuNEFlQjRyUUVDVkRjdlRDWXZ5dmR2TGhEN3AwQk1neUd2RHI0eG94cjdGTFc4UXU4eGlFY3F3?oc=5",
+      "title": "UPSC Prelims Current Affairs for 11 December 2026 - Vajiram & Ravi",
+      "description": "UPSC Prelims Current Affairs for 11 December 2026&nbsp;&nbsp;Vajiram & Ravi",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRWxOODdveVo1NVJkSU1lN0RlaWtIdzg5Yzk1b3dnb0pFOXNFMGpYZ3pyNlhXQzhiajRtdXBCZzJhdlpYbVBLMXFwX3FDdWV5QUFZV1FuNEFlQjRyUUVDVkRjdlRDWXZ5dmR2TGhEN3AwQk1neUd2RHI0eG94cjdGTFc4UXU4eGlFY3F3?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-10T11:40:04.000Z"
+      "publishedAt": "2026-12-11T07:50:53.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMidEFVX3lxTE5meEdIemt4dC1zOUpnQ1Z0TDRWNXl0S2dxRFpOZ3YyQXZYYWRMVzFjeU5yOXZYSEZRcm9HSXhvN2xqd0QwUk5icG1LSi1qS1pYX2Q0UklFOE1QeVd1QmY2TVZ6elRaZ3ZMU05qbDVVeU9HYURx?oc=5",
-      "title": "Current Affairs for 10 December 2026 - Sanskriti IAS",
-      "description": "Current Affairs for 10 December 2026&nbsp;&nbsp;Sanskriti IAS",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5meEdIemt4dC1zOUpnQ1Z0TDRWNXl0S2dxRFpOZ3YyQXZYYWRMVzFjeU5yOXZYSEZRcm9HSXhvN2xqd0QwUk5icG1LSi1qS1pYX2Q0UklFOE1QeVd1QmY2TVZ6elRaZ3ZMU05qbDVVeU9HYURx?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMixgFBVV95cUxNOXJVenBiakxwdzA4YkQ4LWpQclB3WFBpbGtYWUxTUFFCblEwU29oX29aZWlKd21uQ1FnYXp6S3Q1VFlHQm9fbmNQQzRmaFBZWjJUUHZLMDdRWGNUcGZDMFFXWndhbldhUnNkdDk1TU01WVpxN0stQUhOTXh6dTNZYnJ4ajRGdlM2SHRqbF9RSW1GQXJzYzVESDRCc3BEbHRCZTAtbUdFSkZkSWxHZTc0SmxNdV9USGlVWE1DU1B5RDN2aDd2TnfSAcYBQVVfeXFMTTlyVXpwYmpMcHcwOGJEOC1qUHJQd1hQaWxrWFlMU1BRQm5RMFNvaF9vWmVpSndtbkNRZ2F6ekt0NVRZR0JvX25jUEM0ZmhQWVoyVFB2SzA3UVhjVHBmQzBRV1p3YW5XYVJzZHQ5NU1NNVlacTdLLUFITk14enUzWWJyeGo0RnZTNkh0amxfUUltRkFyc2M1REg0QnNwRGx0QmUwLW1HRUpGZElsR2U3NEpsTXVfVEhpVVhNQ1NQeUQzdmg3dk53?oc=5",
+      "title": "UPSC Key: SIM Binding, High Seas Treaty and US Fed Tapering - The Indian Express",
+      "description": "UPSC Key: SIM Binding, High Seas Treaty and US Fed Tapering&nbsp;&nbsp;The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOXJVenBiakxwdzA4YkQ4LWpQclB3WFBpbGtYWUxTUFFCblEwU29oX29aZWlKd21uQ1FnYXp6S3Q1VFlHQm9fbmNQQzRmaFBZWjJUUHZLMDdRWGNUcGZDMFFXWndhbldhUnNkdDk1TU01WVpxN0stQUhOTXh6dTNZYnJ4ajRGdlM2SHRqbF9RSW1GQXJzYzVESDRCc3BEbHRCZTAtbUdFSkZkSWxHZTc0SmxNdV9USGlVWE1DU1B5RDN2aDd2TnfSAcYBQVVfeXFMTTlyVXpwYmpMcHcwOGJEOC1qUHJQd1hQaWxrWFlMU1BRQm5RMFNvaF9vWmVpSndtbkNRZ2F6ekt0NVRZR0JvX25jUEM0ZmhQWVoyVFB2SzA3UVhjVHBmQzBRV1p3YW5XYVJzZHQ5NU1NNVlacTdLLUFITk14enUzWWJyeGo0RnZTNkh0amxfUUltRkFyc2M1REg0QnNwRGx0QmUwLW1HRUpGZElsR2U3NEpsTXVfVEhpVVhNQ1NQeUQzdmg3dk53?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-10T12:03:09.000Z"
+      "publishedAt": "2026-12-11T13:54:45.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUzlyTVFqbzF0WmMzTGVMUTZadzdfeVAxSVdXRERJX2h3NFNiOFJBOE1VSm5JV2F1bnJUMzh5SlJNTmZCbHJaLVRVQnhlRTRwRGZ3Ny1ZMmFLclJjUnF4SmR6ZWhQRVZjU2hJaGRqbVR4cGJiZ0tFVmczVWJBOVBqcjlWNzJhcW1HbF9ENEJ2UTQ0Z3ozeUtQMmswQ0pya1Z0SzBDRkJXRG44UGZ2NHZ0OVZpRUNic3RSLWlJM1liTE5mRjhIVVQtQkhwS3B1WFVrclk1ZU9tWXF6c0pWdGNRTFdtUEVBWWM?oc=5",
-      "title": "School assembly news headlines today- December 11 : Top national, sports and world news curated for you - India Today",
-      "description": "School assembly news headlines today- December 11 : Top national, sports and world news curated for you&nbsp;&nbsp;India Today",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUzlyTVFqbzF0WmMzTGVMUTZadzdfeVAxSVdXRERJX2h3NFNiOFJBOE1VSm5JV2F1bnJUMzh5SlJNTmZCbHJaLVRVQnhlRTRwRGZ3Ny1ZMmFLclJjUnF4SmR6ZWhQRVZjU2hJaGRqbVR4cGJiZ0tFVmczVWJBOVBqcjlWNzJhcW1HbF9ENEJ2UTQ0Z3ozeUtQMmswQ0pya1Z0SzBDRkJXRG44UGZ2NHZ0OVZpRUNic3RSLWlJM1liTE5mRjhIVVQtQkhwS3B1WFVrclk1ZU9tWXF6c0pWdGNRTFdtUEVBWWM?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeHhQYnlCS24tV3RTTHpyVV9LTWUtSldMZy1ib3d0SFpXS2hYcHR0eno3d2VFa0d1VVl4dnVlS2dVQ0VJLUZCRGZJZ2ctWjlXNDZHVUlSWjduWElvaklaRHEtcUQydExIdlFzeUJFMmlZOWdWMTZYa2M0R19TMVJfbk9obHNFOU02c3c3NzhJcFk0YWROVzNDQXF3T0xZM3VqM3dNM1BkQU9ZZkQ1UzhpbWMyQ3VYUjQySlhmMzJ3bVN3MUd0Vl96UXEyUFdoWjR0UVBuWnJzbmRXNDh5ZmJXWFdTdzJkVzA?oc=5",
+      "title": "School assembly news headlines today- December 12: Top national, sports and world news curated for you - India Today",
+      "description": "School assembly news headlines today- December 12: Top national, sports and world news curated for you&nbsp;&nbsp;India Today",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeHhQYnlCS24tV3RTTHpyVV9LTWUtSldMZy1ib3d0SFpXS2hYcHR0eno3d2VFa0d1VVl4dnVlS2dVQ0VJLUZCRGZJZ2ctWjlXNDZHVUlSWjduWElvaklaRHEtcUQydExIdlFzeUJFMmlZOWdWMTZYa2M0R19TMVJfbk9obHNFOU02c3c3NzhJcFk0YWROVzNDQXF3T0xZM3VqM3dNM1BkQU9ZZkQ1UzhpbWMyQ3VYUjQySlhmMzJ3bVN3MUd0Vl96UXEyUFdoWjR0UVBuWnJzbmRXNDh5ZmJXWFdTdzJkVzA?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-10T12:44:30.000Z"
+      "publishedAt": "2026-12-11T12:11:52.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMibkFVX3lxTE03bmp2bjdHSlRwVTlWdGZpeExsZGExTndXcWxIZ3VjSkVUbWtIcXRjbU1UU210MDV0b2tfdmIzOE9wM0kxNHJweWE4Y1RZVm9wTEJScS15Z3M0dVg2eUhqYVBzRmJMcHhQYWtXNmJn?oc=5",
-      "title": "Doordarshan Plans 25 Overseas Bureaus - GK Today",
-      "description": "Doordarshan Plans 25 Overseas Bureaus&nbsp;&nbsp;GK Today",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03bmp2bjdHSlRwVTlWdGZpeExsZGExTndXcWxIZ3VjSkVUbWtIcXRjbU1UU210MDV0b2tfdmIzOE9wM0kxNHJweWE4Y1RZVm9wTEJScS15Z3M0dVg2eUhqYVBzRmJMcHhQYWtXNmJn?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMihAFBVV95cUxPT01xWlZ6Yjc1T1dmbGFPeDFoQjlDNktxN0dYN1FZZTI3QjNDanh2aDBpT1ZUMy1CYlhKM01ILWdvdnFHRy02aFY1TFlsMnd0WHZYMW9qSllma1Y4WENXeG02dHM2TmRrX0RPUjJOY3U2T3Vabnd2UDk1dFlRWFZZc1VQS1M?oc=5",
+      "title": "India and UK Hold 14th Economic and Financial Dialogue - GK Today",
+      "description": "India and UK Hold 14th Economic and Financial Dialogue&nbsp;&nbsp;GK Today",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT01xWlZ6Yjc1T1dmbGFPeDFoQjlDNktxN0dYN1FZZTI3QjNDanh2aDBpT1ZUMy1CYlhKM01ILWdvdnFHRy02aFY1TFlsMnd0WHZYMW9qSllma1Y4WENXeG02dHM2TmRrX0RPUjJOY3U2T3Vabnd2UDk1dFlRWFZZc1VQS1M?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-10T10:14:35.000Z"
+      "publishedAt": "2026-12-11T06:54:38.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMimwFBVV95cUxNa1JWVG1jNHZGU1MyWXY3dFd4c1EyaUQyZXNnUUg1bkpaNUVObXpoMnBfbzBMQzBtQ2FEM0hSdy0wamlZa1pKaWtDYWhBY0RxbmM1MXZGZ1J1X3hTWUxySzBCMTBXVGp3UHVmdVlNQVR0X0J6bUpYb05wZUpUQnNIaUhoTDZpcHAwZGhEWkN1QVV6TnZETjFjamlxTQ?oc=5",
-      "title": "Modi’s Diplomatic Push: India’s Strategic Partnerships from Canada to Europe - Vajiram & Ravi",
-      "description": "Modi’s Diplomatic Push: India’s Strategic Partnerships from Canada to Europe&nbsp;&nbsp;Vajiram & Ravi",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa1JWVG1jNHZGU1MyWXY3dFd4c1EyaUQyZXNnUUg1bkpaNUVObXpoMnBfbzBMQzBtQ2FEM0hSdy0wamlZa1pKaWtDYWhBY0RxbmM1MXZGZ1J1X3hTWUxySzBCMTBXVGp3UHVmdVlNQVR0X0J6bUpYb05wZUpUQnNIaUhoTDZpcHAwZGhEWkN1QVV6TnZETjFjamlxTQ?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMidEFVX3lxTFBPS3NUN2VWY0NUcnZBX1BRVUE2YlVxUXEyb0xwdFppdVZyQmxRQzRSN2w3S2FPLWhmSVpwb2R1bENiMHcyTldNczZYdjBjMFNrVmx1QV96RjhKeXV1ZS1GRzVYLXNaekJqNFlKeFcwY0ttWDJy?oc=5",
+      "title": "Current Affairs for 11 December 2026 - Sanskriti IAS",
+      "description": "Current Affairs for 11 December 2026&nbsp;&nbsp;Sanskriti IAS",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPS3NUN2VWY0NUcnZBX1BRVUE2YlVxUXEyb0xwdFppdVZyQmxRQzRSN2w3S2FPLWhmSVpwb2R1bENiMHcyTldNczZYdjBjMFNrVmx1QV96RjhKeXV1ZS1GRzVYLXNaekJqNFlKeFcwY0ttWDJy?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-10T06:00:51.000Z"
+      "publishedAt": "2026-12-11T12:51:48.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYWxFZXM4cHoxRy1ZVmVoQ0VOZFJsNzRlR1dTYWRuSW1VMkVRV2t5aGR6UmYxSnBxMVl4N25DNFJCMURodVdsY25JSXNLSXF2ZG5NMnF1MVRjekdRVTlWYzJlNXZVSDEyOFJxSTR0WGdKTnV0VmR4NmtpT2lGNDd6bkZBaG5vbE5zQkNtSXRPOGhkQ2thRUZ1ZVlJWXVHN08wSzR6S2k2QS1GcDdOSUFWQk5HSjJsY2dySEIwZ0hJYy1DWVFpa0stSjZHTDk1M1MyUGlZdkJZdVlUdllfa0tkVmZxb23SAesBQVVfeXFMTUlVYmpHSklJLUFSZmxQYW9sbmk5Tm41X1h3cnZVUGVudm9KVHYyMjFNX0dSbjVrZnp6NzR3X3pHTG4wNHk5YTUzb1pXWl93d2NsM0FLQ0huQUVWWnVpcmpRNm84ZWhyUVZzWnd0SXZxMnQySnNoTUtlM01RaDNPOS04VkI0TXpIZnJaMWQ4QzJ3YTlIVVFURktzTmtsV1JhaFJkM3R5UERGOFJUX21DR1RDMWh1V2ZlSTVYS3RVeEM1eTBob201QzdnN0tzTVBTbFVpQU1zc0NyRklac3ByMDF0SWpxWkhBd2xGYw?oc=5",
-      "title": "India is Building ‘Brahmastra’: All About the World’s Fastest Hypersonic Missile Covering 1,000 Km in 500 Seconds - Jagran Josh",
-      "description": "India is Building ‘Brahmastra’: All About the World’s Fastest Hypersonic Missile Covering 1,000 Km in 500 Seconds&nbsp;&nbsp;Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYWxFZXM4cHoxRy1ZVmVoQ0VOZFJsNzRlR1dTYWRuSW1VMkVRV2t5aGR6UmYxSnBxMVl4N25DNFJCMURodVdsY25JSXNLSXF2ZG5NMnF1MVRjekdRVTlWYzJlNXZVSDEyOFJxSTR0WGdKTnV0VmR4NmtpT2lGNDd6bkZBaG5vbE5zQkNtSXRPOGhkQ2thRUZ1ZVlJWXVHN08wSzR6S2k2QS1GcDdOSUFWQk5HSjJsY2dySEIwZ0hJYy1DWVFpa0stSjZHTDk1M1MyUGlZdkJZdVlUdllfa0tkVmZxb23SAesBQVVfeXFMTUlVYmpHSklJLUFSZmxQYW9sbmk5Tm41X1h3cnZVUGVudm9KVHYyMjFNX0dSbjVrZnp6NzR3X3pHTG4wNHk5YTUzb1pXWl93d2NsM0FLQ0huQUVWWnVpcmpRNm84ZWhyUVZzWnd0SXZxMnQySnNoTUtlM01RaDNPOS04VkI0TXpIZnJaMWQ4QzJ3YTlIVVFURktzTmtsV1JhaFJkM3R5UERGOFJUX21DR1RDMWh1V2ZlSTVYS3RVeEM1eTBob201QzdnN0tzTVBTbFVpQU1zc0NyRklac3ByMDF0SWpxWkhBd2xGYw?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMirgFBVV95cUxPTTROa0NmMXgwamViU09HM1FrZGFVbElIaFRmcjJ2ZHFBN3FXd1NXMDByVnQzYVc0MGhVbXJGbVJNM2F1NmlHTTJ0TzBOWi1uZGllQmJlUFFqTjV6YXphQWdGVC1KVFpsaTJHS1BoaGNQYTRValZVREk5TWNtWjJVQ0hsSHJRcENLcUJIM0FsREJuMDBGNWlsOUlKVGZEQmo0b3lBSldIcGE5QnpXX1HSAbQBQVVfeXFMUG9ZV3lMN0dHRkMwNmcxVy1uZ2l1MkpXbl9qS2V1WUJ1aWIzZFE3OXRpN3NxaURqQzRqTkt1eVB6bWVnTVVFMU9fcVc0MnpFV2JvZW5pbGlYZ0xSelo5XzkzXzJWaDFycDcweExWd3BablN2X1RHOC1OcnNpd2VIZ2VzQzRfZExkUHctelB0RzJMOUMtMzR5ZzJKYnBUQlh2Q25MTGxTMWUzNVk4WWhXeGlhMjE1?oc=5",
+      "title": "PM Modi discusses strategic partnership with Czech President Petr Pavel - The Hindu",
+      "description": "PM Modi discusses strategic partnership with Czech President Petr Pavel&nbsp;&nbsp;The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTTROa0NmMXgwamViU09HM1FrZGFVbElIaFRmcjJ2ZHFBN3FXd1NXMDByVnQzYVc0MGhVbXJGbVJNM2F1NmlHTTJ0TzBOWi1uZGllQmJlUFFqTjV6YXphQWdGVC1KVFpsaTJHS1BoaGNQYTRValZVREk5TWNtWjJVQ0hsSHJRcENLcUJIM0FsREJuMDBGNWlsOUlKVGZEQmo0b3lBSldIcGE5QnpXX1HSAbQBQVVfeXFMUG9ZV3lMN0dHRkMwNmcxVy1uZ2l1MkpXbl9qS2V1WUJ1aWIzZFE3OXRpN3NxaURqQzRqTkt1eVB6bWVnTVVFMU9fcVc0MnpFV2JvZW5pbGlYZ0xSelo5XzkzXzJWaDFycDcweExWd3BablN2X1RHOC1OcnNpd2VIZ2VzQzRfZExkUHctelB0RzJMOUMtMzR5ZzJKYnBUQlh2Q25MTGxTMWUzNVk4WWhXeGlhMjE1?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-10T11:55:40.000Z"
+      "publishedAt": "2026-12-11T10:57:38.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMivgFBVV95cUxOTkpzdWhOUmwxUHpHRXpqUjRwS081V1NuakZWbUJFNktnNFhzZFZkWmlPM01jTzBGeDhvblZJaV9naHllVlFJNS1XWlBBSHN1TVhEX1RBQ3d0T1drOFA2X2FOdFBoZHZYQVlra1ZlR0pEckpMQ1RoeFpjWUxVbFl4N3hYT3RuYXpLN29CVE1aZWhFSzdIWjdNOUdTWHEzUl82Yi01TlI3Vl9GUDVRUmxoMTM3THMwdFJVdDdwVWVn0gHEAUFVX3lxTE5nS3lRdW1RSC15aWRLUVNZV0VrZTdtYVhKdkdidjdOUVBhOUpqNm8ycklaYXd5cjBUQmhKZTlHTnJEUy1ZLXRKdjR5c3lVck5qVjVaNVpyZXJIQ1M2ZXQ0VG1OZDE1bktHQ294M01xNmdpVjBFcGZsTHRFeUp3LUhmcXpIdHB4U2RseWRHVm91U3QxSnd3bnBicVRnNE81ODdiRkY0TjIwUlhyQUdUUnZFWDM0SGtucGpXVzlRenVaakdvbEc?oc=5",
-      "title": "UPSC Mains Answer Practice — GS 1: AI’s role in preserving India’s diversity and women in British era (Week 184) - The Indian Express",
-      "description": "UPSC Mains Answer Practice — GS 1: AI’s role in preserving India’s diversity and women in British era (Week 184)&nbsp;&nbsp;The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTkpzdWhOUmwxUHpHRXpqUjRwS081V1NuakZWbUJFNktnNFhzZFZkWmlPM01jTzBGeDhvblZJaV9naHllVlFJNS1XWlBBSHN1TVhEX1RBQ3d0T1drOFA2X2FOdFBoZHZYQVlra1ZlR0pEckpMQ1RoeFpjWUxVbFl4N3hYT3RuYXpLN29CVE1aZWhFSzdIWjdNOUdTWHEzUl82Yi01TlI3Vl9GUDVRUmxoMTM3THMwdFJVdDdwVWVn0gHEAUFVX3lxTE5nS3lRdW1RSC15aWRLUVNZV0VrZTdtYVhKdkdidjdOUVBhOUpqNm8ycklaYXd5cjBUQmhKZTlHTnJEUy1ZLXRKdjR5c3lVck5qVjVaNVpyZXJIQ1M2ZXQ0VG1OZDE1bktHQ294M01xNmdpVjBFcGZsTHRFeUp3LUhmcXpIdHB4U2RseWRHVm91U3QxSnd3bnBicVRnNE81ODdiRkY0TjIwUlhyQUdUUnZFWDM0SGtucGpXVzlRenVaakdvbEc?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdFg3RHA4eUdUUEZESXFVckdESEF0SHV4STdlVUNISW1DU0xKRVpvaUFfWW5PbW5BSEVzbDFnX1F6b2FuTnFCRmVwd0tDOVFvS3k1T2w4UmtmNFlrblA2Um93R3QtNzlBVEF2UENWOVk5T29pd2oxdnkzT3dwdlIzYUdYaVRvWjNW?oc=5",
+      "title": "UPSC Mains Current Affairs for 11 December 2026 - Vajiram & Ravi",
+      "description": "UPSC Mains Current Affairs for 11 December 2026&nbsp;&nbsp;Vajiram & Ravi",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdFg3RHA4eUdUUEZESXFVckdESEF0SHV4STdlVUNISW1DU0xKRVpvaUFfWW5PbW5BSEVzbDFnX1F6b2FuTnFCRmVwd0tDOVFvS3k1T2w4UmtmNFlrblA2Um93R3QtNzlBVEF2UENWOVk5T29pd2oxdnkzT3dwdlIzYUdYaVRvWjNW?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-10T10:06:18.000Z"
+      "publishedAt": "2026-12-11T05:58:27.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZjVCQjZ2Y3ZERFVjUjR5VWJVSlg4UzZkZkFDNnB5X3EtWWQzejN1NjduT1lzY3dCNEY5NHMwaXAxcnc2bW85NzN6Z3c3TDIyYzJqeTdtU0k4MVQwb2tLWkdXWlhzb3hVSnV3MXpmOS1yM1c2SWNzMVpTbUNNUFE5S3RPSHprQ01IM3NtM0RIWlFocmt2WEhHTUdnZ2JOc0xGMHY2THpKSmx1V2w3Tkg1SEhpZFhlWEhpRTRzOHNRZktENmNyelJxVGpYNFBFaFA4WWRXWFBaR2RoNEtMelVQY3l1bUxIV0NtaU43MUV3?oc=5",
-      "title": "India-EU free trade agreement to be signed in Brussels: What it means for India's global strategy - THE WEEK",
-      "description": "India-EU free trade agreement to be signed in Brussels: What it means for India's global strategy&nbsp;&nbsp;THE WEEK",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZjVCQjZ2Y3ZERFVjUjR5VWJVSlg4UzZkZkFDNnB5X3EtWWQzejN1NjduT1lzY3dCNEY5NHMwaXAxcnc2bW85NzN6Z3c3TDIyYzJqeTdtU0k4MVQwb2tLWkdXWlhzb3hVSnV3MXpmOS1yM1c2SWNzMVpTbUNNUFE5S3RPSHprQ01IM3NtM0RIWlFocmt2WEhHTUdnZ2JOc0xGMHY2THpKSmx1V2w3Tkg1SEhpZFhlWEhpRTRzOHNRZktENmNyelJxVGpYNFBFaFA4WWRXWFBaR2RoNEtMelVQY3l1bUxIV0NtaU43MUV3?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMmw1V1dfN1RhVE9NRkNuZ2Itd3FSbk1sT2N4X19fT2h1a0UzeEtPNm5PTzNBWURSQUZady1VeFl3RFBjelpwcExWTUM1Z1dTUnVBUHV2czVQV3otUkF2b3BTM2MyS2w3Z3dLSVFhd0F5b2hlN0lQLUNYQk9vaXhHNTdqeEhjUU9rU085WXlSaG5uMHhfaXdYaElyc0ZhckdJY0FDVTJEeU5tOXJJaG5DWThFQmhnNy12REk0VEQyVy15UDFIZFp3ZFYxdmJmRVlXT3hhcdIB2wFBVV95cUxQTzNzQkE5eEJmUlh1d0VDeUxBMUNlWVVMWjdRcUR5RmxEMXN3OGdEeFp1TEFvaWhXLVdwNGhlSEFfRjBxZU11MC1PTWtNV2psMlBBSGkxQTI2NGlET3I2U243RWFXUE1Uc3RuaEZTYjVlMUp1aWZKOXdCNldrU2FuWnBIUmVCblVUMm5oTlpYNGMxTFhOQmNNTDQwajJ0RzdpZG91ajNVUmVRMW1URm9sWGoyQTRZNC01YzlRUmNmOVhvYUN1M3hQSm90NFpfLTRFa0wwMWxyUXdBc1U?oc=5",
+      "title": "Cells as ‘Factories’: How India is scaling synthetic biology - The Indian Express",
+      "description": "Cells as ‘Factories’: How India is scaling synthetic biology&nbsp;&nbsp;The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMmw1V1dfN1RhVE9NRkNuZ2Itd3FSbk1sT2N4X19fT2h1a0UzeEtPNm5PTzNBWURSQUZady1VeFl3RFBjelpwcExWTUM1Z1dTUnVBUHV2czVQV3otUkF2b3BTM2MyS2w3Z3dLSVFhd0F5b2hlN0lQLUNYQk9vaXhHNTdqeEhjUU9rU085WXlSaG5uMHhfaXdYaElyc0ZhckdJY0FDVTJEeU5tOXJJaG5DWThFQmhnNy12REk0VEQyVy15UDFIZFp3ZFYxdmJmRVlXT3hhcdIB2wFBVV95cUxQTzNzQkE5eEJmUlh1d0VDeUxBMUNlWVVMWjdRcUR5RmxEMXN3OGdEeFp1TEFvaWhXLVdwNGhlSEFfRjBxZU11MC1PTWtNV2psMlBBSGkxQTI2NGlET3I2U243RWFXUE1Uc3RuaEZTYjVlMUp1aWZKOXdCNldrU2FuWnBIUmVCblVUMm5oTlpYNGMxTFhOQmNNTDQwajJ0RzdpZG91ajNVUmVRMW1URm9sWGoyQTRZNC01YzlRUmNmOVhvYUN1M3hQSm90NFpfLTRFa0wwMWxyUXdBc1U?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-10T14:15:35.000Z"
+      "publishedAt": "2026-12-11T11:30:26.000Z"
     }
   ]
 }
