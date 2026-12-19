@@ -1,245 +1,165 @@
 {
-  "updatedAt": "2026-12-18T05:41:47.021Z",
+  "updatedAt": "2026-12-19T05:31:11.023Z",
   "articles": [
     {
-      "id": "ai-https://news.google.com/rss/articles/CBMixAFBVV95cUxQNDRQVzNLa0Vib0xERm9mLTdreEk0VW80VFh6VWpEX25pdXowRmFPMHRpNmh6RlNDOGhCQlpldnVaVVRHNlJZOWMyUEtJNWlMdW95Q0JocG55c3Y4cmdEd0xxT1Fob05vRjQ3NFBJWVYtb0cwREhZWVJnckVsN3VGdFh0WjhWUGlxekQ2M2o0RWxzaFRZQ0FmMWVCVmNHWDl5U0JQMmtfNzg1TTlUTkxsTWZZYi0xQm16bGtheGJRUzE4Y2JT?oc=5",
-      "title": "SKKU Researchers Pave Way for Personalized Sepsis Prevention in Preterm Infants Using Causal Machine Learning - Asia Research News |",
-      "description": "SKKU Researchers Pave Way for Personalized Sepsis Prevention in Preterm Infants Using Causal Machine Learning&nbsp;&nbsp;Asia Research News |",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNDRQVzNLa0Vib0xERm9mLTdreEk0VW80VFh6VWpEX25pdXowRmFPMHRpNmh6RlNDOGhCQlpldnVaVVRHNlJZOWMyUEtJNWlMdW95Q0JocG55c3Y4cmdEd0xxT1Fob05vRjQ3NFBJWVYtb0cwREhZWVJnckVsN3VGdFh0WjhWUGlxekQ2M2o0RWxzaFRZQ0FmMWVCVmNHWDl5U0JQMmtfNzg1TTlUTkxsTWZZYi0xQm16bGtheGJRUzE4Y2JT?oc=5",
-      "source": "Google News",
-      "topic": "ai",
-      "topicLabel": "AI",
-      "publishedAt": "2026-12-18T00:21:50.000Z"
-    },
-    {
-      "id": "ai-https://news.google.com/rss/articles/CBMingFBVV95cUxOMC1ubXZlaGJRRGZOajJDVl91bHhBeUUwX3NMZDJtUmd1R0phcjhaNjhidGt2RDJJT3J5eDh2clQ2bThkLTlJYmRZckR6MkFLcWwwYTUxQ3dxMm90V2VCT3dfQTBEZmFla0FjcjVnWjlBR3FmNmxEMzZtWS1CaEFSV18xLTJ5V0dGTUxBM2ZlSndOVTYweHRfNXdESTRSdw?oc=5",
-      "title": "Oracle Academy showcases AI education resources to NAAIC members - Oracle Blogs",
-      "description": "Oracle Academy showcases AI education resources to NAAIC members&nbsp;&nbsp;Oracle Blogs",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMC1ubXZlaGJRRGZOajJDVl91bHhBeUUwX3NMZDJtUmd1R0phcjhaNjhidGt2RDJJT3J5eDh2clQ2bThkLTlJYmRZckR6MkFLcWwwYTUxQ3dxMm90V2VCT3dfQTBEZmFla0FjcjVnWjlBR3FmNmxEMzZtWS1CaEFSV18xLTJ5V0dGTUxBM2ZlSndOVTYweHRfNXdESTRSdw?oc=5",
-      "source": "Google News",
-      "topic": "ai",
-      "topicLabel": "AI",
-      "publishedAt": "2026-12-18T00:50:58.000Z"
-    },
-    {
-      "id": "ai-https://news.google.com/rss/articles/CBMiywFBVV95cUxPbG94bGpIME9jN1loOU1pLWJxTFJ1d05UR3NmWEFKdmhDZzhUX1AwZmU3Tnc5M0VuWVJUc2xMeV9NcmZyT00zQzNnWEYxN0xCT24zZjR4X3UtV2t6MnBwOF9BcFltT1VIdDYzSW9Sak93eEUxVXBQRDlaeGV2bU9fWG1POUQxZ3M5QlZNXzM2RXg4MURwWWZSXzVqVFEwM2cxS1VGMTJpOEhnbG9nRDkteVp1ck9NcE5nRFZyQXNWR0NxeURfU25rMmdsNNIBzwFBVV95cUxPUldMbGNhUWUxTU1YSlIzenBudXM0U2xzcW9DUkd3UDMxUmxBZDVoTHdzU3M2b3A3YXhkUUlldm1wYVFldGNjT0ZiLW5kMC1ZX0pZTTFodkJrT3BWbUp3V1o0SjVzY1hPV0NKbEpSSS05S3RLTnA3eDktQ2xkckRaXzZkQWd3bUpyRTdxTC1XaVk1OFVNbVhKX2xudHhiX0VXSEpoZ25raDZlTmpxVm5DYnlJRUlHT05XN2hLUnVLdTBSRl9VNlNRQm5Eb3Y1ME0?oc=5",
-      "title": "Women in India earn 19% less than men in AI, machine learning roles: Deel report - The Tribune",
-      "description": "Women in India earn 19% less than men in AI, machine learning roles: Deel report&nbsp;&nbsp;The Tribune",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbG94bGpIME9jN1loOU1pLWJxTFJ1d05UR3NmWEFKdmhDZzhUX1AwZmU3Tnc5M0VuWVJUc2xMeV9NcmZyT00zQzNnWEYxN0xCT24zZjR4X3UtV2t6MnBwOF9BcFltT1VIdDYzSW9Sak93eEUxVXBQRDlaeGV2bU9fWG1POUQxZ3M5QlZNXzM2RXg4MURwWWZSXzVqVFEwM2cxS1VGMTJpOEhnbG9nRDkteVp1ck9NcE5nRFZyQXNWR0NxeURfU25rMmdsNNIBzwFBVV95cUxPUldMbGNhUWUxTU1YSlIzenBudXM0U2xzcW9DUkd3UDMxUmxBZDVoTHdzU3M2b3A3YXhkUUlldm1wYVFldGNjT0ZiLW5kMC1ZX0pZTTFodkJrT3BWbUp3V1o0SjVzY1hPV0NKbEpSSS05S3RLTnA3eDktQ2xkckRaXzZkQWd3bUpyRTdxTC1XaVk1OFVNbVhKX2xudHhiX0VXSEpoZ25raDZlTmpxVm5DYnlJRUlHT05XN2hLUnVLdTBSRl9VNlNRQm5Eb3Y1ME0?oc=5",
-      "source": "Google News",
-      "topic": "ai",
-      "topicLabel": "AI",
-      "publishedAt": "2026-12-17T15:09:55.000Z"
-    },
-    {
-      "id": "ai-https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oV0ZrcncxRF9fbWtOdEdoNVA2LXNLcE1WSmVvUWZNdnM3QkdZS3hJVm0tTUk3d19IUTBlRDZoUXdfQmE0YU8zOWhoby1NQklITFJ0NmtFVkQ5bV9NS1BF?oc=5",
-      "title": "Predictive modeling of recycled aggregate concrete mechanical performance through hybrid machine learning techniques - Nature",
-      "description": "Predictive modeling of recycled aggregate concrete mechanical performance through hybrid machine learning techniques&nbsp;&nbsp;Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oV0ZrcncxRF9fbWtOdEdoNVA2LXNLcE1WSmVvUWZNdnM3QkdZS3hJVm0tTUk3d19IUTBlRDZoUXdfQmE0YU8zOWhoby1NQklITFJ0NmtFVkQ5bV9NS1BF?oc=5",
-      "source": "Google News",
-      "topic": "ai",
-      "topicLabel": "AI",
-      "publishedAt": "2026-12-17T15:01:44.000Z"
-    },
-    {
-      "id": "ai-https://news.google.com/rss/articles/CBMitgFBVV95cUxPaXpoY2tYdUNZRlFSWUNvckU0MzJ3NC1Lb3MwbERTeThyai03WGh4aUg3VW8tb1BVdmRpNU13WWRDNFBjcVdPT3JNbnRkYXNQYkpIR2FIWVQ5YkVodDQxYURGaExyYXlxVzVnU1ZvbmJVZTJPOF9GZ0tILTlrc3VSbDNsRXl1dWFMWU1zd0tfT1FlV0ZrZnBGVU9fbkVqXzJob1JuanNVS1BxVTV0c0xtNmtJV3NOQQ?oc=5",
-      "title": "From technology users to digital leaders: Uzbekistan’s teachers embrace AI for better learning - UNESCO",
-      "description": "From technology users to digital leaders: Uzbekistan’s teachers embrace AI for better learning&nbsp;&nbsp;UNESCO",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaXpoY2tYdUNZRlFSWUNvckU0MzJ3NC1Lb3MwbERTeThyai03WGh4aUg3VW8tb1BVdmRpNU13WWRDNFBjcVdPT3JNbnRkYXNQYkpIR2FIWVQ5YkVodDQxYURGaExyYXlxVzVnU1ZvbmJVZTJPOF9GZ0tILTlrc3VSbDNsRXl1dWFMWU1zd0tfT1FlV0ZrZnBGVU9fbkVqXzJob1JuanNVS1BxVTV0c0xtNmtJV3NOQQ?oc=5",
-      "source": "Google News",
-      "topic": "ai",
-      "topicLabel": "AI",
-      "publishedAt": "2026-12-17T12:35:51.000Z"
-    },
-    {
-      "id": "ai-https://news.google.com/rss/articles/CBMivwFBVV95cUxPaGxvMlhwaVpDalpCRVBsV3ZtekRtdHVCOElJYXdXSUpxWmhxbFRzUmp0YkdTdE50VFUzTlM0SDRQR2xYRmtCY25HalQ3eThBelpBbWlUSUo2Qld2cGlVZ2o5Q3F1WWJKekFGS3NGR25WVEE5NjJUZmtRU3VFczRKcmhaQUMtRVQ2Qi1BZlJxbWpVTjFwM0V5Uklnd2FCZHlOSDZGZDRoRF9HSk5ESDJ0R2dkMEV3UFdLWjhvNFF1bw?oc=5",
-      "title": "Machine Learning Meets Consumer Credit in Beforepay's (ASX:B4P) Next Stage - Kalkine",
-      "description": "Machine Learning Meets Consumer Credit in Beforepay's (ASX:B4P) Next Stage&nbsp;&nbsp;Kalkine",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaGxvMlhwaVpDalpCRVBsV3ZtekRtdHVCOElJYXdXSUpxWmhxbFRzUmp0YkdTdE50VFUzTlM0SDRQR2xYRmtCY25HalQ3eThBelpBbWlUSUo2Qld2cGlVZ2o5Q3F1WWJKekFGS3NGR25WVEE5NjJUZmtRU3VFczRKcmhaQUMtRVQ2Qi1BZlJxbWpVTjFwM0V5Uklnd2FCZHlOSDZGZDRoRF9HSk5ESDJ0R2dkMEV3UFdLWjhvNFF1bw?oc=5",
-      "source": "Google News",
-      "topic": "ai",
-      "topicLabel": "AI",
-      "publishedAt": "2026-12-18T05:26:00.000Z"
-    },
-    {
-      "id": "ai-https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMmdhbEc4eHlxeGdCRXROdkx0dlpEY1h3S3pseVhrSUhYTW5CU0liczJ2Mml5WmR6TlVnamF1TkI5Wl9GUmRTY0lJcFNvWDN2Vk9QbVJYLUZnQzZvUGE3YzFoUHpnRHRaODZoVzd3bjZRel83VTJpTWE0WEc1alVqVHAyMXQyMGNPU2lHdXJ2NElTLXlKSjRyU25Sa0VVOE56ZXlHd25UZWRuS3dMTEo5UEhkMkFVX0JPLVdicDU0V1VKdw?oc=5",
-      "title": "Government of Uttar Pradesh and AWS sign MoU to advance AI and cloud skills in the state - About Amazon India",
-      "description": "Government of Uttar Pradesh and AWS sign MoU to advance AI and cloud skills in the state&nbsp;&nbsp;About Amazon India",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMmdhbEc4eHlxeGdCRXROdkx0dlpEY1h3S3pseVhrSUhYTW5CU0liczJ2Mml5WmR6TlVnamF1TkI5Wl9GUmRTY0lJcFNvWDN2Vk9QbVJYLUZnQzZvUGE3YzFoUHpnRHRaODZoVzd3bjZRel83VTJpTWE0WEc1alVqVHAyMXQyMGNPU2lHdXJ2NElTLXlKSjRyU25Sa0VVOE56ZXlHd25UZWRuS3dMTEo5UEhkMkFVX0JPLVdicDU0V1VKdw?oc=5",
-      "source": "Google News",
-      "topic": "ai",
-      "topicLabel": "AI",
-      "publishedAt": "2026-12-18T05:05:00.000Z"
-    },
-    {
-      "id": "ai-https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRFcxQnBKVGxqVzNVb1d1aVFwcGVsSll5dDd6Ynh4VmJtemZhWi1ITTNUTDR5V3BDLTVPc095OUVHWXVLSDRYNkl3ZUJNRFJQT09xVUxIbk5abkFzTFZnR094NXVnMF9zSnd1aFJjLUVyMng5QnZ0SDMxUWtiSVNXdW1RZHcwNXp4V25WS0l3Ui1jUjNlcVF0UkNRb1ZxNnZ4dkRzOTdYOHFNbHhnSjhjTlBsRDVQYnBsd2diQjVwU3Y3aWpSa25TRUUzWnBsMTY1YkxWa09sMUljZw?oc=5",
-      "title": "Democratizing Point-of-Care Ultrasound with Artificial Intelligence: Barriers, Applications, and New Users - Cureus",
-      "description": "Democratizing Point-of-Care Ultrasound with Artificial Intelligence: Barriers, Applications, and New Users&nbsp;&nbsp;Cureus",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRFcxQnBKVGxqVzNVb1d1aVFwcGVsSll5dDd6Ynh4VmJtemZhWi1ITTNUTDR5V3BDLTVPc095OUVHWXVLSDRYNkl3ZUJNRFJQT09xVUxIbk5abkFzTFZnR094NXVnMF9zSnd1aFJjLUVyMng5QnZ0SDMxUWtiSVNXdW1RZHcwNXp4V25WS0l3Ui1jUjNlcVF0UkNRb1ZxNnZ4dkRzOTdYOHFNbHhnSjhjTlBsRDVQYnBsd2diQjVwU3Y3aWpSa25TRUUzWnBsMTY1YkxWa09sMUljZw?oc=5",
-      "source": "Google News",
-      "topic": "ai",
-      "topicLabel": "AI",
-      "publishedAt": "2026-12-17T12:19:51.000Z"
-    },
-    {
-      "id": "tech-https://meet.hn",
-      "title": "The Hacker News community in your city",
-      "description": "Article URL: https://meet.hn\nComments URL: https://news.ycombinator.com/item?id=50947153\nPoints: 14\n# Comments: 1",
-      "url": "https://meet.hn",
+      "id": "tech-https://news.ycombinator.com/item?id=50960937",
+      "title": "Ask HN: How can one help improve open models?",
+      "description": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?\n\nComments URL: https://news.ycombinator.com/item?id=50960937\nPoints: 106\n# Comments: 33",
+      "url": "https://news.ycombinator.com/item?id=50960937",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-18T04:55:30.000Z"
+      "publishedAt": "2026-12-19T03:07:18.000Z"
     },
     {
-      "id": "tech-https://www.gr.inc/releases/relic",
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "description": "Article URL: https://www.gr.inc/releases/relic\nComments URL: https://news.ycombinator.com/item?id=50946994\nPoints: 6\n# Comments: 2",
-      "url": "https://www.gr.inc/releases/relic",
+      "id": "tech-https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Expanding our safeguards on AI research",
+      "description": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research\nComments URL: https://news.ycombinator.com/item?id=50960304\nPoints: 246\n# Comments: 202",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-18T04:32:10.000Z"
+      "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
-      "id": "tech-https://arxiv.org/abs/2612.26424",
-      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-      "description": "Article URL: https://arxiv.org/abs/2612.26424\nComments URL: https://news.ycombinator.com/item?id=50946331\nPoints: 33\n# Comments: 7",
-      "url": "https://arxiv.org/abs/2612.26424",
+      "id": "tech-https://weirdware.io/aurora/cyberpunk-performance.html",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "description": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html\nComments URL: https://news.ycombinator.com/item?id=50960211\nPoints: 122\n# Comments: 73",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-18T02:53:49.000Z"
+      "publishedAt": "2026-12-19T01:31:44.000Z"
     },
     {
-      "id": "tech-https://github.com/tczajka/slow-sort",
-      "title": "GCC, Clang and Rust string sorting is quadratically slow",
-      "description": "Article URL: https://github.com/tczajka/slow-sort\nComments URL: https://news.ycombinator.com/item?id=50946046\nPoints: 18\n# Comments: 7",
-      "url": "https://github.com/tczajka/slow-sort",
+      "id": "tech-https://dev.meta.ai/models/muse-video",
+      "title": "Muse Video 2",
+      "description": "Article URL: https://dev.meta.ai/models/muse-video\nComments URL: https://news.ycombinator.com/item?id=50960160\nPoints: 79\n# Comments: 60",
+      "url": "https://dev.meta.ai/models/muse-video",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-18T02:14:33.000Z"
+      "publishedAt": "2026-12-19T01:23:13.000Z"
     },
     {
-      "id": "tech-https://defensesindepth.bio/mathocalypse-tracker/",
-      "title": "Mathocalypse Tracker",
-      "description": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/\nComments URL: https://news.ycombinator.com/item?id=50945279\nPoints: 105\n# Comments: 84",
-      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "id": "tech-https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "description": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/\nComments URL: https://news.ycombinator.com/item?id=50958822\nPoints: 389\n# Comments: 91",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-18T00:33:39.000Z"
+      "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
-      "id": "tech-https://www.pi.website/blog/pi1",
-      "title": "Π1: Expanding the Horizon of Physical Autonomy",
-      "description": "Article URL: https://www.pi.website/blog/pi1\nComments URL: https://news.ycombinator.com/item?id=50945268\nPoints: 78\n# Comments: 19",
-      "url": "https://www.pi.website/blog/pi1",
+      "id": "tech-https://arxiv.org/abs/2612.14168",
+      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+      "description": "Article URL: https://arxiv.org/abs/2612.14168\nComments URL: https://news.ycombinator.com/item?id=50958793\nPoints: 25\n# Comments: 3",
+      "url": "https://arxiv.org/abs/2612.14168",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-18T00:32:18.000Z"
+      "publishedAt": "2026-12-18T23:14:46.000Z"
     },
     {
-      "id": "tech-https://github.com/FedNazar/KittenRed",
-      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "description": "Article URL: https://github.com/FedNazar/KittenRed\nComments URL: https://news.ycombinator.com/item?id=50944081\nPoints: 64\n# Comments: 17",
-      "url": "https://github.com/FedNazar/KittenRed",
+      "id": "tech-https://arxiv.org/abs/2612.28930",
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "description": "Article URL: https://arxiv.org/abs/2612.28930\nComments URL: https://news.ycombinator.com/item?id=50958326\nPoints: 69\n# Comments: 2",
+      "url": "https://arxiv.org/abs/2612.28930",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-17T22:46:15.000Z"
+      "publishedAt": "2026-12-18T22:32:29.000Z"
     },
     {
-      "id": "tech-https://www.workatastartup.com/jobs/131519",
-      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-      "description": "Article URL: https://www.workatastartup.com/jobs/131519\nComments URL: https://news.ycombinator.com/item?id=50942629\nPoints: 0\n# Comments: 0",
-      "url": "https://www.workatastartup.com/jobs/131519",
+      "id": "tech-https://immich.app/blog/v4.0.0-release",
+      "title": "Immich v4.0",
+      "description": "Article URL: https://immich.app/blog/v4.0.0-release\nComments URL: https://news.ycombinator.com/item?id=50957839\nPoints: 228\n# Comments: 90",
+      "url": "https://immich.app/blog/v4.0.0-release",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-17T21:00:10.000Z"
+      "publishedAt": "2026-12-18T21:51:46.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZko3QXFzX2lNbWIzbm1jdWZTSmpiSC1IdGJZbzR4aElHRU9pM19YOUY5TUFhZDVUSVdPN2hZelFVSUpBdlI5WDU4dTlQZUdURG9WcFRzeVREcERxUm1JWHBMN1oxVnBfQnREMDhJT3pMaXhXUmtrUjdqR283Ni1La1VOYlRCOHltX3FtWHFyTHJ4WkJPeXhOMnJtNmRST2tULWpmRkJPMTJ5SWF6OTh1UlVULVhPOGNnMnQzWEVsbjVaUmJYWnZVRVoxSU9SS3VXQ2x2ZEhTRnFyUUVs?oc=5",
-      "title": "Delimitation laws provide for 50% expansion of legislative seats | Current Affairs - Vision IAS",
-      "description": "Delimitation laws provide for 50% expansion of legislative seats | Current Affairs&nbsp;&nbsp;Vision IAS",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZko3QXFzX2lNbWIzbm1jdWZTSmpiSC1IdGJZbzR4aElHRU9pM19YOUY5TUFhZDVUSVdPN2hZelFVSUpBdlI5WDU4dTlQZUdURG9WcFRzeVREcERxUm1JWHBMN1oxVnBfQnREMDhJT3pMaXhXUmtrUjdqR283Ni1La1VOYlRCOHltX3FtWHFyTHJ4WkJPeXhOMnJtNmRST2tULWpmRkJPMTJ5SWF6OTh1UlVULVhPOGNnMnQzWEVsbjVaUmJYWnZVRVoxSU9SS3VXQ2x2ZEhTRnFyUUVs?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMikwFBVV95cUxOd3FxWC1pOVp3eDNSODRiX3VRQ0F2VXZLa2ZLWXQyMDd2VE9XV2I1Wl84WFU4VVlNbW5LSWJHS1pVTDlxcmc0a3VqczhMczBLR05IbjJaZDFpYXhWeUtHVldOY0tfVVlqUkQ0Tlo1VERHTnVxOHNWMzhrelFOVFBoUHlWRFZEekpyTnFTSzFKdVptY1U?oc=5",
+      "title": "Six Bills Listed for Parliament’s Winter Session Starting Monday - Goa Chronicle",
+      "description": "Six Bills Listed for Parliament’s Winter Session Starting Monday&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd3FxWC1pOVp3eDNSODRiX3VRQ0F2VXZLa2ZLWXQyMDd2VE9XV2I1Wl84WFU4VVlNbW5LSWJHS1pVTDlxcmc0a3VqczhMczBLR05IbjJaZDFpYXhWeUtHVldOY0tfVVlqUkQ0Tlo1VERHTnVxOHNWMzhrelFOVFBoUHlWRFZEekpyTnFTSzFKdVptY1U?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-17T17:16:47.000Z"
+      "publishedAt": "2026-12-19T04:17:41.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMioAFBVV95cUxPVkZqMkNTWkZqcGxESjZjOThkNEl4OTVNRDBMQkYtSVVIbnZVbXU1MklFck4xWi1DX3U1V0F3Z1AtMXV0cFByOFdVc1Z3el8zN29VRkg4VWt4MGpEMG8yS2pDaGNCbjJ4VURtaW9vZk9UU1lBdmdzeWMwNTFGNTBWNm9vcjF2WEpoME9HWS12bi1LOVdiMC1QQThlV29nbkc4?oc=5",
-      "title": "Sarnath Gains World Heritage Status and India Digitises 12 Lakh Manuscripts - GK Today",
-      "description": "Sarnath Gains World Heritage Status and India Digitises 12 Lakh Manuscripts&nbsp;&nbsp;GK Today",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVkZqMkNTWkZqcGxESjZjOThkNEl4OTVNRDBMQkYtSVVIbnZVbXU1MklFck4xWi1DX3U1V0F3Z1AtMXV0cFByOFdVc1Z3el8zN29VRkg4VWt4MGpEMG8yS2pDaGNCbjJ4VURtaW9vZk9UU1lBdmdzeWMwNTFGNTBWNm9vcjF2WEpoME9HWS12bi1LOVdiMC1QQThlV29nbkc4?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMi7gFBVV95cUxQd1ZFX2ZENDcycmpndmgtLVVqUUdsVnQ3U0c1M3hKZ2V6RWNBQWdMTDJsWFlHUG12NmlENk01QlFldkNrUU5iTmMzRzBtbmE1QUJZMWhJTDRRdzFhSm5NWjJXRFZLVS0tYnl0VnBZdDJhQWpnNHBkMkdqNnkzNUlWUUI0ZFVoektLWTM1YzJaSFRTSzVsbk93U2RoNHMyem5rYUZTc1VqRDFGMDgzYTVQWUcwaFB5dUVKRXBSNTV6RmlHMkIwZ09IcnVZNFJfWHZIZ2dyZWFRb2IyUDBYZ2VqVjRzekp4Ry1yanBya0lR?oc=5",
+      "title": "Bab-el-Mandeb strait and the Gulf of Aden: India's route to Europe - Decode Civils",
+      "description": "Bab-el-Mandeb strait and the Gulf of Aden: India's route to Europe&nbsp;&nbsp;Decode Civils",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQd1ZFX2ZENDcycmpndmgtLVVqUUdsVnQ3U0c1M3hKZ2V6RWNBQWdMTDJsWFlHUG12NmlENk01QlFldkNrUU5iTmMzRzBtbmE1QUJZMWhJTDRRdzFhSm5NWjJXRFZLVS0tYnl0VnBZdDJhQWpnNHBkMkdqNnkzNUlWUUI0ZFVoektLWTM1YzJaSFRTSzVsbk93U2RoNHMyem5rYUZTc1VqRDFGMDgzYTVQWUcwaFB5dUVKRXBSNTV6RmlHMkIwZ09IcnVZNFJfWHZIZ2dyZWFRb2IyUDBYZ2VqVjRzekp4Ry1yanBya0lR?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-18T03:46:37.000Z"
+      "publishedAt": "2026-12-19T01:30:05.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMilgFBVV95cUxPclBId3BDbUpGRFZrclYxb21aMDdaZVgzN19jankxWWdBMXJobHNPc1NBU1ptYkM0aUR3ZEJrS0d3YWp1V0o1OGJtckRQN1lGSVYwYTJlSFZleE9tNkZxaEU0d285T2JFNlRNZmdJdWF6cVByNnBmYUlLeE45dDlwT2lmdFhYQ3liSExtZkUxS29pZ0xqOWc?oc=5",
-      "title": "Modi Returns to New Delhi After Four-Nation Tour Focused on Trade - Goa Chronicle",
-      "description": "Modi Returns to New Delhi After Four-Nation Tour Focused on Trade&nbsp;&nbsp;Goa Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPclBId3BDbUpGRFZrclYxb21aMDdaZVgzN19jankxWWdBMXJobHNPc1NBU1ptYkM0aUR3ZEJrS0d3YWp1V0o1OGJtckRQN1lGSVYwYTJlSFZleE9tNkZxaEU0d285T2JFNlRNZmdJdWF6cVByNnBmYUlLeE45dDlwT2lmdFhYQ3liSExtZkUxS29pZ0xqOWc?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYkUzMHJBbHYyQ3J3S3hRQWh1VTRyRkdkMmgxaUZrbWpJME1QcmNfTEdBS3dKM0RIZ1BNQk1ETldoaFBfeVZ3YjVCWmpYV3VNVFYtQU1LWWF0ejM0X1VOVm9uR0NlQllZQ2xIaG9jZ2JweWpLN0VsdUMxYUp2bFU3dkFZRE8zT1p0ekpj?oc=5",
+      "title": "Modi Speaks With Israel’s New Prime Minister Gadi Eisenkot - Goa Chronicle",
+      "description": "Modi Speaks With Israel’s New Prime Minister Gadi Eisenkot&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYkUzMHJBbHYyQ3J3S3hRQWh1VTRyRkdkMmgxaUZrbWpJME1QcmNfTEdBS3dKM0RIZ1BNQk1ETldoaFBfeVZ3YjVCWmpYV3VNVFYtQU1LWWF0ejM0X1VOVm9uR0NlQllZQ2xIaG9jZ2JweWpLN0VsdUMxYUp2bFU3dkFZRE8zT1p0ekpj?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-18T04:07:12.000Z"
+      "publishedAt": "2026-12-19T04:18:24.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTmd6Szc5YTU3ZzMzY1pVZ1FZZHluMkxlWmJwTEZIVVJ4d1VwdWNxb3dRT2FwOWx3eER2UGdwTkswT3FYLWZIeVZtV0lfQm5RUkpfRk9ETXhUeVY2RXVYUmNEd1JTZnJ2cGxJVlFMbTEwT3ItYjFNVUNCRUhkUFZHZzROUXliVTJxb1V6MFhfM2djTklIbTdDVGNVUjY0bU5yOEtlc1NGMDR3RWFBNjhXSmdCVUp6cnNIaWowTFFEV3VyaWctVFM1anNiUExzTC1HV093OUdmQ1hCYzhualhfUFBrVXQ2LXpfT2FJbEs2N0hpSzRfVUww?oc=5",
-      "title": "India and Belgium become strategic partners; Belgium joins CDRI and IPOI - Decode Civils",
-      "description": "India and Belgium become strategic partners; Belgium joins CDRI and IPOI&nbsp;&nbsp;Decode Civils",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTmd6Szc5YTU3ZzMzY1pVZ1FZZHluMkxlWmJwTEZIVVJ4d1VwdWNxb3dRT2FwOWx3eER2UGdwTkswT3FYLWZIeVZtV0lfQm5RUkpfRk9ETXhUeVY2RXVYUmNEd1JTZnJ2cGxJVlFMbTEwT3ItYjFNVUNCRUhkUFZHZzROUXliVTJxb1V6MFhfM2djTklIbTdDVGNVUjY0bU5yOEtlc1NGMDR3RWFBNjhXSmdCVUp6cnNIaWowTFFEV3VyaWctVFM1anNiUExzTC1HV093OUdmQ1hCYzhualhfUFBrVXQ2LXpfT2FJbEs2N0hpSzRfVUww?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUDBuQVdEMDVNa1MwbWtETV9xUkdGTFNYR094VmoxVnkwUVNXNmJkZk83ZmtfVkltMi1pWXltcXVtbnFjNjNDQjBsUkFYeW9BaEdjR2JIQ0FmaEZWb2lIc1lJZ1c2X1hrTmVEX1lTaHI0NDM5bk1nWTlaOWpHekdUSWphdjRhck5iR3JnbUVhdlVtQUdMNm1pVFFsNlNFZ05ZRmd4WkE0R1ZhOW5iTWhRQldOTlpnYzJ1Um9JRnJYWDc4NHMzYmw0Y3ZEMUdta3Vua0tVOU90MkZXYlViMmxkTDR0TE5Hc1luN0ppNWpua1p1ajA?oc=5",
+      "title": "ONGC Videsh, Reliance, Repsol sign contract for Orinoco Oil Belt block - Decode Civils",
+      "description": "ONGC Videsh, Reliance, Repsol sign contract for Orinoco Oil Belt block&nbsp;&nbsp;Decode Civils",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUDBuQVdEMDVNa1MwbWtETV9xUkdGTFNYR094VmoxVnkwUVNXNmJkZk83ZmtfVkltMi1pWXltcXVtbnFjNjNDQjBsUkFYeW9BaEdjR2JIQ0FmaEZWb2lIc1lJZ1c2X1hrTmVEX1lTaHI0NDM5bk1nWTlaOWpHekdUSWphdjRhck5iR3JnbUVhdlVtQUdMNm1pVFFsNlNFZ05ZRmd4WkE0R1ZhOW5iTWhRQldOTlpnYzJ1Um9JRnJYWDc4NHMzYmw0Y3ZEMUdta3Vua0tVOU90MkZXYlViMmxkTDR0TE5Hc1luN0ppNWpua1p1ajA?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-18T01:30:04.000Z"
+      "publishedAt": "2026-12-19T01:30:02.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMie0FVX3lxTE81UWVpSXpkc1k4aWdZNzdhTFotYWpVUC1KdHZVdnlWeGpFeDlmRW9vMWZCVE44QjlrOS1FSzZBcGM5ZzdCVm5VSE9EU0hEMDNVc2F4ZEZMa3NnMVNFTHpJa2NSY3RjMlppMzhaU2hfUFZkR2NPczN0dFp4TQ?oc=5",
-      "title": "Bank of England Holds Rate at 4% in Split Vote - Goa Chronicle",
-      "description": "Bank of England Holds Rate at 4% in Split Vote&nbsp;&nbsp;Goa Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81UWVpSXpkc1k4aWdZNzdhTFotYWpVUC1KdHZVdnlWeGpFeDlmRW9vMWZCVE44QjlrOS1FSzZBcGM5ZzdCVm5VSE9EU0hEMDNVc2F4ZEZMa3NnMVNFTHpJa2NSY3RjMlppMzhaU2hfUFZkR2NPczN0dFp4TQ?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMilgFBVV95cUxObzkwZmFISDcxSVV2aWJPd05JMmRmTkJySHQ5bnU3QTc1VndIcnlJS1YwQm85cjdQLXVPdFhYbk5GRmJnWHRlV3pOcHQ4X0x5WjVYbjJSd1gxQm5tNnJnV0tGdEc3TGlmUDNVcXY2elRZcmZETEJaUFJwSEM4VWtmcmFKU0lDMHIzUmhvQlZJLTNtN251VHc?oc=5",
+      "title": "Rupee Touches One-Week Low as Companies Buy Dollars to Repay Debt - Goa Chronicle",
+      "description": "Rupee Touches One-Week Low as Companies Buy Dollars to Repay Debt&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObzkwZmFISDcxSVV2aWJPd05JMmRmTkJySHQ5bnU3QTc1VndIcnlJS1YwQm85cjdQLXVPdFhYbk5GRmJnWHRlV3pOcHQ4X0x5WjVYbjJSd1gxQm5tNnJnV0tGdEc3TGlmUDNVcXY2elRZcmZETEJaUFJwSEM4VWtmcmFKU0lDMHIzUmhvQlZJLTNtN251VHc?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-18T04:08:53.000Z"
+      "publishedAt": "2026-12-19T04:22:07.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWjhNTk1fbUdQdkx2UWNmd0FLQ2h3OGJ3Mm8xbHBnZ2hMOFliSGJ5VHFnMHRJTlA3MzBRSWIwM2puNEc0clFDYVY5TTUzWjZQdXVJUEU5MzVVdFNTcUZCX3pMNWttVFltNXlldkNnZXZZMmd2cEpPLVdqejFZRXBKY1hISlU2c2RNalRGX3RNVHJjMFBxMzNGX0t6N3VyaHBpVjRYT1o2Z09WOFI3Q3Z3RnFZSi1URHZsNlRLOUQ0M2Y3YUpST0JPc0NPM000ZmdJWHk0U0xNalNxR0wyQ0gyd0F5eXlrQlBodHAw?oc=5",
-      "title": "India condemns attack on UNDOF post, cites UNSC Resolution 2589 - Decode Civils",
-      "description": "India condemns attack on UNDOF post, cites UNSC Resolution 2589&nbsp;&nbsp;Decode Civils",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWjhNTk1fbUdQdkx2UWNmd0FLQ2h3OGJ3Mm8xbHBnZ2hMOFliSGJ5VHFnMHRJTlA3MzBRSWIwM2puNEc0clFDYVY5TTUzWjZQdXVJUEU5MzVVdFNTcUZCX3pMNWttVFltNXlldkNnZXZZMmd2cEpPLVdqejFZRXBKY1hISlU2c2RNalRGX3RNVHJjMFBxMzNGX0t6N3VyaHBpVjRYT1o2Z09WOFI3Q3Z3RnFZSi1URHZsNlRLOUQ0M2Y3YUpST0JPc0NPM000ZmdJWHk0U0xNalNxR0wyQ0gyd0F5eXlrQlBodHAw?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMinAFBVV95cUxOOEJqQjV2SndvVmgtYzFmWDhEa0ZKbFpoV0xGNEpIRFE4WHlNbUlxLS00LXhkTTlMbUxLRGItclJ1QktpbFV0cmQ0UnVza3V0bUZRRS1Ba1dHMENkdlBac1dlUUswcTdZQVJfZjhCMy1NTzlpYmxwZ2ItSENqUW5WWkdGNFZxRG95QlpRa1FYVW0xRFdFU19VN0RPemE?oc=5",
+      "title": "India Claims First Men’s World Team Squash Medal After France Semifinal - Goa Chronicle",
+      "description": "India Claims First Men’s World Team Squash Medal After France Semifinal&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOEJqQjV2SndvVmgtYzFmWDhEa0ZKbFpoV0xGNEpIRFE4WHlNbUlxLS00LXhkTTlMbUxLRGItclJ1QktpbFV0cmQ0UnVza3V0bUZRRS1Ba1dHMENkdlBac1dlUUswcTdZQVJfZjhCMy1NTzlpYmxwZ2ItSENqUW5WWkdGNFZxRG95QlpRa1FYVW0xRFdFU19VN0RPemE?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-18T01:30:03.000Z"
+      "publishedAt": "2026-12-19T04:20:29.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMilgFBVV95cUxNMEUxbXJ6ZGE4b0szbGZrUDFENl9NUlJ5M2ZVdlZiYmIyVUVaVlQ0clF4aGpzQjlyYXdFZzlHQjVmeTRNaUhvcGFaN3RwMGs5Ny1XaENOa0RBZWJfeWdjaUtiejFDQV85aW03OVg0aXdCQkF2YW1GYWVaaXM5ZzEzOEVFTHh4UVRpN2R4Z2c3SDlZN0pnV0E?oc=5",
-      "title": "Haryana announces cash awards for ITI-trained young entrepreneurs - Goa Chronicle",
-      "description": "Haryana announces cash awards for ITI-trained young entrepreneurs&nbsp;&nbsp;Goa Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMEUxbXJ6ZGE4b0szbGZrUDFENl9NUlJ5M2ZVdlZiYmIyVUVaVlQ0clF4aGpzQjlyYXdFZzlHQjVmeTRNaUhvcGFaN3RwMGs5Ny1XaENOa0RBZWJfeWdjaUtiejFDQV85aW03OVg0aXdCQkF2YW1GYWVaaXM5ZzEzOEVFTHh4UVRpN2R4Z2c3SDlZN0pnV0E?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMimAFBVV95cUxPNlBUczFGdGlHYjl6VThtUEhWNW9vd0d3ZVRiUDB6SXhYLVlob2w5Z2RrV21QdGlmeXh3blo5SVFUQjAzWl9RY3ZfODBzNU4wbG4tZVBkSUFUbWVJTU04dU5BUGxyNVFCcTBZUkQ2SzVycGdUeVlORXl5NDVGN2gwNmY2bTBYSW1rMjdJU0VwNmc0UjZOTDk1cA?oc=5",
+      "title": "Japan’s Defence Expansion Raises Demands on Industry and Recruitment - Goa Chronicle",
+      "description": "Japan’s Defence Expansion Raises Demands on Industry and Recruitment&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNlBUczFGdGlHYjl6VThtUEhWNW9vd0d3ZVRiUDB6SXhYLVlob2w5Z2RrV21QdGlmeXh3blo5SVFUQjAzWl9RY3ZfODBzNU4wbG4tZVBkSUFUbWVJTU04dU5BUGxyNVFCcTBZUkQ2SzVycGdUeVlORXl5NDVGN2gwNmY2bTBYSW1rMjdJU0VwNmc0UjZOTDk1cA?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-18T04:28:01.000Z"
+      "publishedAt": "2026-12-19T04:25:28.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdExUb1FQc2g5emQ5bGZ1cFA5OWdzMHA4QnE2RWZoMkhsejJMLTZOZGxzLWdzT0VjaEprVDJVaDNyc0RGNTdYaktSUy1WOHlsREtOcjBOUU5iQzF0dFNUc1BBeFdQZ3BGYXZ1YUNlcWJQdlRSblpTdTg4a1FxMWZodFpBdU11MmdWdERZOGY1cVBQN3NsY0ZhWl9nRTA3a1ZtaWY5bXZBYWRtS29FZ1MzOTBzZ1ZvRnlzODlmbnNVWHc3RFpjeEphN0hqOVZqbDd3WFZVR2F6MVBCSVRBM3dUUHI1a3k1dHlCNk9DQ1U4NzZCQQ?oc=5",
-      "title": "India proposes three-part Ukraine peace plan and Black Sea corridor - Decode Civils",
-      "description": "India proposes three-part Ukraine peace plan and Black Sea corridor&nbsp;&nbsp;Decode Civils",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdExUb1FQc2g5emQ5bGZ1cFA5OWdzMHA4QnE2RWZoMkhsejJMLTZOZGxzLWdzT0VjaEprVDJVaDNyc0RGNTdYaktSUy1WOHlsREtOcjBOUU5iQzF0dFNUc1BBeFdQZ3BGYXZ1YUNlcWJQdlRSblpTdTg4a1FxMWZodFpBdU11MmdWdERZOGY1cVBQN3NsY0ZhWl9nRTA3a1ZtaWY5bXZBYWRtS29FZ1MzOTBzZ1ZvRnlzODlmbnNVWHc3RFpjeEphN0hqOVZqbDd3WFZVR2F6MVBCSVRBM3dUUHI1a3k1dHlCNk9DQ1U4NzZCQQ?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMipgFBVV95cUxQcmNMT19JZ1pCVVFYeEhFZkVIeXlLZ2JscVF3ZllvU0tNT0hsYlNobkh5QTRhRWhiTjdNT0UwQ3ZrN09ibEtqd2hFamZSRGZqdW05ZjFjYl90WVFjcTloN2dCc3U2ckl2N3daUWZ6NnlHdXAxOGpJVGxDdG1jSTI3bEY1dzllNVdHOHF6NnVZUXFRYngxdVp4WTFXTnZMdTcxT3FxWndR?oc=5",
+      "title": "Aid Agencies Report Little Change in Gaza Access Under New Israeli Government - Goa Chronicle",
+      "description": "Aid Agencies Report Little Change in Gaza Access Under New Israeli Government&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcmNMT19JZ1pCVVFYeEhFZkVIeXlLZ2JscVF3ZllvU0tNT0hsYlNobkh5QTRhRWhiTjdNT0UwQ3ZrN09ibEtqd2hFamZSRGZqdW05ZjFjYl90WVFjcTloN2dCc3U2ckl2N3daUWZ6NnlHdXAxOGpJVGxDdG1jSTI3bEY1dzllNVdHOHF6NnVZUXFRYngxdVp4WTFXTnZMdTcxT3FxWndR?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-18T01:30:07.000Z"
+      "publishedAt": "2026-12-19T04:24:20.000Z"
     }
   ]
 }
