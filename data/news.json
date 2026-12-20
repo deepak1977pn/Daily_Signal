@@ -1,165 +1,245 @@
 {
-  "updatedAt": "2026-12-19T05:31:11.023Z",
+  "updatedAt": "2026-12-20T05:26:07.218Z",
   "articles": [
     {
-      "id": "tech-https://news.ycombinator.com/item?id=50960937",
-      "title": "Ask HN: How can one help improve open models?",
-      "description": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?\n\nComments URL: https://news.ycombinator.com/item?id=50960937\nPoints: 106\n# Comments: 33",
-      "url": "https://news.ycombinator.com/item?id=50960937",
+      "id": "ai-https://news.google.com/rss/articles/CBMic0FVX3lxTE1wOWV2cVRXdVFLY0xfYmNUVmdTSkNic18yMjJWTWhIbmVNSlBTX3ZQTjlPVE1wUUUyY0t2OUctdWQxWDVEMFZhWmtrOGxyOWpXTEtfUFVadFJIT3ZKNXNFdjV5VlJZYkhlOTBVTmVkNy1EdUU?oc=5",
+      "title": "Collection policies | Artificial Intelligence in Plant Science: From Understanding to Sustainable Production - Nature",
+      "description": "Collection policies | Artificial Intelligence in Plant Science: From Understanding to Sustainable Production&nbsp;&nbsp;Nature",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wOWV2cVRXdVFLY0xfYmNUVmdTSkNic18yMjJWTWhIbmVNSlBTX3ZQTjlPVE1wUUUyY0t2OUctdWQxWDVEMFZhWmtrOGxyOWpXTEtfUFVadFJIT3ZKNXNFdjV5VlJZYkhlOTBVTmVkNy1EdUU?oc=5",
+      "source": "Google News",
+      "topic": "ai",
+      "topicLabel": "AI",
+      "publishedAt": "2026-12-20T04:52:08.000Z"
+    },
+    {
+      "id": "ai-https://news.google.com/rss/articles/CBMi3gFBVV95cUxOelVub3M1dmtFUDFFTXU5MFk1VndYbUg1dEw4SDBMc1NfQmtHUXFDSFpzdVVZNjgtZkdzQTJMVUp3Y3Zfb1hkQWNmSlRqdW9jd1pQbFJpTy13VXFXdUR5b084WXhjWVBOS2hVNkpGd2l3V21udGxScTBNQVg0VzlweW1YZkN1WlZBeTBZMTlkOVJfemp5d1hZZUlOX0MtSHBkMW03VDE5UGxEQW1jRTVZdkdLUUZXeFg1S05FYXp3NzFvOXoyZTNyODFBZm5VSGxrVEtGWDg2VXJGZkZHNHc?oc=5",
+      "title": "Deep learning-based ultrasound imaging for early detection of estrogen receptor-positive (ER+) breast cancer: current advances and challenges - www.elsevier.com",
+      "description": "Deep learning-based ultrasound imaging for early detection of estrogen receptor-positive (ER+) breast cancer: current advances and challenges&nbsp;&nbsp;www.elsevier.com",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOelVub3M1dmtFUDFFTXU5MFk1VndYbUg1dEw4SDBMc1NfQmtHUXFDSFpzdVVZNjgtZkdzQTJMVUp3Y3Zfb1hkQWNmSlRqdW9jd1pQbFJpTy13VXFXdUR5b084WXhjWVBOS2hVNkpGd2l3V21udGxScTBNQVg0VzlweW1YZkN1WlZBeTBZMTlkOVJfemp5d1hZZUlOX0MtSHBkMW03VDE5UGxEQW1jRTVZdkdLUUZXeFg1S05FYXp3NzFvOXoyZTNyODFBZm5VSGxrVEtGWDg2VXJGZkZHNHc?oc=5",
+      "source": "Google News",
+      "topic": "ai",
+      "topicLabel": "AI",
+      "publishedAt": "2026-12-20T01:14:53.000Z"
+    },
+    {
+      "id": "ai-https://news.google.com/rss/articles/CBMimgFBVV95cUxNb1JFaEdIV2ljTHByR0NGMFd1SHJHdnM2VXQ4WF9ZaEo2Z3pWSjI0NG1qaWJiTk5KRGFfeVNfX1BQbnhhQkJlZ29wTmpPNnpmQU5FYjNJZ1RkUFoxV1E1VWhlajZ5V3c5eFhMQ2hzTVdVX1BYZ3RnQl9ra1dSYVptUjJoRFF6X2tOT05vdmQtSi00SXN0U2I1Uzhn?oc=5",
+      "title": "Poor internet may limit AI learning in J&K - Rising Kashmir",
+      "description": "Poor internet may limit AI learning in J&K&nbsp;&nbsp;Rising Kashmir",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb1JFaEdIV2ljTHByR0NGMFd1SHJHdnM2VXQ4WF9ZaEo2Z3pWSjI0NG1qaWJiTk5KRGFfeVNfX1BQbnhhQkJlZ29wTmpPNnpmQU5FYjNJZ1RkUFoxV1E1VWhlajZ5V3c5eFhMQ2hzTVdVX1BYZ3RnQl9ra1dSYVptUjJoRFF6X2tOT05vdmQtSi00SXN0U2I1Uzhn?oc=5",
+      "source": "Google News",
+      "topic": "ai",
+      "topicLabel": "AI",
+      "publishedAt": "2026-12-19T19:38:37.000Z"
+    },
+    {
+      "id": "ai-https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWs2cndrSEI1bXR5YlE1aEJXUERKajVtamdYemhqWWM1Y2Q2RXlfM3BaY3JuQVhVN2JkRTJKV2FLWGhZS1hEeGtrXzRQVS1HN3NxWHQtX25zU182d24zZE9GcEg0cHF2VFlhZ0licGF5dUlDS2NDand4bHVrX2JkMTlsbw?oc=5",
+      "title": "How Is Artificial Intelligence Changing My Classroom as a Teacher? - Notre Dame de Namur University",
+      "description": "How Is Artificial Intelligence Changing My Classroom as a Teacher?&nbsp;&nbsp;Notre Dame de Namur University",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWs2cndrSEI1bXR5YlE1aEJXUERKajVtamdYemhqWWM1Y2Q2RXlfM3BaY3JuQVhVN2JkRTJKV2FLWGhZS1hEeGtrXzRQVS1HN3NxWHQtX25zU182d24zZE9GcEg0cHF2VFlhZ0licGF5dUlDS2NDand4bHVrX2JkMTlsbw?oc=5",
+      "source": "Google News",
+      "topic": "ai",
+      "topicLabel": "AI",
+      "publishedAt": "2026-12-19T07:45:03.000Z"
+    },
+    {
+      "id": "ai-https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaFRKTHNwOEQ0THVTZjBjc3RGY2lucWV1Y1VUNERQckZsOHRMN2dTZFc4cUdkQktsOHVQbWhhVWNfWHdqU2Q1MVdwNmhDcmhFTWlWRGN6enozaUg0WWhoZ2VXX19Zam1WSGt0VWZackprU0pLTktGbFU2and6MDBJVG5tR052MHhLNWNQQUxLb2EwTEhERHFINzgyYnJjSElwRlhYWTlZS1dIb2g1VzNSbzVrZXU0MmVwbjFpcjVDb1d5eEVuMkdHYktjYXoyajVmdXfSAdcBQVVfeXFMUHVESHlkTXdTZFlvZEVOeG5rajlBSDhvbTY3U2xrZmZ1MFNpTzk4SGFIQVI2RWZZVXJRdlctQldqOFdNYnJJd0dWUUhTekRjZGZqX0FwMTlvT3ZWMF9SMndJRmNQN3Zpd0UydF9IWlM1ZlY5cnVtNXVoeGFRdmhWM1plc1RITXB5ZmJaSXNlcVB3UHRLNmE5ay1Ic1dWUUZaMEtxWXpNSTV3ZldtQUVBOFN6R2M4T0JlNVJVUVA0SHNhV3VHSEc0TUF6cnZEel9QMWxmVmVBSjA?oc=5",
+      "title": "IIM Mumbai to get Rs 27.5 crore CSR commitment from Nayara Energy - ET Education",
+      "description": "IIM Mumbai to get Rs 27.5 crore CSR commitment from Nayara Energy&nbsp;&nbsp;ET Education",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaFRKTHNwOEQ0THVTZjBjc3RGY2lucWV1Y1VUNERQckZsOHRMN2dTZFc4cUdkQktsOHVQbWhhVWNfWHdqU2Q1MVdwNmhDcmhFTWlWRGN6enozaUg0WWhoZ2VXX19Zam1WSGt0VWZackprU0pLTktGbFU2and6MDBJVG5tR052MHhLNWNQQUxLb2EwTEhERHFINzgyYnJjSElwRlhYWTlZS1dIb2g1VzNSbzVrZXU0MmVwbjFpcjVDb1d5eEVuMkdHYktjYXoyajVmdXfSAdcBQVVfeXFMUHVESHlkTXdTZFlvZEVOeG5rajlBSDhvbTY3U2xrZmZ1MFNpTzk4SGFIQVI2RWZZVXJRdlctQldqOFdNYnJJd0dWUUhTekRjZGZqX0FwMTlvT3ZWMF9SMndJRmNQN3Zpd0UydF9IWlM1ZlY5cnVtNXVoeGFRdmhWM1plc1RITXB5ZmJaSXNlcVB3UHRLNmE5ay1Ic1dWUUZaMEtxWXpNSTV3ZldtQUVBOFN6R2M4T0JlNVJVUVA0SHNhV3VHSEc0TUF6cnZEel9QMWxmVmVBSjA?oc=5",
+      "source": "Google News",
+      "topic": "ai",
+      "topicLabel": "AI",
+      "publishedAt": "2026-12-19T14:37:58.000Z"
+    },
+    {
+      "id": "ai-https://news.google.com/rss/articles/CBMiowFBVV95cUxQN09VQnU3SHVJZExHZk5hNExKb0s1MW9vTWxSWUhXbVdKLWJNcVBCUzh3dVI2eExFMmtJcmhZTjBWN2dzQlBhczRfTFRMQlFsQVNPbko3eFdiUzVUNlprcTlfMEVvY3U1NWNuTnlta1pxTngyamJ4bHA3NTI5UUtTb3hpMUl4TlJsODNtbVFwMElvQW5oNDduNk9Vd3JmNVpGTnpj?oc=5",
+      "title": "Chemistry AI Review Finds Promise Alongside Data and Interpretability Limits - Bioengineer.org",
+      "description": "Chemistry AI Review Finds Promise Alongside Data and Interpretability Limits&nbsp;&nbsp;Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN09VQnU3SHVJZExHZk5hNExKb0s1MW9vTWxSWUhXbVdKLWJNcVBCUzh3dVI2eExFMmtJcmhZTjBWN2dzQlBhczRfTFRMQlFsQVNPbko3eFdiUzVUNlprcTlfMEVvY3U1NWNuTnlta1pxTngyamJ4bHA3NTI5UUtTb3hpMUl4TlJsODNtbVFwMElvQW5oNDduNk9Vd3JmNVpGTnpj?oc=5",
+      "source": "Google News",
+      "topic": "ai",
+      "topicLabel": "AI",
+      "publishedAt": "2026-12-19T23:26:05.000Z"
+    },
+    {
+      "id": "ai-https://news.google.com/rss/articles/CBMibkFVX3lxTE1uaVVFZHdZbXFXZU1ucURWLVd3aEdIUFNQTFo4ZHF6VnN2emsydkt1WU9qY0ZybG1SNnBTTnVUSE82Tm8yUnpRX1I5S01TUjRJcENsUXY3VHR2THRpTDRwRmVWbnRBcDJ3T3p0c2Z3?oc=5",
+      "title": "FICCI Telangana Education Conclave calls for human-centric AI learning - Telangana Today",
+      "description": "FICCI Telangana Education Conclave calls for human-centric AI learning&nbsp;&nbsp;Telangana Today",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uaVVFZHdZbXFXZU1ucURWLVd3aEdIUFNQTFo4ZHF6VnN2emsydkt1WU9qY0ZybG1SNnBTTnVUSE82Tm8yUnpRX1I5S01TUjRJcENsUXY3VHR2THRpTDRwRmVWbnRBcDJ3T3p0c2Z3?oc=5",
+      "source": "Google News",
+      "topic": "ai",
+      "topicLabel": "AI",
+      "publishedAt": "2026-12-19T12:46:11.000Z"
+    },
+    {
+      "id": "ai-https://news.google.com/rss/articles/CBMikAFBVV95cUxNVlVvZDlDRGtqamZ2VGdDOVk1VklqYlJpSTJ6VU5CNWlEMVdSclM5NXd2T0QxS1BVZWlxdGtuTU90QTVBSGltdEY3NDBIa0JZa29jMjJkeVJPOWc4am9OYnlkVTMyQzIyZkN4UkhRaF9UQjVPcDA2eHZ3Y25aRGo5U1EyZFprVmVVZktaU08yNXU?oc=5",
+      "title": "As OpenAI’s Revenue Flatlines, Sam Altman Is Attacking a Random Person on Twitter - Futurism",
+      "description": "As OpenAI’s Revenue Flatlines, Sam Altman Is Attacking a Random Person on Twitter&nbsp;&nbsp;Futurism",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVlVvZDlDRGtqamZ2VGdDOVk1VklqYlJpSTJ6VU5CNWlEMVdSclM5NXd2T0QxS1BVZWlxdGtuTU90QTVBSGltdEY3NDBIa0JZa29jMjJkeVJPOWc4am9OYnlkVTMyQzIyZkN4UkhRaF9UQjVPcDA2eHZ3Y25aRGo5U1EyZFprVmVVZktaU08yNXU?oc=5",
+      "source": "Google News",
+      "topic": "ai",
+      "topicLabel": "AI",
+      "publishedAt": "2026-12-19T19:50:00.000Z"
+    },
+    {
+      "id": "tech-https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "description": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data\nComments URL: https://news.ycombinator.com/item?id=50973175\nPoints: 18\n# Comments: 0",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-19T03:07:18.000Z"
+      "publishedAt": "2026-12-20T03:36:13.000Z"
     },
     {
-      "id": "tech-https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "title": "Expanding our safeguards on AI research",
-      "description": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research\nComments URL: https://news.ycombinator.com/item?id=50960304\nPoints: 246\n# Comments: 202",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "id": "tech-https://compute.cheap/models/deepseek-v4-1-flash",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "description": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash\nComments URL: https://news.ycombinator.com/item?id=50972876\nPoints: 120\n# Comments: 51",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-19T01:45:19.000Z"
+      "publishedAt": "2026-12-20T02:44:21.000Z"
     },
     {
-      "id": "tech-https://weirdware.io/aurora/cyberpunk-performance.html",
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "description": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html\nComments URL: https://news.ycombinator.com/item?id=50960211\nPoints: 122\n# Comments: 73",
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "id": "tech-https://github.com/gianklug/esp-dect",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "description": "Article URL: https://github.com/gianklug/esp-dect\nComments URL: https://news.ycombinator.com/item?id=50972864\nPoints: 23\n# Comments: 1",
+      "url": "https://github.com/gianklug/esp-dect",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-19T01:31:44.000Z"
+      "publishedAt": "2026-12-20T02:43:03.000Z"
     },
     {
-      "id": "tech-https://dev.meta.ai/models/muse-video",
-      "title": "Muse Video 2",
-      "description": "Article URL: https://dev.meta.ai/models/muse-video\nComments URL: https://news.ycombinator.com/item?id=50960160\nPoints: 79\n# Comments: 60",
-      "url": "https://dev.meta.ai/models/muse-video",
+      "id": "tech-https://www.daniellitt.com/research-preview/",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "description": "Article URL: https://www.daniellitt.com/research-preview/\nComments URL: https://news.ycombinator.com/item?id=50972693\nPoints: 193\n# Comments: 35",
+      "url": "https://www.daniellitt.com/research-preview/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-19T01:23:13.000Z"
+      "publishedAt": "2026-12-20T02:16:33.000Z"
     },
     {
-      "id": "tech-https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "description": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/\nComments URL: https://news.ycombinator.com/item?id=50958822\nPoints: 389\n# Comments: 91",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "id": "tech-https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "description": "https://github.com/openai/math/tree/82134501e62799757b9ca899...\n\nComments URL: https://news.ycombinator.com/item?id=50972208\nPoints: 158\n# Comments: 133",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-18T23:17:24.000Z"
+      "publishedAt": "2026-12-20T00:59:15.000Z"
     },
     {
-      "id": "tech-https://arxiv.org/abs/2612.14168",
-      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
-      "description": "Article URL: https://arxiv.org/abs/2612.14168\nComments URL: https://news.ycombinator.com/item?id=50958793\nPoints: 25\n# Comments: 3",
-      "url": "https://arxiv.org/abs/2612.14168",
+      "id": "tech-https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title": "Don't pay Claude API rates",
+      "description": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\nComments URL: https://news.ycombinator.com/item?id=50971112\nPoints: 590\n# Comments: 277",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-18T23:14:46.000Z"
+      "publishedAt": "2026-12-19T22:47:07.000Z"
     },
     {
-      "id": "tech-https://arxiv.org/abs/2612.28930",
-      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
-      "description": "Article URL: https://arxiv.org/abs/2612.28930\nComments URL: https://news.ycombinator.com/item?id=50958326\nPoints: 69\n# Comments: 2",
-      "url": "https://arxiv.org/abs/2612.28930",
+      "id": "tech-https://sshu.sh/",
+      "title": "SSHush – a policy-aware SSH agent",
+      "description": "Article URL: https://sshu.sh/\nComments URL: https://news.ycombinator.com/item?id=50970919\nPoints: 47\n# Comments: 14",
+      "url": "https://sshu.sh/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-18T22:32:29.000Z"
+      "publishedAt": "2026-12-19T22:27:57.000Z"
     },
     {
-      "id": "tech-https://immich.app/blog/v4.0.0-release",
-      "title": "Immich v4.0",
-      "description": "Article URL: https://immich.app/blog/v4.0.0-release\nComments URL: https://news.ycombinator.com/item?id=50957839\nPoints: 228\n# Comments: 90",
-      "url": "https://immich.app/blog/v4.0.0-release",
+      "id": "tech-https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "description": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/\nComments URL: https://news.ycombinator.com/item?id=50969998\nPoints: 61\n# Comments: 23",
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-18T21:51:46.000Z"
+      "publishedAt": "2026-12-19T20:49:45.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMikwFBVV95cUxOd3FxWC1pOVp3eDNSODRiX3VRQ0F2VXZLa2ZLWXQyMDd2VE9XV2I1Wl84WFU4VVlNbW5LSWJHS1pVTDlxcmc0a3VqczhMczBLR05IbjJaZDFpYXhWeUtHVldOY0tfVVlqUkQ0Tlo1VERHTnVxOHNWMzhrelFOVFBoUHlWRFZEekpyTnFTSzFKdVptY1U?oc=5",
-      "title": "Six Bills Listed for Parliament’s Winter Session Starting Monday - Goa Chronicle",
-      "description": "Six Bills Listed for Parliament’s Winter Session Starting Monday&nbsp;&nbsp;Goa Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd3FxWC1pOVp3eDNSODRiX3VRQ0F2VXZLa2ZLWXQyMDd2VE9XV2I1Wl84WFU4VVlNbW5LSWJHS1pVTDlxcmc0a3VqczhMczBLR05IbjJaZDFpYXhWeUtHVldOY0tfVVlqUkQ0Tlo1VERHTnVxOHNWMzhrelFOVFBoUHlWRFZEekpyTnFTSzFKdVptY1U?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcWNMYmlhZlZBejNmdlhLUG9ObWt0ZHZ5RVI4RTZmRG56X28wazFGMXktVTRaUW1jbVBNSE84Y05ESjh5RW1LUmtGMVRaRC1weXlyUk5lUXp1c2hGVUpKMC01RnFjMEs1LUxWSGhDZS0wWDBkMjU1aTNxaXFZamhYR05QVVFjX25Kb0lrT3BJekdJeUs5eVJvdGstRGhnWHNLNGIwQkRYU0FPM1BjcFN6bW9fZlRfeEF4OFREODZqZFdublhUdDlpSmtsdkh2d1d6cHhr0gHaAUFVX3lxTE5JSzFtMVVzbWo4SXhtSVpZbWtRb3k4TThnQm9fYTJYbVZTNDlkU3hGWDJoNjJzUUJnZXN1QTloSjhvSkxSYkMxSFE1S0ZaQnJPR3hxa3pBSXVNVVFVX242YkVNam9XOWpjUkU3UG1Nejh3X0VKM0JnMjlqMzluZVRDRmdlYW44MXgwRjFZbTdCQklTcVd0eTNRS21WZWVlNVV1QThxNS1sYlQ3YXE3WS1qWjVrVzkxUjBnc19JVnhTRzJGdzlrUzVHX3p1R19CcnFnRW8wVWxoYURB?oc=5",
+      "title": "UPSC Weekly Current Affairs Quiz (December 13 – December 19): 10 key questions with detailed answers for Prelims 2027 - The Indian Express",
+      "description": "UPSC Weekly Current Affairs Quiz (December 13 – December 19): 10 key questions with detailed answers for Prelims 2027&nbsp;&nbsp;The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcWNMYmlhZlZBejNmdlhLUG9ObWt0ZHZ5RVI4RTZmRG56X28wazFGMXktVTRaUW1jbVBNSE84Y05ESjh5RW1LUmtGMVRaRC1weXlyUk5lUXp1c2hGVUpKMC01RnFjMEs1LUxWSGhDZS0wWDBkMjU1aTNxaXFZamhYR05QVVFjX25Kb0lrT3BJekdJeUs5eVJvdGstRGhnWHNLNGIwQkRYU0FPM1BjcFN6bW9fZlRfeEF4OFREODZqZFdublhUdDlpSmtsdkh2d1d6cHhr0gHaAUFVX3lxTE5JSzFtMVVzbWo4SXhtSVpZbWtRb3k4TThnQm9fYTJYbVZTNDlkU3hGWDJoNjJzUUJnZXN1QTloSjhvSkxSYkMxSFE1S0ZaQnJPR3hxa3pBSXVNVVFVX242YkVNam9XOWpjUkU3UG1Nejh3X0VKM0JnMjlqMzluZVRDRmdlYW44MXgwRjFZbTdCQklTcVd0eTNRS21WZWVlNVV1QThxNS1sYlQ3YXE3WS1qWjVrVzkxUjBnc19JVnhTRzJGdzlrUzVHX3p1R19CcnFnRW8wVWxoYURB?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-19T04:17:41.000Z"
+      "publishedAt": "2026-12-19T15:40:40.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMi7gFBVV95cUxQd1ZFX2ZENDcycmpndmgtLVVqUUdsVnQ3U0c1M3hKZ2V6RWNBQWdMTDJsWFlHUG12NmlENk01QlFldkNrUU5iTmMzRzBtbmE1QUJZMWhJTDRRdzFhSm5NWjJXRFZLVS0tYnl0VnBZdDJhQWpnNHBkMkdqNnkzNUlWUUI0ZFVoektLWTM1YzJaSFRTSzVsbk93U2RoNHMyem5rYUZTc1VqRDFGMDgzYTVQWUcwaFB5dUVKRXBSNTV6RmlHMkIwZ09IcnVZNFJfWHZIZ2dyZWFRb2IyUDBYZ2VqVjRzekp4Ry1yanBya0lR?oc=5",
-      "title": "Bab-el-Mandeb strait and the Gulf of Aden: India's route to Europe - Decode Civils",
-      "description": "Bab-el-Mandeb strait and the Gulf of Aden: India's route to Europe&nbsp;&nbsp;Decode Civils",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQd1ZFX2ZENDcycmpndmgtLVVqUUdsVnQ3U0c1M3hKZ2V6RWNBQWdMTDJsWFlHUG12NmlENk01QlFldkNrUU5iTmMzRzBtbmE1QUJZMWhJTDRRdzFhSm5NWjJXRFZLVS0tYnl0VnBZdDJhQWpnNHBkMkdqNnkzNUlWUUI0ZFVoektLWTM1YzJaSFRTSzVsbk93U2RoNHMyem5rYUZTc1VqRDFGMDgzYTVQWUcwaFB5dUVKRXBSNTV6RmlHMkIwZ09IcnVZNFJfWHZIZ2dyZWFRb2IyUDBYZ2VqVjRzekp4Ry1yanBya0lR?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMiW0FVX3lxTE81bEp2Vl9sU0IxdEZPNEJERVZQN1pEa0p2WmkyaXg1YXMycFg0TWpjdXZ2M2w4Rmw0cmdBOTh4UjBFaUJzaldWVm5HUzgzNXU4RkVESWNyenNTSWs?oc=5",
+      "title": "MICE Tourism in India - ClearIAS",
+      "description": "MICE Tourism in India&nbsp;&nbsp;ClearIAS",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81bEp2Vl9sU0IxdEZPNEJERVZQN1pEa0p2WmkyaXg1YXMycFg0TWpjdXZ2M2w4Rmw0cmdBOTh4UjBFaUJzaldWVm5HUzgzNXU4RkVESWNyenNTSWs?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-19T01:30:05.000Z"
+      "publishedAt": "2026-12-19T18:04:42.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYkUzMHJBbHYyQ3J3S3hRQWh1VTRyRkdkMmgxaUZrbWpJME1QcmNfTEdBS3dKM0RIZ1BNQk1ETldoaFBfeVZ3YjVCWmpYV3VNVFYtQU1LWWF0ejM0X1VOVm9uR0NlQllZQ2xIaG9jZ2JweWpLN0VsdUMxYUp2bFU3dkFZRE8zT1p0ekpj?oc=5",
-      "title": "Modi Speaks With Israel’s New Prime Minister Gadi Eisenkot - Goa Chronicle",
-      "description": "Modi Speaks With Israel’s New Prime Minister Gadi Eisenkot&nbsp;&nbsp;Goa Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYkUzMHJBbHYyQ3J3S3hRQWh1VTRyRkdkMmgxaUZrbWpJME1QcmNfTEdBS3dKM0RIZ1BNQk1ETldoaFBfeVZ3YjVCWmpYV3VNVFYtQU1LWWF0ejM0X1VOVm9uR0NlQllZQ2xIaG9jZ2JweWpLN0VsdUMxYUp2bFU3dkFZRE8zT1p0ekpj?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMigwJBVV95cUxNdGNNMTl1UUVpdnUwalNGRjNtNUpQQnIzZm12VThzRE1SNXFtZHZJa2FzenNMV3UyM1gwYVc2eW5RV2QwNFFZT05Rdk9EdEdfMTFyUXB3NVdEaFVuY3VSUWtFY2ZUM2JacHpmMzFMNERlM3l5d2FIczlYUGxQSnVRYmVHTnY4NXI5cnh6UUJfR2NDUTZuTkUwbTlGeWNscEZrN0N3a2RITnhXNjVaWERCTk5VekZSSFNvakpaMWQzbGRzS0huYWJ2UFRxZ1VsSk9Fc0M3bUVVTzhaSVlqSWk3cTNteE1hOW83RDdNZlRfTGNtbmlDQ2JuZUVZNGZkVFN2TS1Z?oc=5",
+      "title": "Corporate Average Fuel Economy (CAFE) norms: India's fleet-average standard for cars - Decode Civils",
+      "description": "Corporate Average Fuel Economy (CAFE) norms: India's fleet-average standard for cars&nbsp;&nbsp;Decode Civils",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdGNNMTl1UUVpdnUwalNGRjNtNUpQQnIzZm12VThzRE1SNXFtZHZJa2FzenNMV3UyM1gwYVc2eW5RV2QwNFFZT05Rdk9EdEdfMTFyUXB3NVdEaFVuY3VSUWtFY2ZUM2JacHpmMzFMNERlM3l5d2FIczlYUGxQSnVRYmVHTnY4NXI5cnh6UUJfR2NDUTZuTkUwbTlGeWNscEZrN0N3a2RITnhXNjVaWERCTk5VekZSSFNvakpaMWQzbGRzS0huYWJ2UFRxZ1VsSk9Fc0M3bUVVTzhaSVlqSWk3cTNteE1hOW83RDdNZlRfTGNtbmlDQ2JuZUVZNGZkVFN2TS1Z?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-19T04:18:24.000Z"
+      "publishedAt": "2026-12-20T01:30:04.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUDBuQVdEMDVNa1MwbWtETV9xUkdGTFNYR094VmoxVnkwUVNXNmJkZk83ZmtfVkltMi1pWXltcXVtbnFjNjNDQjBsUkFYeW9BaEdjR2JIQ0FmaEZWb2lIc1lJZ1c2X1hrTmVEX1lTaHI0NDM5bk1nWTlaOWpHekdUSWphdjRhck5iR3JnbUVhdlVtQUdMNm1pVFFsNlNFZ05ZRmd4WkE0R1ZhOW5iTWhRQldOTlpnYzJ1Um9JRnJYWDc4NHMzYmw0Y3ZEMUdta3Vua0tVOU90MkZXYlViMmxkTDR0TE5Hc1luN0ppNWpua1p1ajA?oc=5",
-      "title": "ONGC Videsh, Reliance, Repsol sign contract for Orinoco Oil Belt block - Decode Civils",
-      "description": "ONGC Videsh, Reliance, Repsol sign contract for Orinoco Oil Belt block&nbsp;&nbsp;Decode Civils",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUDBuQVdEMDVNa1MwbWtETV9xUkdGTFNYR094VmoxVnkwUVNXNmJkZk83ZmtfVkltMi1pWXltcXVtbnFjNjNDQjBsUkFYeW9BaEdjR2JIQ0FmaEZWb2lIc1lJZ1c2X1hrTmVEX1lTaHI0NDM5bk1nWTlaOWpHekdUSWphdjRhck5iR3JnbUVhdlVtQUdMNm1pVFFsNlNFZ05ZRmd4WkE0R1ZhOW5iTWhRQldOTlpnYzJ1Um9JRnJYWDc4NHMzYmw0Y3ZEMUdta3Vua0tVOU90MkZXYlViMmxkTDR0TE5Hc1luN0ppNWpua1p1ajA?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMib0FVX3lxTE5uSEExMFo4SC1LMG1PX2trbkZHSnVQS2NNWkZPQlNwZlBscDBCVW0zcDBUMm9QVENERXZMcU9kM1V6M0VfN0VqS0ZYeGQydTZnUVowVEtYZWtqeHdBOUFlaERsak9PR1dDUVE3WGVpVQ?oc=5",
+      "title": "Daily JAMMU & KASHMIR Current Affairs for JKAS Exam (20-12-2026) - Drishti IAS",
+      "description": "Daily JAMMU & KASHMIR Current Affairs for JKAS Exam (20-12-2026)&nbsp;&nbsp;Drishti IAS",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uSEExMFo4SC1LMG1PX2trbkZHSnVQS2NNWkZPQlNwZlBscDBCVW0zcDBUMm9QVENERXZMcU9kM1V6M0VfN0VqS0ZYeGQydTZnUVowVEtYZWtqeHdBOUFlaERsak9PR1dDUVE3WGVpVQ?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-19T01:30:02.000Z"
+      "publishedAt": "2026-12-19T18:31:46.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMilgFBVV95cUxObzkwZmFISDcxSVV2aWJPd05JMmRmTkJySHQ5bnU3QTc1VndIcnlJS1YwQm85cjdQLXVPdFhYbk5GRmJnWHRlV3pOcHQ4X0x5WjVYbjJSd1gxQm5tNnJnV0tGdEc3TGlmUDNVcXY2elRZcmZETEJaUFJwSEM4VWtmcmFKU0lDMHIzUmhvQlZJLTNtN251VHc?oc=5",
-      "title": "Rupee Touches One-Week Low as Companies Buy Dollars to Repay Debt - Goa Chronicle",
-      "description": "Rupee Touches One-Week Low as Companies Buy Dollars to Repay Debt&nbsp;&nbsp;Goa Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObzkwZmFISDcxSVV2aWJPd05JMmRmTkJySHQ5bnU3QTc1VndIcnlJS1YwQm85cjdQLXVPdFhYbk5GRmJnWHRlV3pOcHQ4X0x5WjVYbjJSd1gxQm5tNnJnV0tGdEc3TGlmUDNVcXY2elRZcmZETEJaUFJwSEM4VWtmcmFKU0lDMHIzUmhvQlZJLTNtN251VHc?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMid0FVX3lxTE1kMm5OOTZ2OXB5MGtzM0d2cXZUdEpUenhVNDFUdk9fc2x0MGlvUG5FQmhpU3VCSUJvU2RGZUlJUjJBWlVVMmthdGRpWHlYYzBCSW54b01saUlxVUZyXzNsWlBPeXMxSW1mdlNyRUJ3MjRxVWdwODR3?oc=5",
+      "title": "Asian Games 2026 - Press Information Bureau",
+      "description": "Asian Games 2026&nbsp;&nbsp;Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kMm5OOTZ2OXB5MGtzM0d2cXZUdEpUenhVNDFUdk9fc2x0MGlvUG5FQmhpU3VCSUJvU2RGZUlJUjJBWlVVMmthdGRpWHlYYzBCSW54b01saUlxVUZyXzNsWlBPeXMxSW1mdlNyRUJ3MjRxVWdwODR3?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-19T04:22:07.000Z"
+      "publishedAt": "2026-12-19T17:20:20.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMinAFBVV95cUxOOEJqQjV2SndvVmgtYzFmWDhEa0ZKbFpoV0xGNEpIRFE4WHlNbUlxLS00LXhkTTlMbUxLRGItclJ1QktpbFV0cmQ0UnVza3V0bUZRRS1Ba1dHMENkdlBac1dlUUswcTdZQVJfZjhCMy1NTzlpYmxwZ2ItSENqUW5WWkdGNFZxRG95QlpRa1FYVW0xRFdFU19VN0RPemE?oc=5",
-      "title": "India Claims First Men’s World Team Squash Medal After France Semifinal - Goa Chronicle",
-      "description": "India Claims First Men’s World Team Squash Medal After France Semifinal&nbsp;&nbsp;Goa Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOEJqQjV2SndvVmgtYzFmWDhEa0ZKbFpoV0xGNEpIRFE4WHlNbUlxLS00LXhkTTlMbUxLRGItclJ1QktpbFV0cmQ0UnVza3V0bUZRRS1Ba1dHMENkdlBac1dlUUswcTdZQVJfZjhCMy1NTzlpYmxwZ2ItSENqUW5WWkdGNFZxRG95QlpRa1FYVW0xRFdFU19VN0RPemE?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcHBDaFNvOXlxSzBFM2JDNGQzVUNlRV9ONW5VdzhtV24yeXNmR3o5cUJDQ2YtYUtGM2FhSHZuNm1BX0d3N1BYY2ZJbTJ5LXkwOHBOT25naUhrci15Z3J3X0dwZHdpdHBHNDB4QjJ5d0o5TTQxWS1sanh5aFowQmxNNXBYRXZlZ0l5OU9ld25Mbm1YYTJzYWVpRmhra2Vpbk5yS0dBT0NYdEJFNk9YX2pTV2V4WWROSEVoZGF4UUNFNHdaVThYcjNnS3Q5ZkY2WU02TFloQlVjTzVCaWxwYnlVS01vdU5EXzNXNzhMY1VYVW0xTncyQTZR0gH-AUFVX3lxTE5CNlVqRnZGZm5YNlRMZkFJU09MaU9vOWp4N19NTjd1d0lHdVB1RXVsZmJGT2pWNDFNQ3BBekU0amp1aEtyVlM4MTdZSEFvWnhJNE5lMUlXVEVCLUlqazlnVFpvRDZ3YS1tLVVrY3VERHFCNEVXU0lJWnVYMmFJZGgwbGNEckZqdFlKeE16TkdZYmc1LXg4ZEEweVliRTQ3aUlVMW54b0VadUZBZVUxTFBpZFFGQnVoNTBPT0g3V05CdTFSSHY2cHIzNXRXOVpUakY3MkZMTmZLUnhSWHlpZ0p3bnpfcTlBMnZuVUdSbUZEUFpvcVRZSEs3OGVoRDZR?oc=5",
+      "title": "Virat Kohli Becomes Second Indian to Score 17,000 Runs in List A Cricket: Check Full List of Top Run-Scorers - Jagran Josh",
+      "description": "Virat Kohli Becomes Second Indian to Score 17,000 Runs in List A Cricket: Check Full List of Top Run-Scorers&nbsp;&nbsp;Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcHBDaFNvOXlxSzBFM2JDNGQzVUNlRV9ONW5VdzhtV24yeXNmR3o5cUJDQ2YtYUtGM2FhSHZuNm1BX0d3N1BYY2ZJbTJ5LXkwOHBOT25naUhrci15Z3J3X0dwZHdpdHBHNDB4QjJ5d0o5TTQxWS1sanh5aFowQmxNNXBYRXZlZ0l5OU9ld25Mbm1YYTJzYWVpRmhra2Vpbk5yS0dBT0NYdEJFNk9YX2pTV2V4WWROSEVoZGF4UUNFNHdaVThYcjNnS3Q5ZkY2WU02TFloQlVjTzVCaWxwYnlVS01vdU5EXzNXNzhMY1VYVW0xTncyQTZR0gH-AUFVX3lxTE5CNlVqRnZGZm5YNlRMZkFJU09MaU9vOWp4N19NTjd1d0lHdVB1RXVsZmJGT2pWNDFNQ3BBekU0amp1aEtyVlM4MTdZSEFvWnhJNE5lMUlXVEVCLUlqazlnVFpvRDZ3YS1tLVVrY3VERHFCNEVXU0lJWnVYMmFJZGgwbGNEckZqdFlKeE16TkdZYmc1LXg4ZEEweVliRTQ3aUlVMW54b0VadUZBZVUxTFBpZFFGQnVoNTBPT0g3V05CdTFSSHY2cHIzNXRXOVpUakY3MkZMTmZLUnhSWHlpZ0p3bnpfcTlBMnZuVUdSbUZEUFpvcVRZSEs3OGVoRDZR?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-19T04:20:29.000Z"
+      "publishedAt": "2026-12-20T04:53:59.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMimAFBVV95cUxPNlBUczFGdGlHYjl6VThtUEhWNW9vd0d3ZVRiUDB6SXhYLVlob2w5Z2RrV21QdGlmeXh3blo5SVFUQjAzWl9RY3ZfODBzNU4wbG4tZVBkSUFUbWVJTU04dU5BUGxyNVFCcTBZUkQ2SzVycGdUeVlORXl5NDVGN2gwNmY2bTBYSW1rMjdJU0VwNmc0UjZOTDk1cA?oc=5",
-      "title": "Japan’s Defence Expansion Raises Demands on Industry and Recruitment - Goa Chronicle",
-      "description": "Japan’s Defence Expansion Raises Demands on Industry and Recruitment&nbsp;&nbsp;Goa Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNlBUczFGdGlHYjl6VThtUEhWNW9vd0d3ZVRiUDB6SXhYLVlob2w5Z2RrV21QdGlmeXh3blo5SVFUQjAzWl9RY3ZfODBzNU4wbG4tZVBkSUFUbWVJTU04dU5BUGxyNVFCcTBZUkQ2SzVycGdUeVlORXl5NDVGN2gwNmY2bTBYSW1rMjdJU0VwNmc0UjZOTDk1cA?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTzJsaXdFWEo5UmtPT2tCT25pWkplN0NwYy1iWVlnUWlaal8yb0FURUpjeXJoS0JFR2pxT0FpdnZ4UHM5ZE13a05ueE9fMFQ4dUlUUzJGelJBZGRRRDViZFBJS0NvSkg0YlZ2N0pZUmdGMi1fSlliakpBVXlVcFVxdHJJSkpEMEdOdGFNcGdqaUExVEc5OXhkdlVsbEZhNGpaOWczT2tTaVc2T3ktX3A5S2lWYllkX3F6?oc=5",
+      "title": "World Bank raises India’s growth forecast from 6.3 to 6.6 percent for current financial year - News On AIR",
+      "description": "World Bank raises India’s growth forecast from 6.3 to 6.6 percent for current financial year&nbsp;&nbsp;News On AIR",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTzJsaXdFWEo5UmtPT2tCT25pWkplN0NwYy1iWVlnUWlaal8yb0FURUpjeXJoS0JFR2pxT0FpdnZ4UHM5ZE13a05ueE9fMFQ4dUlUUzJGelJBZGRRRDViZFBJS0NvSkg0YlZ2N0pZUmdGMi1fSlliakpBVXlVcFVxdHJJSkpEMEdOdGFNcGdqaUExVEc5OXhkdlVsbEZhNGpaOWczT2tTaVc2T3ktX3A5S2lWYllkX3F6?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-19T04:25:28.000Z"
+      "publishedAt": "2026-12-20T01:41:50.000Z"
     },
     {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMipgFBVV95cUxQcmNMT19JZ1pCVVFYeEhFZkVIeXlLZ2JscVF3ZllvU0tNT0hsYlNobkh5QTRhRWhiTjdNT0UwQ3ZrN09ibEtqd2hFamZSRGZqdW05ZjFjYl90WVFjcTloN2dCc3U2ckl2N3daUWZ6NnlHdXAxOGpJVGxDdG1jSTI3bEY1dzllNVdHOHF6NnVZUXFRYngxdVp4WTFXTnZMdTcxT3FxWndR?oc=5",
-      "title": "Aid Agencies Report Little Change in Gaza Access Under New Israeli Government - Goa Chronicle",
-      "description": "Aid Agencies Report Little Change in Gaza Access Under New Israeli Government&nbsp;&nbsp;Goa Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcmNMT19JZ1pCVVFYeEhFZkVIeXlLZ2JscVF3ZllvU0tNT0hsYlNobkh5QTRhRWhiTjdNT0UwQ3ZrN09ibEtqd2hFamZSRGZqdW05ZjFjYl90WVFjcTloN2dCc3U2ckl2N3daUWZ6NnlHdXAxOGpJVGxDdG1jSTI3bEY1dzllNVdHOHF6NnVZUXFRYngxdVp4WTFXTnZMdTcxT3FxWndR?oc=5",
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWFpBZndDMzNWZTcyMXVCczBlWmhOaXItc0hwRkJDNEhRTGQ1Vk01VTZFbHZJUjlfaGMwXzJGVkx5QWNmV0R5R2kwekh1ZzNINVZyMUVfVXgxSkk2b3FQMjl0MmhtMUVSZnRlY3dRNHBTZnI4ZWliSklMNDFZR1lvQmVTSDQ0MVdQ?oc=5",
+      "title": "UPSC Mains Current Affairs for 19 December 2026 - Vajiram & Ravi",
+      "description": "UPSC Mains Current Affairs for 19 December 2026&nbsp;&nbsp;Vajiram & Ravi",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWFpBZndDMzNWZTcyMXVCczBlWmhOaXItc0hwRkJDNEhRTGQ1Vk01VTZFbHZJUjlfaGMwXzJGVkx5QWNmV0R5R2kwekh1ZzNINVZyMUVfVXgxSkk2b3FQMjl0MmhtMUVSZnRlY3dRNHBTZnI4ZWliSklMNDFZR1lvQmVTSDQ0MVdQ?oc=5",
       "source": "Google News",
       "topic": "current-affairs",
       "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-19T04:24:20.000Z"
+      "publishedAt": "2026-12-19T05:54:51.000Z"
     }
   ]
 }
