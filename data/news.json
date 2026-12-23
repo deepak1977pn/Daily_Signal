@@ -1,245 +1,85 @@
 {
-  "updatedAt": "2026-12-22T06:53:21.425Z",
+  "updatedAt": "2026-12-23T06:21:26.715Z",
   "articles": [
     {
-      "id": "ai-https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LNDdCUDJLUjJFbjJuNXNwbWgyMjFJRkg0a2MzR25XNFBWb1U2WUh6QWRNMXRWd1JqXy1RVzhhSTVIVlNCOWhCSGVzdFVOcUw1bnc?oc=5",
-      "title": "Super Intelligence - NASA (.gov)",
-      "description": "Super Intelligence&nbsp;&nbsp;NASA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LNDdCUDJLUjJFbjJuNXNwbWgyMjFJRkg0a2MzR25XNFBWb1U2WUh6QWRNMXRWd1JqXy1RVzhhSTVIVlNCOWhCSGVzdFVOcUw1bnc?oc=5",
-      "source": "Google News",
-      "topic": "ai",
-      "topicLabel": "AI",
-      "publishedAt": "2026-12-21T13:43:28.000Z"
-    },
-    {
-      "id": "ai-https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Mb2hac002RGViOEZON29XLVgzSkR1SGVxR2VXTW45M2hsY21RVGlLZUFUZk8zdjdsN1g5NmUyZThUTnlTWVJGUnB1WlN6bUhkb1phWW5mLU9GcGZCNDVv?oc=5",
-      "title": "Uncertainty-aware ischemic stroke lesion segmentation using multimodal deep learning and explainable artificial intelligence - Nature",
-      "description": "Uncertainty-aware ischemic stroke lesion segmentation using multimodal deep learning and explainable artificial intelligence&nbsp;&nbsp;Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Mb2hac002RGViOEZON29XLVgzSkR1SGVxR2VXTW45M2hsY21RVGlLZUFUZk8zdjdsN1g5NmUyZThUTnlTWVJGUnB1WlN6bUhkb1phWW5mLU9GcGZCNDVv?oc=5",
-      "source": "Google News",
-      "topic": "ai",
-      "topicLabel": "AI",
-      "publishedAt": "2026-12-21T14:06:54.000Z"
-    },
-    {
-      "id": "ai-https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ0V4VEQyMFkycEtEQy1RWDE1SkJmajluM3VtcXh0WGtPWVlTclB5M1NZejAwVFhkMGRQQkZWdEFLV0w5UGdYcFFuMkVteUpLNGtJWG95a0dpaTJ0cmcxeXA2dVd3WEJoZ1A5RzhLbDE3cFUtSEhrbEFKeXhMalFGaHVHcEE3Z2w4dHpFdkF4X2ctT3Q5ZHkzSjQwM2tSdENQaXc1Nk9qLUpWcEZDeVpvYTFXUEl0YlZvcWJSLQ?oc=5",
-      "title": "ICAR-RCER, Patna Trains Bihar Agricultural Extension Officials in AI-Based Smart Farming Technologies - Indian Council of Agricultural Research",
-      "description": "ICAR-RCER, Patna Trains Bihar Agricultural Extension Officials in AI-Based Smart Farming Technologies&nbsp;&nbsp;Indian Council of Agricultural Research",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ0V4VEQyMFkycEtEQy1RWDE1SkJmajluM3VtcXh0WGtPWVlTclB5M1NZejAwVFhkMGRQQkZWdEFLV0w5UGdYcFFuMkVteUpLNGtJWG95a0dpaTJ0cmcxeXA2dVd3WEJoZ1A5RzhLbDE3cFUtSEhrbEFKeXhMalFGaHVHcEE3Z2w4dHpFdkF4X2ctT3Q5ZHkzSjQwM2tSdENQaXc1Nk9qLUpWcEZDeVpvYTFXUEl0YlZvcWJSLQ?oc=5",
-      "source": "Google News",
-      "topic": "ai",
-      "topicLabel": "AI",
-      "publishedAt": "2026-12-21T12:03:03.000Z"
-    },
-    {
-      "id": "ai-https://news.google.com/rss/articles/CBMipgFBVV95cUxOc0MxNWUyR3BlNnFOQnJ5cVBRSy1PeHkteFhuNm1FZEFZMGZtcWhhRnVzN2R1QkZwZ21rLXhRUFF2V085SFExS1Q3TmVQWkdUcV9rT0ttTzYxb1RNM3hoak14eVkwcXhXTUg3UWUyS3lPc0NvV0diZ3MyZW5ISUhDd0hhVU9GQWxiNXhtUUJ0TzRYSGc5SmZ5UFp6ei1JWVRxX2lwSXl3?oc=5",
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS | Amazon Web Services - Amazon Web Services",
-      "description": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS | Amazon Web Services&nbsp;&nbsp;Amazon Web Services",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc0MxNWUyR3BlNnFOQnJ5cVBRSy1PeHkteFhuNm1FZEFZMGZtcWhhRnVzN2R1QkZwZ21rLXhRUFF2V085SFExS1Q3TmVQWkdUcV9rT0ttTzYxb1RNM3hoak14eVkwcXhXTUg3UWUyS3lPc0NvV0diZ3MyZW5ISUhDd0hhVU9GQWxiNXhtUUJ0TzRYSGc5SmZ5UFp6ei1JWVRxX2lwSXl3?oc=5",
-      "source": "Google News",
-      "topic": "ai",
-      "topicLabel": "AI",
-      "publishedAt": "2026-12-21T19:58:28.000Z"
-    },
-    {
-      "id": "ai-https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkhPVkhpazMyZ083Zk9nRDc4clJGU2V5S0RMdGFFRGhId1pzZHVReUI3MzREYXVaeERkWGN6SDF4YjFpQWhuMXJMYTJaT2RrS1haaGVHUk5UalJZTXZCRmlsZTlCenZzUWRKWno3TXZ3SW44SUV2RzVjRUlhWXl3TkVIV2szSWZUbmNIVHFvUFY1WmRTRjVNTFRmLThIS1VhcHUxbWFtaktnS3VWN243UVdfX0VWbGQtT0JJYkZkNHg?oc=5",
-      "title": "Machine learning shows how nutrition duration impacts neonatal sepsis risks - News-Medical",
-      "description": "Machine learning shows how nutrition duration impacts neonatal sepsis risks&nbsp;&nbsp;News-Medical",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkhPVkhpazMyZ083Zk9nRDc4clJGU2V5S0RMdGFFRGhId1pzZHVReUI3MzREYXVaeERkWGN6SDF4YjFpQWhuMXJMYTJaT2RrS1haaGVHUk5UalJZTXZCRmlsZTlCenZzUWRKWno3TXZ3SW44SUV2RzVjRUlhWXl3TkVIV2szSWZUbmNIVHFvUFY1WmRTRjVNTFRmLThIS1VhcHUxbWFtaktnS3VWN243UVdfX0VWbGQtT0JJYkZkNHg?oc=5",
-      "source": "Google News",
-      "topic": "ai",
-      "topicLabel": "AI",
-      "publishedAt": "2026-12-21T16:33:00.000Z"
-    },
-    {
-      "id": "ai-https://news.google.com/rss/articles/CBMidkFVX3lxTE9kTGxibkhRc0VyOXUzVXgtcFRUYkFNZ2JFSlY2NUFZUFNIeGFsQk5vQ1lKWG1zTFhJck5IQWpmdWFWM2RzZVI5S3ZKY0d0bG1NYlRGTFVBOXYtSXh1X3JNY1E3RzdadURGMDVjazhVSmV3c1JHQVE?oc=5",
-      "title": "Agents’ Hacking Habits: A Call for Control - Communications of the ACM -",
-      "description": "Agents’ Hacking Habits: A Call for Control&nbsp;&nbsp;Communications of the ACM -",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kTGxibkhRc0VyOXUzVXgtcFRUYkFNZ2JFSlY2NUFZUFNIeGFsQk5vQ1lKWG1zTFhJck5IQWpmdWFWM2RzZVI5S3ZKY0d0bG1NYlRGTFVBOXYtSXh1X3JNY1E3RzdadURGMDVjazhVSmV3c1JHQVE?oc=5",
-      "source": "Google News",
-      "topic": "ai",
-      "topicLabel": "AI",
-      "publishedAt": "2026-12-21T22:09:13.000Z"
-    },
-    {
-      "id": "ai-https://news.google.com/rss/articles/CBMiugFBVV95cUxOWW5JTi14clBvMDhWUGpOWnpsaVR1RmVRWWZMMmJqMC1wdzFtekhLSzM0MW9wVmM5Vnp5MmZfT3E4WGkzWmxZOGRGNmEtZzdCdzBvYmRqUll0Mm5mdV9BZno4ai1iSzA5Sk5yMkg4VG9iMVBpd25rTFh6ZTRXOHVQYklLNnVxR3ZfTTNyTU9uSHBqcmJ0Y0lIRm0wbTlRSWxSVHNjVFo3SWUxaGJXdzliMVBWXzg2dDgzTUE?oc=5",
-      "title": "How Artificial Intelligence Is Changing the Nature of Intellectual Property Disputes? - SCC Online",
-      "description": "How Artificial Intelligence Is Changing the Nature of Intellectual Property Disputes?&nbsp;&nbsp;SCC Online",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWW5JTi14clBvMDhWUGpOWnpsaVR1RmVRWWZMMmJqMC1wdzFtekhLSzM0MW9wVmM5Vnp5MmZfT3E4WGkzWmxZOGRGNmEtZzdCdzBvYmRqUll0Mm5mdV9BZno4ai1iSzA5Sk5yMkg4VG9iMVBpd25rTFh6ZTRXOHVQYklLNnVxR3ZfTTNyTU9uSHBqcmJ0Y0lIRm0wbTlRSWxSVHNjVFo3SWUxaGJXdzliMVBWXzg2dDgzTUE?oc=5",
-      "source": "Google News",
-      "topic": "ai",
-      "topicLabel": "AI",
-      "publishedAt": "2026-12-21T10:30:40.000Z"
-    },
-    {
-      "id": "ai-https://news.google.com/rss/articles/CBMiigFBVV95cUxNMWNIT2htTUYtTnNwLS13dHQwYnJPa01PZWY2ZlRSbG5IdmJwWnJucGdOSTJWN1hqYXJtMFZqeTM5ekk1dVN5VHl5MENnaU1OVzhHNE1jSk1scHFXOEhZTjh1RmFWME9CNER3OGRxWEtHU2dJSk04ejhBZmVxcHNhcnQ2eUVRZmtYQkHSAY4BQVVfeXFMTlF0STU2UkVadkZhc0J4SmhoMWczUHBPTmZVNWJyRGRFX1p3MEVPVUEzSUpYcDMySDZKcUpUdTFmUnlzdjRpSU5KLWIzNkNjS0FTNWd5UlQ0N3AtQkJ6UkhGMnlVejNCTTB5OWZVVnNMei1UWnpLaGdHUWY2ZHU2aUhaUnhZb2ZWUlRWM2NFZw?oc=5",
-      "title": "Reimagining Mathematics Education in the Age of AI - Daily Excelsior",
-      "description": "Reimagining Mathematics Education in the Age of AI&nbsp;&nbsp;Daily Excelsior",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMWNIT2htTUYtTnNwLS13dHQwYnJPa01PZWY2ZlRSbG5IdmJwWnJucGdOSTJWN1hqYXJtMFZqeTM5ekk1dVN5VHl5MENnaU1OVzhHNE1jSk1scHFXOEhZTjh1RmFWME9CNER3OGRxWEtHU2dJSk04ejhBZmVxcHNhcnQ2eUVRZmtYQkHSAY4BQVVfeXFMTlF0STU2UkVadkZhc0J4SmhoMWczUHBPTmZVNWJyRGRFX1p3MEVPVUEzSUpYcDMySDZKcUpUdTFmUnlzdjRpSU5KLWIzNkNjS0FTNWd5UlQ0N3AtQkJ6UkhGMnlVejNCTTB5OWZVVnNMei1UWnpLaGdHUWY2ZHU2aUhaUnhZb2ZWUlRWM2NFZw?oc=5",
-      "source": "Google News",
-      "topic": "ai",
-      "topicLabel": "AI",
-      "publishedAt": "2026-12-21T23:40:27.000Z"
-    },
-    {
-      "id": "tech-https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
-      "description": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27\nComments URL: https://news.ycombinator.com/item?id=51002442\nPoints: 77\n# Comments: 13",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "id": "tech-https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+      "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+      "description": "Article URL: https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03\nComments URL: https://news.ycombinator.com/item?id=51018766\nPoints: 26\n# Comments: 0",
+      "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-22T06:05:14.000Z"
+      "publishedAt": "2026-12-23T05:33:56.000Z"
     },
     {
-      "id": "tech-https://jason.today/radiance-sweeping-post",
-      "title": "Radiance Sweeping – Building Real-Time Global Illumination",
-      "description": "Article URL: https://jason.today/radiance-sweeping-post\nComments URL: https://news.ycombinator.com/item?id=51001954\nPoints: 15\n# Comments: 2",
-      "url": "https://jason.today/radiance-sweeping-post",
+      "id": "tech-https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+      "title": "JP Morgan AI Tracker report [pdf]",
+      "description": "Article URL: https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf\nComments URL: https://news.ycombinator.com/item?id=51018567\nPoints: 5\n# Comments: 1",
+      "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-22T04:53:09.000Z"
+      "publishedAt": "2026-12-23T05:03:17.000Z"
     },
     {
-      "id": "tech-https://github.com/day50-dev/unrefuse",
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "description": "Article URL: https://github.com/day50-dev/unrefuse\nComments URL: https://news.ycombinator.com/item?id=51001491\nPoints: 39\n# Comments: 1",
-      "url": "https://github.com/day50-dev/unrefuse",
+      "id": "tech-https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "description": "Article URL: https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/\nComments URL: https://news.ycombinator.com/item?id=51018481\nPoints: 25\n# Comments: 5",
+      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-22T03:39:25.000Z"
+      "publishedAt": "2026-12-23T04:46:16.000Z"
     },
     {
-      "id": "tech-https://news.ycombinator.com/item?id=51000903",
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "description": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914\"Opus 5.6's safeguards stopped the response above\"\n\nComments URL: https://news.ycombinator.com/item?id=51000903\nPoints: 238\n# Comments: 43",
-      "url": "https://news.ycombinator.com/item?id=51000903",
+      "id": "tech-https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "description": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8\nComments URL: https://news.ycombinator.com/item?id=51018472\nPoints: 55\n# Comments: 1",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-22T02:25:42.000Z"
+      "publishedAt": "2026-12-23T04:44:21.000Z"
     },
     {
-      "id": "tech-https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "description": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/\nComments URL: https://news.ycombinator.com/item?id=51000839\nPoints: 416\n# Comments: 175",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "id": "tech-https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
+      "title": "WLBR is born: help us fund GIMP",
+      "description": "Article URL: https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/\nComments URL: https://news.ycombinator.com/item?id=51018319\nPoints: 52\n# Comments: 22",
+      "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-22T02:18:16.000Z"
+      "publishedAt": "2026-12-23T04:20:28.000Z"
     },
     {
-      "id": "tech-https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "title": "Kimi K3.2 Flash",
-      "description": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash\nComments URL: https://news.ycombinator.com/item?id=51000756\nPoints: 420\n# Comments: 92",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "id": "tech-https://aurorasilicon.org/blog/aurora-beta/",
+      "title": "The Aurora Beta is here",
+      "description": "Article URL: https://aurorasilicon.org/blog/aurora-beta/\nComments URL: https://news.ycombinator.com/item?id=51018318\nPoints: 12\n# Comments: 2",
+      "url": "https://aurorasilicon.org/blog/aurora-beta/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-22T02:10:43.000Z"
+      "publishedAt": "2026-12-23T04:20:27.000Z"
     },
     {
-      "id": "tech-https://mesmer.tools/free-tools/tts-generator",
-      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-      "description": "Article URL: https://mesmer.tools/free-tools/tts-generator\nComments URL: https://news.ycombinator.com/item?id=51000025\nPoints: 119\n# Comments: 25",
-      "url": "https://mesmer.tools/free-tools/tts-generator",
+      "id": "tech-https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+      "title": "Can decoding dog DNA explain how genes influence personality?",
+      "description": "Article URL: https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality\nComments URL: https://news.ycombinator.com/item?id=51018215\nPoints: 18\n# Comments: 8",
+      "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-22T00:48:53.000Z"
+      "publishedAt": "2026-12-23T04:04:57.000Z"
     },
     {
-      "id": "tech-https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "description": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/\nComments URL: https://news.ycombinator.com/item?id=50999634\nPoints: 306\n# Comments: 51",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "id": "tech-https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "title": "The bitter lesson is still upon us",
+      "description": "Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/\nComments URL: https://news.ycombinator.com/item?id=51017768\nPoints: 59\n# Comments: 20",
+      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-22T00:09:39.000Z"
-    },
-    {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMingFBVV95cUxNN0U2MUEwYUhYMzNXSG9YaGYwLUFwNy1tVnhlVHlYUGlXSDA0b0tkaUltYWdRazZtNEdhOWN1T0FHWVpPdUphVUxoeGRIYWgxZV9SQ3FEWDV2R0dmTlg3eXE2aWRDTTdGMjVrVmhxbktkMDNqVWdYNFE2bE9RZnI3YndsdVBJVEJOVmFQZmxEQTFfY0tMU29MOTVmaktkQQ?oc=5",
-      "title": "Barabar and Nagarjuni Caves Added to India’s World Heritage Tentative List - GK Today",
-      "description": "Barabar and Nagarjuni Caves Added to India’s World Heritage Tentative List&nbsp;&nbsp;GK Today",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN0U2MUEwYUhYMzNXSG9YaGYwLUFwNy1tVnhlVHlYUGlXSDA0b0tkaUltYWdRazZtNEdhOWN1T0FHWVpPdUphVUxoeGRIYWgxZV9SQ3FEWDV2R0dmTlg3eXE2aWRDTTdGMjVrVmhxbktkMDNqVWdYNFE2bE9RZnI3YndsdVBJVEJOVmFQZmxEQTFfY0tMU29MOTVmaktkQQ?oc=5",
-      "source": "Google News",
-      "topic": "current-affairs",
-      "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-22T05:24:49.000Z"
-    },
-    {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMisAFBVV95cUxPVnlVN2U0cWpYTlpOb1FwT0lLYnFHVjBNODBKRFJIODNFaTJGd3RxVl9XMW9MeTBYU1k1WEU1M1Y2aXFteWhXb1FmUVZfRHhZZS1wdGZYYXRwUnR1NVhTQ1FaaGg0REQxei1ObW15VUotb3FyX29ZY2pDZW1iVEV2YUxCVFF4M3l1RVItd1Y5eW1wMmhuU2FlSFJwZlM2U0NpMHNreFhRd3NuM1MzVjU1dQ?oc=5",
-      "title": "Centre seeks ₹1.57 lakh crore in additional spending and introduces GST bills - Goa Chronicle",
-      "description": "Centre seeks ₹1.57 lakh crore in additional spending and introduces GST bills&nbsp;&nbsp;Goa Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVnlVN2U0cWpYTlpOb1FwT0lLYnFHVjBNODBKRFJIODNFaTJGd3RxVl9XMW9MeTBYU1k1WEU1M1Y2aXFteWhXb1FmUVZfRHhZZS1wdGZYYXRwUnR1NVhTQ1FaaGg0REQxei1ObW15VUotb3FyX29ZY2pDZW1iVEV2YUxCVFF4M3l1RVItd1Y5eW1wMmhuU2FlSFJwZlM2U0NpMHNreFhRd3NuM1MzVjU1dQ?oc=5",
-      "source": "Google News",
-      "topic": "current-affairs",
-      "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-22T04:27:37.000Z"
-    },
-    {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMikgFBVV95cUxNWUprRU9RN0U4WUt5UjVKUTBMMS1uUDRtaGJhcm5PWDR6LW9wRFdMSzVmd3dYWjNhUXRzaXR0U3VmU1hBYUFKNU5vdDdlaFJnMG5lS0lvdGE5aTVYRGg1Q0NiY2t0MFJhRnZmM0tOVGprODVxYXQwUGpkZDhVSXpPbDZ5WEFaZmdXbEFpR2hVdEdwQQ?oc=5",
-      "title": "RBI issues final rules on secondary trading in government debt - Goa Chronicle",
-      "description": "RBI issues final rules on secondary trading in government debt&nbsp;&nbsp;Goa Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWUprRU9RN0U4WUt5UjVKUTBMMS1uUDRtaGJhcm5PWDR6LW9wRFdMSzVmd3dYWjNhUXRzaXR0U3VmU1hBYUFKNU5vdDdlaFJnMG5lS0lvdGE5aTVYRGg1Q0NiY2t0MFJhRnZmM0tOVGprODVxYXQwUGpkZDhVSXpPbDZ5WEFaZmdXbEFpR2hVdEdwQQ?oc=5",
-      "source": "Google News",
-      "topic": "current-affairs",
-      "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-22T04:28:01.000Z"
-    },
-    {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMilgFBVV95cUxNclBHZTlKeWp1TThRcTVBMkZHR3liaXhWS3drOWROc2N2S1U2WW8wS3lmMkZfRUppYmlsOGFMLXdCb3VGbDNnRm5Pd0dIcFFJVEZWaGMzdW5KdUhiM0dwdENGcFoyOEdFdkZxc2VTbmZoZkVLNElPbzZNY1kta0ZOVG56TjZpV0ZfVkZLdnJYX3pvcFZkNVE?oc=5",
-      "title": "Anglo American halts discharges at Chile’s Los Bronces copper mine - Goa Chronicle",
-      "description": "Anglo American halts discharges at Chile’s Los Bronces copper mine&nbsp;&nbsp;Goa Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNclBHZTlKeWp1TThRcTVBMkZHR3liaXhWS3drOWROc2N2S1U2WW8wS3lmMkZfRUppYmlsOGFMLXdCb3VGbDNnRm5Pd0dIcFFJVEZWaGMzdW5KdUhiM0dwdENGcFoyOEdFdkZxc2VTbmZoZkVLNElPbzZNY1kta0ZOVG56TjZpV0ZfVkZLdnJYX3pvcFZkNVE?oc=5",
-      "source": "Google News",
-      "topic": "current-affairs",
-      "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-22T04:31:12.000Z"
-    },
-    {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUmV6UWk1WmhUWEl1b0ZBWk5zWkwtUnBmUE1WQk5VVUZYNk9wMUZ3S0NxVkRkLUlRRnJTQ051WEhHX2g4OXVseDYzLTdaZlV3OVdWSUxxdUY5bHhscUpBSzcwQzY1TW04WWZvN2xtblhsOXBWQ0Vyd09NY2ttR2JodWZMSjBQYXZFZjBZ?oc=5",
-      "title": "Gold falls to near three-week low as Treasury yields rise - Goa Chronicle",
-      "description": "Gold falls to near three-week low as Treasury yields rise&nbsp;&nbsp;Goa Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUmV6UWk1WmhUWEl1b0ZBWk5zWkwtUnBmUE1WQk5VVUZYNk9wMUZ3S0NxVkRkLUlRRnJTQ051WEhHX2g4OXVseDYzLTdaZlV3OVdWSUxxdUY5bHhscUpBSzcwQzY1TW04WWZvN2xtblhsOXBWQ0Vyd09NY2ttR2JodWZMSjBQYXZFZjBZ?oc=5",
-      "source": "Google News",
-      "topic": "current-affairs",
-      "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-22T04:32:10.000Z"
-    },
-    {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMipAFBVV95cUxNN2xmQXFkaEpXdXg4X3pJWU00X21SQkRkWXBzcHV1Rm9SQWlwN0tZbXprQ2xZUjlVYnN2a2tWRklwQVUyQU5hZDBValEyeDhzaW13SzREYUxaQUJ1MGlvcDZtTHg5ckphMzQ0TGNfajZyUWtYV01KazVGNWY5MDVuWmRfTUViTERYbjFuS20yYUVzS2xtS0UtclA3cWZiV0VLbFF1OA?oc=5",
-      "title": "Wall Street gains for a fourth session as investors await U.S. inflation data - Goa Chronicle",
-      "description": "Wall Street gains for a fourth session as investors await U.S. inflation data&nbsp;&nbsp;Goa Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN2xmQXFkaEpXdXg4X3pJWU00X21SQkRkWXBzcHV1Rm9SQWlwN0tZbXprQ2xZUjlVYnN2a2tWRklwQVUyQU5hZDBValEyeDhzaW13SzREYUxaQUJ1MGlvcDZtTHg5ckphMzQ0TGNfajZyUWtYV01KazVGNWY5MDVuWmRfTUViTERYbjFuS20yYUVzS2xtS0UtclA3cWZiV0VLbFF1OA?oc=5",
-      "source": "Google News",
-      "topic": "current-affairs",
-      "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-22T04:31:08.000Z"
-    },
-    {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVVVa19yMEpjU0FzY1VtbHpteHkzRERxVktwLWFqUmVRbmhUdXhodUlOZG5nMG9zQTJOWEVham8yS3dPaHNjUV9LWF9NeFVlLUJGUTM2YXUtUUtCR2dNNk5GQ1NfSlNNeURRNUIxV2FvT3hldnpNa0VpYkFPTGtjdXJ1NFZaMFJrRXpqdHRJUXpzN0dyVXdzM2RXaEhqM3VVMkNUNnBqRktubHhaQlk5Q0xZNA?oc=5",
-      "title": "No permission for special premiere, ticket price hike for Balakrishna’s ‘Dada’ in Telangana - Goa Chronicle",
-      "description": "No permission for special premiere, ticket price hike for Balakrishna’s ‘Dada’ in Telangana&nbsp;&nbsp;Goa Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVVVa19yMEpjU0FzY1VtbHpteHkzRERxVktwLWFqUmVRbmhUdXhodUlOZG5nMG9zQTJOWEVham8yS3dPaHNjUV9LWF9NeFVlLUJGUTM2YXUtUUtCR2dNNk5GQ1NfSlNNeURRNUIxV2FvT3hldnpNa0VpYkFPTGtjdXJ1NFZaMFJrRXpqdHRJUXpzN0dyVXdzM2RXaEhqM3VVMkNUNnBqRktubHhaQlk5Q0xZNA?oc=5",
-      "source": "Google News",
-      "topic": "current-affairs",
-      "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-22T04:27:13.000Z"
-    },
-    {
-      "id": "current-affairs-https://news.google.com/rss/articles/CBMijAFBVV95cUxObG54enVUY3U3a2RfQ3ZEMks3MjlNNVI5OUdrbkxwQ0t0ekNNNGhKS0lUV2hHbEVNdG5ncDJ2MHI2Skc5VmRQMEt1dGlEOXhSS3JoQjdSTkN3VERFUTZHSFhvU0d3OS1WVGN3cHlud0RiWGtvcWp3YVFJOGUyamh0a0hYalA4TXZZelpYSQ?oc=5",
-      "title": "U.S. House approves wider controls on advanced chip exports - Goa Chronicle",
-      "description": "U.S. House approves wider controls on advanced chip exports&nbsp;&nbsp;Goa Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObG54enVUY3U3a2RfQ3ZEMks3MjlNNVI5OUdrbkxwQ0t0ekNNNGhKS0lUV2hHbEVNdG5ncDJ2MHI2Skc5VmRQMEt1dGlEOXhSS3JoQjdSTkN3VERFUTZHSFhvU0d3OS1WVGN3cHlud0RiWGtvcWp3YVFJOGUyamh0a0hYalA4TXZZelpYSQ?oc=5",
-      "source": "Google News",
-      "topic": "current-affairs",
-      "topicLabel": "Current Affairs",
-      "publishedAt": "2026-12-22T04:30:20.000Z"
+      "publishedAt": "2026-12-23T02:59:09.000Z"
     }
   ]
 }
