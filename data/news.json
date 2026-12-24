@@ -1,85 +1,165 @@
 {
-  "updatedAt": "2026-12-23T06:21:26.715Z",
+  "updatedAt": "2026-12-24T06:29:58.780Z",
   "articles": [
     {
-      "id": "tech-https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
-      "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
-      "description": "Article URL: https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03\nComments URL: https://news.ycombinator.com/item?id=51018766\nPoints: 26\n# Comments: 0",
-      "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+      "id": "tech-https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "title": "OpenAI just banned Codex from composing music through code",
+      "description": "Article URL: https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/\nComments URL: https://news.ycombinator.com/item?id=51033607\nPoints: 34\n# Comments: 13",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-23T05:33:56.000Z"
+      "publishedAt": "2026-12-24T05:23:39.000Z"
     },
     {
-      "id": "tech-https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
-      "title": "JP Morgan AI Tracker report [pdf]",
-      "description": "Article URL: https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf\nComments URL: https://news.ycombinator.com/item?id=51018567\nPoints: 5\n# Comments: 1",
-      "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+      "id": "tech-https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "title": "A sonnet for another machine",
+      "description": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/\nComments URL: https://news.ycombinator.com/item?id=51032133\nPoints: 308\n# Comments: 306",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-23T05:03:17.000Z"
+      "publishedAt": "2026-12-24T02:13:48.000Z"
     },
     {
-      "id": "tech-https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-      "description": "Article URL: https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/\nComments URL: https://news.ycombinator.com/item?id=51018481\nPoints: 25\n# Comments: 5",
-      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "id": "tech-https://news.ycombinator.com/item?id=51031812",
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "description": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.We've opened numerous support tickets and received zero response or explanation. The instance is still being billed.The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be accessed.I suspect it's related to Singapore region maintenance they did a few days ago.Going offline is annoying but not unexpected; 3 days with zero contact and no response to our tickets is extremely bad.This is the first major issue I've had with Vultr; we run about 5 production servers with them. We're now in the process of switching away.\n\nComments URL: https://news.ycombinator.com/item?id=51031812\nPoints: 101\n# Comments: 36",
+      "url": "https://news.ycombinator.com/item?id=51031812",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-23T04:46:16.000Z"
+      "publishedAt": "2026-12-24T01:38:28.000Z"
     },
     {
-      "id": "tech-https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "description": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8\nComments URL: https://news.ycombinator.com/item?id=51018472\nPoints: 55\n# Comments: 1",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "id": "tech-https://nissestyrelsen.dk/en/index.html",
+      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+      "description": "Article URL: https://nissestyrelsen.dk/en/index.html\nComments URL: https://news.ycombinator.com/item?id=51031398\nPoints: 21\n# Comments: 6",
+      "url": "https://nissestyrelsen.dk/en/index.html",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-23T04:44:21.000Z"
+      "publishedAt": "2026-12-24T00:50:46.000Z"
     },
     {
-      "id": "tech-https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
-      "title": "WLBR is born: help us fund GIMP",
-      "description": "Article URL: https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/\nComments URL: https://news.ycombinator.com/item?id=51018319\nPoints: 52\n# Comments: 22",
-      "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
+      "id": "tech-https://micjm.com/blog/opus-5.6-most-condescending/",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "description": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/\nComments URL: https://news.ycombinator.com/item?id=51030873\nPoints: 368\n# Comments: 197",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-23T04:20:28.000Z"
+      "publishedAt": "2026-12-23T23:53:32.000Z"
     },
     {
-      "id": "tech-https://aurorasilicon.org/blog/aurora-beta/",
-      "title": "The Aurora Beta is here",
-      "description": "Article URL: https://aurorasilicon.org/blog/aurora-beta/\nComments URL: https://news.ycombinator.com/item?id=51018318\nPoints: 12\n# Comments: 2",
-      "url": "https://aurorasilicon.org/blog/aurora-beta/",
+      "id": "tech-https://devin.ai/blog/neon-vs-opus",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "description": "Article URL: https://devin.ai/blog/neon-vs-opus\nComments URL: https://news.ycombinator.com/item?id=51030851\nPoints: 228\n# Comments: 81",
+      "url": "https://devin.ai/blog/neon-vs-opus",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-23T04:20:27.000Z"
+      "publishedAt": "2026-12-23T23:51:07.000Z"
     },
     {
-      "id": "tech-https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
-      "title": "Can decoding dog DNA explain how genes influence personality?",
-      "description": "Article URL: https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality\nComments URL: https://news.ycombinator.com/item?id=51018215\nPoints: 18\n# Comments: 8",
-      "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+      "id": "tech-https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
+      "title": "DOSember 2026: Super VGA and the Edge of Yesterday",
+      "description": "Article URL: https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/\nComments URL: https://news.ycombinator.com/item?id=51030561\nPoints: 28\n# Comments: 1",
+      "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-23T04:04:57.000Z"
+      "publishedAt": "2026-12-23T23:22:17.000Z"
     },
     {
-      "id": "tech-https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-      "title": "The bitter lesson is still upon us",
-      "description": "Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/\nComments URL: https://news.ycombinator.com/item?id=51017768\nPoints: 59\n# Comments: 20",
-      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "id": "tech-https://lithowar.com/stand-with-asml/",
+      "title": "I Stand with ASML",
+      "description": "Article URL: https://lithowar.com/stand-with-asml/\nComments URL: https://news.ycombinator.com/item?id=51030446\nPoints: 177\n# Comments: 142",
+      "url": "https://lithowar.com/stand-with-asml/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-23T02:59:09.000Z"
+      "publishedAt": "2026-12-23T23:10:10.000Z"
+    },
+    {
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaWhTMlU4Vk5GRmpFTkx3NTJKTDRfc09wRzJMZXRjNnVkcURxWlRiS3ZsRXIzdFdmNXpYaElXWjVJanctNWtERTRJYWI4a0RySlV0TlpKN0NneTAyNkFTLUdZVzhtMVMtbjN5cFBwTENCaVhZdXRKcU41RDYwZ093QnVEQU1qTEZiRngxQktmUEF5Z1V2TFEtVGRGSE9Xc3k4ZGF1a1JUTk8zbFpCSVdhNWlkUnFDQndQVmZ1dHNIdmZCaEI0SHdRdjlqVjZjYm9xT3FCMDVpM1FQb3RtOTZmX0FaX0RoLUFuRnhGV3c5UQ?oc=5",
+      "title": "Barabar and Nagarjuni caves added to India's UNESCO Tentative List - Decode Civils",
+      "description": "Barabar and Nagarjuni caves added to India's UNESCO Tentative List&nbsp;&nbsp;Decode Civils",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaWhTMlU4Vk5GRmpFTkx3NTJKTDRfc09wRzJMZXRjNnVkcURxWlRiS3ZsRXIzdFdmNXpYaElXWjVJanctNWtERTRJYWI4a0RySlV0TlpKN0NneTAyNkFTLUdZVzhtMVMtbjN5cFBwTENCaVhZdXRKcU41RDYwZ093QnVEQU1qTEZiRngxQktmUEF5Z1V2TFEtVGRGSE9Xc3k4ZGF1a1JUTk8zbFpCSVdhNWlkUnFDQndQVmZ1dHNIdmZCaEI0SHdRdjlqVjZjYm9xT3FCMDVpM1FQb3RtOTZmX0FaX0RoLUFuRnhGV3c5UQ?oc=5",
+      "source": "Google News",
+      "topic": "current-affairs",
+      "topicLabel": "Current Affairs",
+      "publishedAt": "2026-12-24T01:30:01.000Z"
+    },
+    {
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMirgFBVV95cUxOQVowUzlIYWticGFxS2VXalkyWm5TXzAtR3ZqbWlrY2dORUxBTkhUSF9rOGIyRHR0NXBfNks3aXRPZjJJS1FkRnN6Ull5d0xCUnplZV9oRnJFQVF6MGhyemIwYVc0eWphMEpSSzNzRFVCTmJvejl0VDFjTF9nQXJpVHBWTWFQSDlTTUdGS3o1eUJUUFFfQjlwanZKd3lHLTNIX00xWWtaR21WM0hPQUE?oc=5",
+      "title": "‘That time is approaching’: Rajanna makes fresh pitch for Parameshwara as Karnataka CM - Goa Chronicle",
+      "description": "‘That time is approaching’: Rajanna makes fresh pitch for Parameshwara as Karnataka CM&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQVowUzlIYWticGFxS2VXalkyWm5TXzAtR3ZqbWlrY2dORUxBTkhUSF9rOGIyRHR0NXBfNks3aXRPZjJJS1FkRnN6Ull5d0xCUnplZV9oRnJFQVF6MGhyemIwYVc0eWphMEpSSzNzRFVCTmJvejl0VDFjTF9nQXJpVHBWTWFQSDlTTUdGS3o1eUJUUFFfQjlwanZKd3lHLTNIX00xWWtaR21WM0hPQUE?oc=5",
+      "source": "Google News",
+      "topic": "current-affairs",
+      "topicLabel": "Current Affairs",
+      "publishedAt": "2026-12-24T04:29:04.000Z"
+    },
+    {
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMisAFBVV95cUxNR2dsMGxfVEozSXROMk9haHpoNnEyTU9ocldFQVM3MHZyYTdsNGhaSy0zRk1EZHBQVlVJLVFSVU9CV25Wc2pNcl8xNlhkelFTRUpITHZYcmNmYm9jQnR3TG5aMEFQV0FVQXk0bERKSDY4dlp3dXdfRnc4RFhkdnEzZEVsaXlOZThFMjNfeVVhdmdkMTJxS01HWXVfMllIampmemZvUWRDSG5Xa3hBcGsxNA?oc=5",
+      "title": "Malaysia’s King tells resigning ministers to stay on, citing need for stable government - Goa Chronicle",
+      "description": "Malaysia’s King tells resigning ministers to stay on, citing need for stable government&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR2dsMGxfVEozSXROMk9haHpoNnEyTU9ocldFQVM3MHZyYTdsNGhaSy0zRk1EZHBQVlVJLVFSVU9CV25Wc2pNcl8xNlhkelFTRUpITHZYcmNmYm9jQnR3TG5aMEFQV0FVQXk0bERKSDY4dlp3dXdfRnc4RFhkdnEzZEVsaXlOZThFMjNfeVVhdmdkMTJxS01HWXVfMllIampmemZvUWRDSG5Xa3hBcGsxNA?oc=5",
+      "source": "Google News",
+      "topic": "current-affairs",
+      "topicLabel": "Current Affairs",
+      "publishedAt": "2026-12-24T04:30:14.000Z"
+    },
+    {
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRDhxMjNuM1M0MkN4czdLM0NRbUtXMzUwd21hVXZ3QXdnTjQzMlJwOEZVdklfbFpCMTRzb2VFNl9FM0N2djZCQkVqY29ad0x0YkE0c3lPWDJKRzNvaGV0TWdnUThCOFdzdjBGbDVHTlU1MUVZb3I5bnNsRzFTeVU4Tk5qdlpqUE14TlhtSTlPMVdLQ3pmdUlfOERDSjVDWnRjZWluVTJyWEtkQQ?oc=5",
+      "title": "Ayush sector sustains 17.6 lakh livelihoods, women make up 43% of workforce: Jadhav - Goa Chronicle",
+      "description": "Ayush sector sustains 17.6 lakh livelihoods, women make up 43% of workforce: Jadhav&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRDhxMjNuM1M0MkN4czdLM0NRbUtXMzUwd21hVXZ3QXdnTjQzMlJwOEZVdklfbFpCMTRzb2VFNl9FM0N2djZCQkVqY29ad0x0YkE0c3lPWDJKRzNvaGV0TWdnUThCOFdzdjBGbDVHTlU1MUVZb3I5bnNsRzFTeVU4Tk5qdlpqUE14TlhtSTlPMVdLQ3pmdUlfOERDSjVDWnRjZWluVTJyWEtkQQ?oc=5",
+      "source": "Google News",
+      "topic": "current-affairs",
+      "topicLabel": "Current Affairs",
+      "publishedAt": "2026-12-24T04:29:47.000Z"
+    },
+    {
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMipwFBVV95cUxObDlwSEV4WTBFbm5tZDF5WG5DbnJqX0I5T3ozX3I3bTNHcnhtNUF1VjNMVlRvdkJwM3B6eXlFTG5sNjJaV3JQQWpZb2V0bGhpYlVncnczY0ZiaG1wRGZMVE91UXdqUmlXQW83aVNfbzM5b1lucXdhRHExYnFCRlUwQmNmSXNjdlpqdmQwODAxd0ZKV3FpMVZSUDlWMms4T1pDYy1CYXc1RQ?oc=5",
+      "title": "India slams Pakistan’s airstrikes on Afghanistan as breach of international law - Goa Chronicle",
+      "description": "India slams Pakistan’s airstrikes on Afghanistan as breach of international law&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObDlwSEV4WTBFbm5tZDF5WG5DbnJqX0I5T3ozX3I3bTNHcnhtNUF1VjNMVlRvdkJwM3B6eXlFTG5sNjJaV3JQQWpZb2V0bGhpYlVncnczY0ZiaG1wRGZMVE91UXdqUmlXQW83aVNfbzM5b1lucXdhRHExYnFCRlUwQmNmSXNjdlpqdmQwODAxd0ZKV3FpMVZSUDlWMms4T1pDYy1CYXc1RQ?oc=5",
+      "source": "Google News",
+      "topic": "current-affairs",
+      "topicLabel": "Current Affairs",
+      "publishedAt": "2026-12-24T02:28:28.000Z"
+    },
+    {
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT3E5X1hWOEM0b2c2VzRZRmRwS0xoTzF1ei1QbVRjUGNiMHVGaDVSRm13VnBCaHVYYVRBbXhjME54QUgtVzg0b2ZXYW1XS1dKVmhTbGNmQkEwcEJNT1RFLU4yMjZZS0hyWTZkUVFnbll2YWZNcWxlSEQwZVJNWjBzTURGSU5DSmJndVZtc1o0SHRuTFJONXRuTDhFSzFoQ3UwQzM3V0hnTVlSM0hJWF9zRWx4eUl0aFpW?oc=5",
+      "title": "Chinakuri mine blast: All 10 accused in custody as firm’s director is held at Kolkata airport - Goa Chronicle",
+      "description": "Chinakuri mine blast: All 10 accused in custody as firm’s director is held at Kolkata airport&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT3E5X1hWOEM0b2c2VzRZRmRwS0xoTzF1ei1QbVRjUGNiMHVGaDVSRm13VnBCaHVYYVRBbXhjME54QUgtVzg0b2ZXYW1XS1dKVmhTbGNmQkEwcEJNT1RFLU4yMjZZS0hyWTZkUVFnbll2YWZNcWxlSEQwZVJNWjBzTURGSU5DSmJndVZtc1o0SHRuTFJONXRuTDhFSzFoQ3UwQzM3V0hnTVlSM0hJWF9zRWx4eUl0aFpW?oc=5",
+      "source": "Google News",
+      "topic": "current-affairs",
+      "topicLabel": "Current Affairs",
+      "publishedAt": "2026-12-24T04:28:13.000Z"
+    },
+    {
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ1pkRU1WdUhTQTZDZWFRRG9ncmRhRFIzNS1YblhCbTl2Qy1XWVh4OUpwOWh0cUw5eEtENFRycm95dzNNalQ4TkJiaURKU0tJeDc4ODVUSEthSlU1TTJJMnp0WWNMRHNwVUhrbG9ZNDBPOTVSSGo2QnJzSTRnZnBSS0VCLWhIOVBWQjdKb1hydkpuWVJPVDh1eWhPVlVEZDNZc3ZaU2VudkRlWFU?oc=5",
+      "title": "Singapore police shoot dead Indian bus driver after expressway rampage injures 21 - Goa Chronicle",
+      "description": "Singapore police shoot dead Indian bus driver after expressway rampage injures 21&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ1pkRU1WdUhTQTZDZWFRRG9ncmRhRFIzNS1YblhCbTl2Qy1XWVh4OUpwOWh0cUw5eEtENFRycm95dzNNalQ4TkJiaURKU0tJeDc4ODVUSEthSlU1TTJJMnp0WWNMRHNwVUhrbG9ZNDBPOTVSSGo2QnJzSTRnZnBSS0VCLWhIOVBWQjdKb1hydkpuWVJPVDh1eWhPVlVEZDNZc3ZaU2VudkRlWFU?oc=5",
+      "source": "Google News",
+      "topic": "current-affairs",
+      "topicLabel": "Current Affairs",
+      "publishedAt": "2026-12-24T04:29:56.000Z"
+    },
+    {
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMiowFBVV95cUxQa0pYUmRpN045U29CZjNqY1BiQTFWOTFKcUJiSG14NWN1blI2QkNqVmYtRkN2ZFZGYktZN2IwRzR4czBRTnZQX0ZCeGJfeGNsbXdpMkFyMnVvZlMtQ2t4a0RtejdTRnB6TDBLUkNJVVlqTVV4dmtJWllNMW8yYTBDcnJDVGp5djEtUjJ3a3MwUG9aejlsVFRWNVlZeU9LQ05JM1U4?oc=5",
+      "title": "Telangana Police win All India Police Duty Meet for fourth consecutive year - Goa Chronicle",
+      "description": "Telangana Police win All India Police Duty Meet for fourth consecutive year&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa0pYUmRpN045U29CZjNqY1BiQTFWOTFKcUJiSG14NWN1blI2QkNqVmYtRkN2ZFZGYktZN2IwRzR4czBRTnZQX0ZCeGJfeGNsbXdpMkFyMnVvZlMtQ2t4a0RtejdTRnB6TDBLUkNJVVlqTVV4dmtJWllNMW8yYTBDcnJDVGp5djEtUjJ3a3MwUG9aejlsVFRWNVlZeU9LQ05JM1U4?oc=5",
+      "source": "Google News",
+      "topic": "current-affairs",
+      "topicLabel": "Current Affairs",
+      "publishedAt": "2026-12-24T02:50:22.000Z"
     }
   ]
 }
