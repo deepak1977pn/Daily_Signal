@@ -1,165 +1,245 @@
 {
-  "updatedAt": "2026-12-26T06:21:39.239Z",
+  "updatedAt": "2026-12-27T06:11:39.615Z",
   "articles": [
     {
-      "id": "ai-https://news.google.com/rss/articles/CBMigwJBVV95cUxQam0tMXFFUVp4T0tjT1oyRzdxNF9FSlRTdGxxV0pTcWlvcm1wSzdQY3J4TUU0bWlWX084ZTVnOEExNjQzeDlRNEdnZGNQaDllOTRtSmZfSV9UUlczMGZIRFF0VUVJS1Q1eGp6eldTMGN3dHZFWV9tbWxkY2pDbE5LRW9TYzczYk93ckltQ2g5YkxZbXRwLVpUdVhQYzhyQkxyRUZjNFdjWmxja3ZzajhfLXItRTV1VFJSRU1jWmxHR1VzdWx6SFJvdE5LQ25EMHpJVU5QNnBuZm5kMVRBTHkzM2FUZEIxV2VhTFBkMnlpb2FKYk5RWFkxUUZfcmxrak5Gd3dR?oc=5",
-      "title": "Artificial Intelligence in Pediatric Dentistry: Diagnostic Applications, Treatment Planning, and Emerging Technologies - Cureus",
-      "description": "Artificial Intelligence in Pediatric Dentistry: Diagnostic Applications, Treatment Planning, and Emerging Technologies&nbsp;&nbsp;Cureus",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQam0tMXFFUVp4T0tjT1oyRzdxNF9FSlRTdGxxV0pTcWlvcm1wSzdQY3J4TUU0bWlWX084ZTVnOEExNjQzeDlRNEdnZGNQaDllOTRtSmZfSV9UUlczMGZIRFF0VUVJS1Q1eGp6eldTMGN3dHZFWV9tbWxkY2pDbE5LRW9TYzczYk93ckltQ2g5YkxZbXRwLVpUdVhQYzhyQkxyRUZjNFdjWmxja3ZzajhfLXItRTV1VFJSRU1jWmxHR1VzdWx6SFJvdE5LQ25EMHpJVU5QNnBuZm5kMVRBTHkzM2FUZEIxV2VhTFBkMnlpb2FKYk5RWFkxUUZfcmxrak5Gd3dR?oc=5",
+      "id": "ai-https://news.google.com/rss/articles/CBMiekFVX3lxTE85cExheFJ0RjdlT05hbzZ1ZU9kVDBNdlQ4Q213WmFRVTlpWTQ4TEhXbXpfZTkyVkFjdVhrMUN6dXRBR3J2ZHZyeWNpblVtVldzRGNXUWRhRm9GOHFtejFZdXl4ZjJzd1N0VUJqYmg0RWsxdTJ3V05tVGtB?oc=5",
+      "title": "IIT Gandhinagar Takes Lead in Building India's Critical Minerals Expertise - Press Information Bureau",
+      "description": "IIT Gandhinagar Takes Lead in Building India's Critical Minerals Expertise&nbsp;&nbsp;Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85cExheFJ0RjdlT05hbzZ1ZU9kVDBNdlQ4Q213WmFRVTlpWTQ4TEhXbXpfZTkyVkFjdVhrMUN6dXRBR3J2ZHZyeWNpblVtVldzRGNXUWRhRm9GOHFtejFZdXl4ZjJzd1N0VUJqYmg0RWsxdTJ3V05tVGtB?oc=5",
       "source": "Google News",
       "topic": "ai",
       "topicLabel": "AI",
-      "publishedAt": "2026-12-25T11:03:56.000Z"
+      "publishedAt": "2026-12-27T03:14:53.000Z"
     },
     {
-      "id": "ai-https://news.google.com/rss/articles/CBMizAFBVV95cUxQcjNxU29jVVZJLU1wbzFzQ19pYVdHdFpiVUQtdVhnT2lMam9kWFFBMFFZd0RTX3F3dmQ3T0pNX2J4VS1TMUxjcUN3VUxBeDdKQ3NpQmc0eFo0SkRmVlJ3MmpNTTBPV244SHBHbEk4c1g4ODJaQWNIQzlRaUt5aG9GcTZXY0pJOXJDTXR5QUZONkVnTDhla3pOXzg4RnJfNkFUX3RzbFRLM21RYlhCaEY1TUwwakVTOFg3QlpabVJleTA2SHMzanZWUHNHV3Q?oc=5",
-      "title": "AI is embedding intelligence and efficiency into the IT operations landscape at lower costs - CIO",
-      "description": "AI is embedding intelligence and efficiency into the IT operations landscape at lower costs&nbsp;&nbsp;CIO",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcjNxU29jVVZJLU1wbzFzQ19pYVdHdFpiVUQtdVhnT2lMam9kWFFBMFFZd0RTX3F3dmQ3T0pNX2J4VS1TMUxjcUN3VUxBeDdKQ3NpQmc0eFo0SkRmVlJ3MmpNTTBPV244SHBHbEk4c1g4ODJaQWNIQzlRaUt5aG9GcTZXY0pJOXJDTXR5QUZONkVnTDhla3pOXzg4RnJfNkFUX3RzbFRLM21RYlhCaEY1TUwwakVTOFg3QlpabVJleTA2SHMzanZWUHNHV3Q?oc=5",
+      "id": "ai-https://news.google.com/rss/articles/CBMi1gFBVV95cUxObjFFeFhPdXEwejNNV2ZabW9YS0lnT2RlRjJCeGgzaXRkcGZnamlqSjNKdXFJQ2lYNFdKY2hCZzI3Z0Vqc0hLb0thYXo3YlVpRW9mMjdBbk1oQ1NaaGNIanpsdjN0dERyT2szci1rMXVTNEU3N3BDVTlHeWJUdkV2b3AwTFBCWUhreDFHRkd3QjdwSEZqZEVOeGJLcmV3R1VSZ3llY043alBvSWotUU55MHpPVGFWeWI5dHRuSnpMNkREZWF1bnhNRUJZbmxVYWNPM2Z1ZllR?oc=5",
+      "title": "From AI learning to music, nurturing young talent in Bihar and Arunachal - ANI News",
+      "description": "From AI learning to music, nurturing young talent in Bihar and Arunachal&nbsp;&nbsp;ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObjFFeFhPdXEwejNNV2ZabW9YS0lnT2RlRjJCeGgzaXRkcGZnamlqSjNKdXFJQ2lYNFdKY2hCZzI3Z0Vqc0hLb0thYXo3YlVpRW9mMjdBbk1oQ1NaaGNIanpsdjN0dERyT2szci1rMXVTNEU3N3BDVTlHeWJUdkV2b3AwTFBCWUhreDFHRkd3QjdwSEZqZEVOeGJLcmV3R1VSZ3llY043alBvSWotUU55MHpPVGFWeWI5dHRuSnpMNkREZWF1bnhNRUJZbmxVYWNPM2Z1ZllR?oc=5",
       "source": "Google News",
       "topic": "ai",
       "topicLabel": "AI",
-      "publishedAt": "2026-12-25T08:46:03.000Z"
+      "publishedAt": "2026-12-26T17:52:00.000Z"
     },
     {
-      "id": "ai-https://news.google.com/rss/articles/CBMilgJBVV95cUxQRWc0bFJ2WVZoa0R4d2NuNS1sSllCUUpZaVIxNHJiOGF5Q1ZtclFTOGw0Ni1lSEloSTRUTnZZak5LaFkxTzhkYXFiOUdHSi1mZmdwYlpvU3JxZ0RrMnNVaEQ2dFZXRkota0FvQjhpZFJnVUxqeGdsNVFCMmZfdXY4c2Q1UkRHOW9qeGFyczFDTHVZcjBRT1FtYTFJNWEwazRGdFp5STB4Z2hhTW03UlJHblE1dWplbGg5Um1Ld0drUVBNUzRUNzBuRmVKcEhEVEJKak05RWk1QjVKay0zbks3ZUN3enN4Tm1EU19JUDJoZmdrR2thdWVSbU9ZN0pXMkdjdWFSUlViYkNFb29ubVhoUTFJWDRFZw?oc=5",
-      "title": "Meet Matteo Paz: California teenager who won $250,000 for using AI to uncover 1.5 million potential space discoveries in NASA data - Moneycontrol.com",
-      "description": "Meet Matteo Paz: California teenager who won $250,000 for using AI to uncover 1.5 million potential space discoveries in NASA data&nbsp;&nbsp;Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQRWc0bFJ2WVZoa0R4d2NuNS1sSllCUUpZaVIxNHJiOGF5Q1ZtclFTOGw0Ni1lSEloSTRUTnZZak5LaFkxTzhkYXFiOUdHSi1mZmdwYlpvU3JxZ0RrMnNVaEQ2dFZXRkota0FvQjhpZFJnVUxqeGdsNVFCMmZfdXY4c2Q1UkRHOW9qeGFyczFDTHVZcjBRT1FtYTFJNWEwazRGdFp5STB4Z2hhTW03UlJHblE1dWplbGg5Um1Ld0drUVBNUzRUNzBuRmVKcEhEVEJKak05RWk1QjVKay0zbks3ZUN3enN4Tm1EU19JUDJoZmdrR2thdWVSbU9ZN0pXMkdjdWFSUlViYkNFb29ubVhoUTFJWDRFZw?oc=5",
+      "id": "ai-https://news.google.com/rss/articles/CBMisAJBVV95cUxOMnk1ZFEtNW1HdDFaRUttU25nMFpIUlZkNGxlb2hWQVNtcXdIZnQxQ3A0MUZERUFKQTdJdnA4b0gwSlJYV2tYVWo2WDFZQ3dkYzZxZk13dmg2dE5lVVBqRzl6QV9HM0xVR2h4M0MteGZCMUpvQWNzdVNpRTJ2RzdTNGVfSjRGUTVrVVkzaFBPUDBBNFh2NWlaNGdVWWlBSUsyTXcxRlRZYWdMVTdCS2M4VmFiRldfMmxrdGpiblBxQlJSQ0c2TVkzWTA0QlZydjNUZVBuRHBqNlhDNDhwS21kNk5YeTdUS0RRTEx4T29kclh6YkJUU2JPX3JyRzNLR3RfUzc5N3VBaExlUWY3NEN0UWdqSjYybk5PTnV0QVQybGh1d3dPLXJLaG9RcjF3LWNY?oc=5",
+      "title": "Machine Learning-Assisted Multispectral, Hyperspectral, and Autofluorescence Imaging for Melanoma Detection: A Systematic Review and Diagnostic Test Accuracy Meta-Analysis - Cureus",
+      "description": "Machine Learning-Assisted Multispectral, Hyperspectral, and Autofluorescence Imaging for Melanoma Detection: A Systematic Review and Diagnostic Test Accuracy Meta-Analysis&nbsp;&nbsp;Cureus",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOMnk1ZFEtNW1HdDFaRUttU25nMFpIUlZkNGxlb2hWQVNtcXdIZnQxQ3A0MUZERUFKQTdJdnA4b0gwSlJYV2tYVWo2WDFZQ3dkYzZxZk13dmg2dE5lVVBqRzl6QV9HM0xVR2h4M0MteGZCMUpvQWNzdVNpRTJ2RzdTNGVfSjRGUTVrVVkzaFBPUDBBNFh2NWlaNGdVWWlBSUsyTXcxRlRZYWdMVTdCS2M4VmFiRldfMmxrdGpiblBxQlJSQ0c2TVkzWTA0QlZydjNUZVBuRHBqNlhDNDhwS21kNk5YeTdUS0RRTEx4T29kclh6YkJUU2JPX3JyRzNLR3RfUzc5N3VBaExlUWY3NEN0UWdqSjYybk5PTnV0QVQybGh1d3dPLXJLaG9RcjF3LWNY?oc=5",
       "source": "Google News",
       "topic": "ai",
       "topicLabel": "AI",
-      "publishedAt": "2026-12-26T04:33:04.000Z"
+      "publishedAt": "2026-12-26T11:43:56.000Z"
     },
     {
-      "id": "ai-https://news.google.com/rss/articles/CBMiiwJBVV95cUxQWTBKRTRvRlhWOUdlTTU0VmVHakV3cUdJaXZHdF9iNzhoSEFIQ3RrV29LOFNFVjl6Q2xfTzdCdUNTVThHaFBuVkw2eC1TUkpWTVdHXzY5X0otQzFQMFNma3RhdEtRUzBCdlVlLU9XV3NZNkNta3h5bUc4djRyLTBoZjFFbXlfb01lTVVxZENIVlRtYzd3ZG1IaGxxb3hHVUdBWEkxaTRkRmpldkRsZzJwVnJLNnB6T1RNdG84NEtWME51QkxsZFRHeU1OR0xyMFJQRG82R2NyQ0lseWNINDlDZE9aZDVaV1ZnSk5lTklvTy13d2VfNEJCam11MjdaWTg5UTR0MlFSMW5pNlnSAZACQVVfeXFMTlVQeHRDTHdjeHNUbXVvTlJKQlV0cTVXendJenoyZlFONFNDRmZhMlVfZU5hTmtGdFBZTUFzRjRkQ1QwNXlsaGpoVm91TFNhNWtmWG5jV1hYRmNka2U3ckRPUlNybFB1dDYzQ1J0dDB2dmtLdWkwY282V2toakRoS3E5RmEzdlhIeWVNb3VsdXFDZkdVeE1LYXhxRmhrZnRnclVrQWcwSFNLb0lvU01XOVRrdjFfbzE2SjdjVGJmWTdlU0lIaUM4UTFrR3RkUi1LbVMwdENCMGRLM3BCNldvNWpDQ0N3S01kVmZXTzVBVFZseENpbmh4ZnJvaTVRWGFQUXNyU1hacnhTTGh1ZEVIR0g?oc=5",
-      "title": "One lakh single-teacher schools, AI-enabled classrooms: India's contrasting education realities in 2026 - ET Education",
-      "description": "One lakh single-teacher schools, AI-enabled classrooms: India's contrasting education realities in 2026&nbsp;&nbsp;ET Education",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQWTBKRTRvRlhWOUdlTTU0VmVHakV3cUdJaXZHdF9iNzhoSEFIQ3RrV29LOFNFVjl6Q2xfTzdCdUNTVThHaFBuVkw2eC1TUkpWTVdHXzY5X0otQzFQMFNma3RhdEtRUzBCdlVlLU9XV3NZNkNta3h5bUc4djRyLTBoZjFFbXlfb01lTVVxZENIVlRtYzd3ZG1IaGxxb3hHVUdBWEkxaTRkRmpldkRsZzJwVnJLNnB6T1RNdG84NEtWME51QkxsZFRHeU1OR0xyMFJQRG82R2NyQ0lseWNINDlDZE9aZDVaV1ZnSk5lTklvTy13d2VfNEJCam11MjdaWTg5UTR0MlFSMW5pNlnSAZACQVVfeXFMTlVQeHRDTHdjeHNUbXVvTlJKQlV0cTVXendJenoyZlFONFNDRmZhMlVfZU5hTmtGdFBZTUFzRjRkQ1QwNXlsaGpoVm91TFNhNWtmWG5jV1hYRmNka2U3ckRPUlNybFB1dDYzQ1J0dDB2dmtLdWkwY282V2toakRoS3E5RmEzdlhIeWVNb3VsdXFDZkdVeE1LYXhxRmhrZnRnclVrQWcwSFNLb0lvU01XOVRrdjFfbzE2SjdjVGJmWTdlU0lIaUM4UTFrR3RkUi1LbVMwdENCMGRLM3BCNldvNWpDQ0N3S01kVmZXTzVBVFZseENpbmh4ZnJvaTVRWGFQUXNyU1hacnhTTGh1ZEVIR0g?oc=5",
+      "id": "ai-https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGE5UExCN0xmY3UyUFZNTmV4eXpCbFYxU0pnSGM5NXB2bDl1OGlXbURUaG1RUVk5dlRaNjI1Y3I5QndndUY5eGl2Rkd0amRubk5yN1JKdFphSlRxN0lCdVk0Zml0aDdSd3NtU2lKR3h5ZS1MZ1VCU2w1aG9TNS1hLW9HS1FsWG96RTZsaWxhcF9fV1VHWGpHYlVfNEYwdDg?oc=5",
+      "title": "Scientists Created 22 Virtual Universes To Test AI’s Scientific Abilities - SciTechDaily",
+      "description": "Scientists Created 22 Virtual Universes To Test AI’s Scientific Abilities&nbsp;&nbsp;SciTechDaily",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGE5UExCN0xmY3UyUFZNTmV4eXpCbFYxU0pnSGM5NXB2bDl1OGlXbURUaG1RUVk5dlRaNjI1Y3I5QndndUY5eGl2Rkd0amRubk5yN1JKdFphSlRxN0lCdVk0Zml0aDdSd3NtU2lKR3h5ZS1MZ1VCU2w1aG9TNS1hLW9HS1FsWG96RTZsaWxhcF9fV1VHWGpHYlVfNEYwdDg?oc=5",
       "source": "Google News",
       "topic": "ai",
       "topicLabel": "AI",
-      "publishedAt": "2026-12-26T00:38:48.000Z"
+      "publishedAt": "2026-12-26T21:51:15.000Z"
     },
     {
-      "id": "ai-https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZldtZkJiNWxCckxWVm0xbmtFMlF3d3dEaGdYWmFtanhnRmpNMEplNnlLa0o3cVRSaGE0N2NpSEJ1WWZmdW9BOVBUc1ktNGk1ZjdkS2ExNWx0N1I4ODdTU1pGVkp2aDJEdVhnSGt3elUyYXFTLWZMZ1pISldIWUNGbnhZaDVJV1lBODN3bGRuRDZmbzAwN2FNR2JpYy1lVXNjQXhYSjRrMnV6cmM?oc=5",
-      "title": "Does Sony use your PS5 data to train AI? Its privacy policy allows it, with no separate opt-out - Nacionale",
-      "description": "Does Sony use your PS5 data to train AI? Its privacy policy allows it, with no separate opt-out&nbsp;&nbsp;Nacionale",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZldtZkJiNWxCckxWVm0xbmtFMlF3d3dEaGdYWmFtanhnRmpNMEplNnlLa0o3cVRSaGE0N2NpSEJ1WWZmdW9BOVBUc1ktNGk1ZjdkS2ExNWx0N1I4ODdTU1pGVkp2aDJEdVhnSGt3elUyYXFTLWZMZ1pISldIWUNGbnhZaDVJV1lBODN3bGRuRDZmbzAwN2FNR2JpYy1lVXNjQXhYSjRrMnV6cmM?oc=5",
+      "id": "ai-https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ29zM0FtaFQ5a25kQVdqTXJjUkdxbFlJOF9YTGtTbGNOTnJMUGxObjdESGJCMW4xb2VHZ25LaHNZb3p5UHJjSFdxS2h3Vm9HV1VQNE95Vld3aDhVNVNqZHVzY1FEaUZGUk9hN0J5dzBZYWFyS29PMTJmeWV5QU5KNkxTOUwyVU9fYV9QOFBFYUpUTkRrTFJZWk9Cd3ZQN0RvbDNOS1IwNUJNSjJmYWlvVlR2SWVZWmZUcVV2bGRJMkxGSmRlOGc?oc=5",
+      "title": "New PlayStation Privacy Policy lets Sony train AI on personal data, with no opt-out - Notebookcheck",
+      "description": "New PlayStation Privacy Policy lets Sony train AI on personal data, with no opt-out&nbsp;&nbsp;Notebookcheck",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ29zM0FtaFQ5a25kQVdqTXJjUkdxbFlJOF9YTGtTbGNOTnJMUGxObjdESGJCMW4xb2VHZ25LaHNZb3p5UHJjSFdxS2h3Vm9HV1VQNE95Vld3aDhVNVNqZHVzY1FEaUZGUk9hN0J5dzBZYWFyS29PMTJmeWV5QU5KNkxTOUwyVU9fYV9QOFBFYUpUTkRrTFJZWk9Cd3ZQN0RvbDNOS1IwNUJNSjJmYWlvVlR2SWVZWmZUcVV2bGRJMkxGSmRlOGc?oc=5",
       "source": "Google News",
       "topic": "ai",
       "topicLabel": "AI",
-      "publishedAt": "2026-12-25T21:46:40.000Z"
+      "publishedAt": "2026-12-26T23:41:00.000Z"
     },
     {
-      "id": "ai-https://news.google.com/rss/articles/CBMilgFBVV95cUxPN1ZNX1FMeTBHek01UElTamwyOXhHZlpnRHZSZlctRkpLemt1R2lyTW1qQldnZVFocTU0Q0ZRdExGVkxqWjlHSU85LWpBTFk0QmFtYm9ZYXU0TlpZVW05SEdCemhTMWtreTYxYjN4THQzTnZ3Skhmbng4Y0VlMGR1VXJhRWdaYTR0RVcwdVdCMkpmQ2N0a1HSAZoBQVVfeXFMUENqUGY2YkZjQXF0UWJwX0dkeVYwTWthMGxTWTNfU0JxZmFVR09jTWRVU2RfaEViZkE1YVN5c2puQkQ5QzVjNHluZGlqQ1pCWHpra2lGSHIxR2o0Ynlha19Pc3ZHcUIyVlJ6UUgtUzNFTlg0RnN5RlkyeEg0ZF8yZWE0SWF3eUZwZnFsLUtwaE9RWXhhMzN2SU4xQQ?oc=5",
-      "title": "Influence of GenAI on Education: An Innovation or Disruption! - Daily Excelsior",
-      "description": "Influence of GenAI on Education: An Innovation or Disruption!&nbsp;&nbsp;Daily Excelsior",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN1ZNX1FMeTBHek01UElTamwyOXhHZlpnRHZSZlctRkpLemt1R2lyTW1qQldnZVFocTU0Q0ZRdExGVkxqWjlHSU85LWpBTFk0QmFtYm9ZYXU0TlpZVW05SEdCemhTMWtreTYxYjN4THQzTnZ3Skhmbng4Y0VlMGR1VXJhRWdaYTR0RVcwdVdCMkpmQ2N0a1HSAZoBQVVfeXFMUENqUGY2YkZjQXF0UWJwX0dkeVYwTWthMGxTWTNfU0JxZmFVR09jTWRVU2RfaEViZkE1YVN5c2puQkQ5QzVjNHluZGlqQ1pCWHpra2lGSHIxR2o0Ynlha19Pc3ZHcUIyVlJ6UUgtUzNFTlg0RnN5RlkyeEg0ZF8yZWE0SWF3eUZwZnFsLUtwaE9RWXhhMzN2SU4xQQ?oc=5",
+      "id": "ai-https://news.google.com/rss/articles/CBMif0FVX3lxTFBnVlJmeGZ0TFIxYkxCT0YzWnI2bjZYak1KdzlJb3lVNnFVLTREX0xOSWNCb3VtcUJDWkExY29JZ2R4LUVpMnJMQ3F1SXRNcmVaQVpzbnIzSjFuNjFJSl9kTjhDalRjQ0ZoblBEb3QyRFp3bEFJR005d05XOUhLNm8?oc=5",
+      "title": "AI Q&A Part 1: Artificial intelligence history, definitions and uses - cnhinews.com",
+      "description": "AI Q&A Part 1: Artificial intelligence history, definitions and uses&nbsp;&nbsp;cnhinews.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnVlJmeGZ0TFIxYkxCT0YzWnI2bjZYak1KdzlJb3lVNnFVLTREX0xOSWNCb3VtcUJDWkExY29JZ2R4LUVpMnJMQ3F1SXRNcmVaQVpzbnIzSjFuNjFJSl9kTjhDalRjQ0ZoblBEb3QyRFp3bEFJR005d05XOUhLNm8?oc=5",
       "source": "Google News",
       "topic": "ai",
       "topicLabel": "AI",
-      "publishedAt": "2026-12-25T22:30:25.000Z"
+      "publishedAt": "2026-12-26T11:00:00.000Z"
     },
     {
-      "id": "ai-https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdXc2VHhnLVdUWXBzdl9Jazc3VHZWNFMxTWNDMTU4ZUUyYmxaTjh6M2NsaVMyTE1LLU9XVzNUX3NxYzNhV25QTGtpMWVsTDVWTXlzNDJ6SnlRNm1SN3JvcEMxOE5pNlVFX3BCUXNpTVM5MWR6ZVA5a2piV2M1c0ppVnRGTUZaRlc4S0VaR0VPNWpxS0Y1ZWQ5NWJoTkpqbXIxWVVfdFR6aXIweElTQXcwVFpsUjYxYkJGZkg5STJrbV9GZHhwZTUyNTNkSzlFcktJTXJJZEhFOTdGOHV4WW9pV196Rm9jOEVGakRGeA?oc=5",
-      "title": "So Are We Doomed Or Not? Tech Billionaires Are Split On The Future Of AI - Forbes Middle East",
-      "description": "So Are We Doomed Or Not? Tech Billionaires Are Split On The Future Of AI&nbsp;&nbsp;Forbes Middle East",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdXc2VHhnLVdUWXBzdl9Jazc3VHZWNFMxTWNDMTU4ZUUyYmxaTjh6M2NsaVMyTE1LLU9XVzNUX3NxYzNhV25QTGtpMWVsTDVWTXlzNDJ6SnlRNm1SN3JvcEMxOE5pNlVFX3BCUXNpTVM5MWR6ZVA5a2piV2M1c0ppVnRGTUZaRlc4S0VaR0VPNWpxS0Y1ZWQ5NWJoTkpqbXIxWVVfdFR6aXIweElTQXcwVFpsUjYxYkJGZkg5STJrbV9GZHhwZTUyNTNkSzlFcktJTXJJZEhFOTdGOHV4WW9pV196Rm9jOEVGakRGeA?oc=5",
+      "id": "ai-https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRWJzMG5PaTItREkzU1pwQ21nSEgwQ2VmcGxLLU5oeE9Nb0dqMGhOVEZBVVBfZm44d0tYMTZ6OHQwV0x2SEtNa3JPMHlBSVJyZ3FxVDJsSUNzbVhTTmNvZnFrb25VM2pSZHVwbmFtclk5eHYtN0x1OF9RLXE2TnJTM19EcUNwd2xIN1ozRzdIWXJlLS1jMUp5VzR5SVVtcVkxaElZM2dsc3VTa0VrbnRHWUYzZlU2d19QbmZrNXlZRDU3NGFMVFJHSW9jZG02VEhwV3ZSSExHSXQ0QzTSAeABQVVfeXFMT3NLcFRvaHFneV8xbDNCZ0w0a0tUU19zdzdveWk4eVFPQ3FRejVVM21ObklGb0JLdWhlM0dmNXlqd25OY1Ffd2VfbHd6dFZlQmZ5ZkpqY1RCOGNBZklpanBEVnRKRDJxMTdaaTJxdUtoZ1FIWnluSXAzamN4RDY4V3hSRU1yVlZPelVOYjhzUG5la3NKVmpxWVBtMngyMjE5MWtxVWpjYXFXVzJoSXoyd0p3WVdYN3paVHlLSWZiNDV1c1hkWTE0cXR6WWVJVFQ2akRMNjNwdWNkU0VUaVVhUjU?oc=5",
+      "title": "India's IT fresher hiring faces squeeze as AI reshapes campus recruitment - ET Education",
+      "description": "India's IT fresher hiring faces squeeze as AI reshapes campus recruitment&nbsp;&nbsp;ET Education",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRWJzMG5PaTItREkzU1pwQ21nSEgwQ2VmcGxLLU5oeE9Nb0dqMGhOVEZBVVBfZm44d0tYMTZ6OHQwV0x2SEtNa3JPMHlBSVJyZ3FxVDJsSUNzbVhTTmNvZnFrb25VM2pSZHVwbmFtclk5eHYtN0x1OF9RLXE2TnJTM19EcUNwd2xIN1ozRzdIWXJlLS1jMUp5VzR5SVVtcVkxaElZM2dsc3VTa0VrbnRHWUYzZlU2d19QbmZrNXlZRDU3NGFMVFJHSW9jZG02VEhwV3ZSSExHSXQ0QzTSAeABQVVfeXFMT3NLcFRvaHFneV8xbDNCZ0w0a0tUU19zdzdveWk4eVFPQ3FRejVVM21ObklGb0JLdWhlM0dmNXlqd25OY1Ffd2VfbHd6dFZlQmZ5ZkpqY1RCOGNBZklpanBEVnRKRDJxMTdaaTJxdUtoZ1FIWnluSXAzamN4RDY4V3hSRU1yVlZPelVOYjhzUG5la3NKVmpxWVBtMngyMjE5MWtxVWpjYXFXVzJoSXoyd0p3WVdYN3paVHlLSWZiNDV1c1hkWTE0cXR6WWVJVFQ2akRMNjNwdWNkU0VUaVVhUjU?oc=5",
       "source": "Google News",
       "topic": "ai",
       "topicLabel": "AI",
-      "publishedAt": "2026-12-25T16:54:56.000Z"
+      "publishedAt": "2026-12-27T00:37:47.000Z"
     },
     {
-      "id": "ai-https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcGcyMVEzUXE2Sl9yQVlhRlhuLXpQT01aUFY3NVZabGN2TUU2akszSVg3RDFUQTQ0dEN4SEtEb1NFTDZTMVI0cVFZN0NNbEJZVmxOcWhTN0NyczhhTnBIdFZvS212cWJVLV9fZW1pcEdIRzFLdWJkbnZyTmEzS2FBVm9RUlp3WGlYZVFfbUNYTGtBTERobWVrc05OZTlJWDJZWmJvTlBUWVp1d0txcnhWRmhHWFN1SVlqT0x6MlBXSW9fb3JVU243b1B2R2pGbGxZVXdPRENNMFpIeGxKT3A1SXpFUnZlandyb0Q5d25XNDFHY3M?oc=5",
-      "title": "AI Q&A Part 1: Artificial intelligence history, definitions and uses - thedailystar.com",
-      "description": "AI Q&A Part 1: Artificial intelligence history, definitions and uses&nbsp;&nbsp;thedailystar.com",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcGcyMVEzUXE2Sl9yQVlhRlhuLXpQT01aUFY3NVZabGN2TUU2akszSVg3RDFUQTQ0dEN4SEtEb1NFTDZTMVI0cVFZN0NNbEJZVmxOcWhTN0NyczhhTnBIdFZvS212cWJVLV9fZW1pcEdIRzFLdWJkbnZyTmEzS2FBVm9RUlp3WGlYZVFfbUNYTGtBTERobWVrc05OZTlJWDJZWmJvTlBUWVp1d0txcnhWRmhHWFN1SVlqT0x6MlBXSW9fb3JVU243b1B2R2pGbGxZVXdPRENNMFpIeGxKT3A1SXpFUnZlandyb0Q5d25XNDFHY3M?oc=5",
+      "id": "ai-https://news.google.com/rss/articles/CBMirgFBVV95cUxNanB3cFhSRlM2cm5DVUF6VVFMYzNwbmdRN2NHbUtPWEsxMTBHVUlmV0VHU3RxTUJ5a2g0dFIyX3FUbDZzb0wyWnp4OFpwVVB2QUhIS2VVR0drTV81SnQ4amJxZ2RsS1NEU24xVzNSSUFmSzAwZkFhd21jbDFnMWZnT0lLY0pVSGRBWm1rQVRYWG9HM19ROEZsMDV4YmdWb1RiQUJTTk5vYW4xTlg3ekE?oc=5",
+      "title": "Andhra CM approves India’s first dedicated Quantum, AI university campus in Amaravati - DD News",
+      "description": "Andhra CM approves India’s first dedicated Quantum, AI university campus in Amaravati&nbsp;&nbsp;DD News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNanB3cFhSRlM2cm5DVUF6VVFMYzNwbmdRN2NHbUtPWEsxMTBHVUlmV0VHU3RxTUJ5a2g0dFIyX3FUbDZzb0wyWnp4OFpwVVB2QUhIS2VVR0drTV81SnQ4amJxZ2RsS1NEU24xVzNSSUFmSzAwZkFhd21jbDFnMWZnT0lLY0pVSGRBWm1rQVRYWG9HM19ROEZsMDV4YmdWb1RiQUJTTk5vYW4xTlg3ekE?oc=5",
       "source": "Google News",
       "topic": "ai",
       "topicLabel": "AI",
-      "publishedAt": "2026-12-25T23:00:00.000Z"
+      "publishedAt": "2026-12-26T19:35:35.000Z"
     },
     {
-      "id": "tech-https://www.coryzue.com/writing/the-end-of-an-era/",
-      "title": "Goodbye, Indie Hacking",
-      "description": "Article URL: https://www.coryzue.com/writing/the-end-of-an-era/\nComments URL: https://news.ycombinator.com/item?id=51057482\nPoints: 54\n# Comments: 29",
-      "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+      "id": "tech-https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "title": "Europe builds world-class EVs – but will Americans pay the price?",
+      "description": "Article URL: https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs\nComments URL: https://news.ycombinator.com/item?id=51070619\nPoints: 15\n# Comments: 1",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-26T04:40:48.000Z"
+      "publishedAt": "2026-12-27T05:12:31.000Z"
     },
     {
-      "id": "tech-https://github.com/rysana-os/ftlc",
-      "title": "FTLC is a _fast_ C and C++ compiler",
-      "description": "Article URL: https://github.com/rysana-os/ftlc\nComments URL: https://news.ycombinator.com/item?id=51056627\nPoints: 12\n# Comments: 3",
-      "url": "https://github.com/rysana-os/ftlc",
+      "id": "tech-https://tianxingwu.github.io/pages/WorldFlow/",
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "description": "Article URL: https://tianxingwu.github.io/pages/WorldFlow/\nComments URL: https://news.ycombinator.com/item?id=51070392\nPoints: 19\n# Comments: 2",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-26T02:35:56.000Z"
+      "publishedAt": "2026-12-27T04:36:46.000Z"
     },
     {
-      "id": "tech-https://mindstalk.net/vinge/vinge-sing.html",
-      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
-      "description": "Article URL: https://mindstalk.net/vinge/vinge-sing.html\nComments URL: https://news.ycombinator.com/item?id=51056536\nPoints: 31\n# Comments: 8",
-      "url": "https://mindstalk.net/vinge/vinge-sing.html",
+      "id": "tech-https://jeremycai.com/writing/new-model-decay",
+      "title": "New Model Decay",
+      "description": "Article URL: https://jeremycai.com/writing/new-model-decay\nComments URL: https://news.ycombinator.com/item?id=51070318\nPoints: 29\n# Comments: 24",
+      "url": "https://jeremycai.com/writing/new-model-decay",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-26T02:23:44.000Z"
+      "publishedAt": "2026-12-27T04:25:33.000Z"
     },
     {
-      "id": "tech-https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-      "title": "In-browser STM32 bare metal Arduino-like IDE",
-      "description": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/\nComments URL: https://news.ycombinator.com/item?id=51056331\nPoints: 28\n# Comments: 2",
-      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "id": "tech-https://osaidefense.org/",
+      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "description": "Article URL: https://osaidefense.org/\nComments URL: https://news.ycombinator.com/item?id=51070257\nPoints: 24\n# Comments: 1",
+      "url": "https://osaidefense.org/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-26T01:53:14.000Z"
+      "publishedAt": "2026-12-27T04:16:32.000Z"
     },
     {
-      "id": "tech-https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "title": "Thin NbP wires outperform copper in computer chips",
-      "description": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/\nComments URL: https://news.ycombinator.com/item?id=51055742\nPoints: 51\n# Comments: 31",
-      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "id": "tech-https://github.com/ghassan-gaidi/parrot",
+      "title": "Parrot – Find tests that pass without testing anything",
+      "description": "Article URL: https://github.com/ghassan-gaidi/parrot\nComments URL: https://news.ycombinator.com/item?id=51070233\nPoints: 13\n# Comments: 1",
+      "url": "https://github.com/ghassan-gaidi/parrot",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-26T00:39:14.000Z"
+      "publishedAt": "2026-12-27T04:11:48.000Z"
     },
     {
-      "id": "tech-https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-      "title": "Dolphin Progress Release 2612",
-      "description": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/\nComments URL: https://news.ycombinator.com/item?id=51055724\nPoints: 89\n# Comments: 20",
-      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "id": "tech-https://dither-lang.netlify.app/",
+      "title": "Dither is a programming language for creative coding",
+      "description": "Article URL: https://dither-lang.netlify.app/\nComments URL: https://news.ycombinator.com/item?id=51070142\nPoints: 30\n# Comments: 2",
+      "url": "https://dither-lang.netlify.app/",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-26T00:37:41.000Z"
+      "publishedAt": "2026-12-27T03:57:34.000Z"
     },
     {
-      "id": "tech-https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-      "title": "Hardening Neural Networks for Space",
-      "description": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/\nComments URL: https://news.ycombinator.com/item?id=51055548\nPoints: 27\n# Comments: 4",
-      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "id": "tech-https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
+      "description": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and\nComments URL: https://news.ycombinator.com/item?id=51070087\nPoints: 27\n# Comments: 22",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-26T00:19:57.000Z"
+      "publishedAt": "2026-12-27T03:47:52.000Z"
     },
     {
-      "id": "tech-https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "title": "Evil Attractor States in LLMs",
-      "description": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms\nComments URL: https://news.ycombinator.com/item?id=51054983\nPoints: 157\n# Comments: 101",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "id": "tech-https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf",
+      "title": "Screen refresh led engineer to open wrong valve in $95M Shell explosion [pdf]",
+      "description": "Article URL: https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf\nComments URL: https://news.ycombinator.com/item?id=51069721\nPoints: 18\n# Comments: 5",
+      "url": "https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf",
       "source": "Hacker News",
       "topic": "tech",
       "topicLabel": "Tech",
-      "publishedAt": "2026-12-25T23:17:07.000Z"
+      "publishedAt": "2026-12-27T02:56:20.000Z"
+    },
+    {
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMipwFBVV95cUxPYnhZYlNrdjFQZ1hiNmJOTWdYX1h3QWozeXpDQzVBRHVtVEEzN19DbXliZDdUb1ZXRzZpM2FUWEdMeVVZb1lGYTJlQndxLXFVdThzbE9adDg0cElpOTdpVGhQZDlqSUpwTERBZ1BQWGdhVVppYm1Td291VnhsMmNWVndkVGRsUlVtcG9TM21QSzgwa1RZengwYTBWakszcFp4UmhDVXZlbw?oc=5",
+      "title": "Delhi High Court stops DDA from taking over library for Ladakh LG’s camp office - Goa Chronicle",
+      "description": "Delhi High Court stops DDA from taking over library for Ladakh LG’s camp office&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYnhZYlNrdjFQZ1hiNmJOTWdYX1h3QWozeXpDQzVBRHVtVEEzN19DbXliZDdUb1ZXRzZpM2FUWEdMeVVZb1lGYTJlQndxLXFVdThzbE9adDg0cElpOTdpVGhQZDlqSUpwTERBZ1BQWGdhVVppYm1Td291VnhsMmNWVndkVGRsUlVtcG9TM21QSzgwa1RZengwYTBWakszcFp4UmhDVXZlbw?oc=5",
+      "source": "Google News",
+      "topic": "current-affairs",
+      "topicLabel": "Current Affairs",
+      "publishedAt": "2026-12-27T06:04:33.000Z"
+    },
+    {
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTzJPeFVsdVBPcGp1S0RYZlFGYndOMlVGTWk1cHlEQWc5UlJOS0pSZkVtdXYxNVFxTWJ3SEpZTDh0WHRJMTh3NlUzQ2tHTi10NXBIZWo0SnVrd1JRSmxsNWxNWERtQWQwUWQ0alJ4RENRYkg3TmNEZEFvQ2RHR0lvV3VjRUFlek1UUjhYZS1mM2dIMjF5NE1QbUtTbVZxMG9lTENjN1dJbTJLdVVDQnZlaVlGZ2RkNDBkVjFZalRVWkw?oc=5",
+      "title": "President gives assent to law extending protection for unauthorised structures in Delhi till 2030 - Goa Chronicle",
+      "description": "President gives assent to law extending protection for unauthorised structures in Delhi till 2030&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTzJPeFVsdVBPcGp1S0RYZlFGYndOMlVGTWk1cHlEQWc5UlJOS0pSZkVtdXYxNVFxTWJ3SEpZTDh0WHRJMTh3NlUzQ2tHTi10NXBIZWo0SnVrd1JRSmxsNWxNWERtQWQwUWQ0alJ4RENRYkg3TmNEZEFvQ2RHR0lvV3VjRUFlek1UUjhYZS1mM2dIMjF5NE1QbUtTbVZxMG9lTENjN1dJbTJLdVVDQnZlaVlGZ2RkNDBkVjFZalRVWkw?oc=5",
+      "source": "Google News",
+      "topic": "current-affairs",
+      "topicLabel": "Current Affairs",
+      "publishedAt": "2026-12-27T06:01:34.000Z"
+    },
+    {
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMiswFBVV95cUxNOURsQkRWTGVKbTd4TDJvR0VzenhDWldBc1U1VWpzVzVGV0pUMW9WY1lLWDdaRk4zbDZlMTByQUR3bDdJT0x5VFZ0LVIyazM1dVpDMmZOZTdqSWczQ1ktRjNxRGRZelJOeU9zZWtFQUVIUnhYcHBoOXZoVXBucllpbTdYTVppX2pNUDdFUG5YQlZyX1lCWHdaWnIyR0t3N0tJZkdNOHNUZ0pxUGF1QjZjMHdjNA?oc=5",
+      "title": "Erigaisi, Praggnanandhaa suffer defeats on opening day of World Rapid Chess Championship - Goa Chronicle",
+      "description": "Erigaisi, Praggnanandhaa suffer defeats on opening day of World Rapid Chess Championship&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOURsQkRWTGVKbTd4TDJvR0VzenhDWldBc1U1VWpzVzVGV0pUMW9WY1lLWDdaRk4zbDZlMTByQUR3bDdJT0x5VFZ0LVIyazM1dVpDMmZOZTdqSWczQ1ktRjNxRGRZelJOeU9zZWtFQUVIUnhYcHBoOXZoVXBucllpbTdYTVppX2pNUDdFUG5YQlZyX1lCWHdaWnIyR0t3N0tJZkdNOHNUZ0pxUGF1QjZjMHdjNA?oc=5",
+      "source": "Google News",
+      "topic": "current-affairs",
+      "topicLabel": "Current Affairs",
+      "publishedAt": "2026-12-27T06:04:41.000Z"
+    },
+    {
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcGRabF95cENnZjVLcjhXeGYzSmc1VzZuOGhnZ2xFb3RMM1dZb2txNzFYQUItNWxraDJDV0JqMlljM1NLVVNKMFRDX2F5dndGWWFuMmRKSFJJenkwam5OUi01d18xY0xJbEMwYlhVdlhEa25QeWpESVF1UFlEdlFxTHBxbXBFTWNhWl9fQ255S000ekJGQ1BwaGdGdjlGaGVhN1R3VXNvYmhMcnc?oc=5",
+      "title": "Delhi High Court fines lawyer Rs 10,000 for filing AI-drafted petition with errors - Goa Chronicle",
+      "description": "Delhi High Court fines lawyer Rs 10,000 for filing AI-drafted petition with errors&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcGRabF95cENnZjVLcjhXeGYzSmc1VzZuOGhnZ2xFb3RMM1dZb2txNzFYQUItNWxraDJDV0JqMlljM1NLVVNKMFRDX2F5dndGWWFuMmRKSFJJenkwam5OUi01d18xY0xJbEMwYlhVdlhEa25QeWpESVF1UFlEdlFxTHBxbXBFTWNhWl9fQ255S000ekJGQ1BwaGdGdjlGaGVhN1R3VXNvYmhMcnc?oc=5",
+      "source": "Google News",
+      "topic": "current-affairs",
+      "topicLabel": "Current Affairs",
+      "publishedAt": "2026-12-27T06:02:49.000Z"
+    },
+    {
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMixwFBVV95cUxPZzVKZVdnTkhFVGtZYmNJYmhBQ1ExR2c3MTFmVE1QYVJFQnRrUE45VEtTbm1FUThkQmNzMndIbl96RTV4UktCZDlvdHdWTVdYWmNDRnZicms3bEIxekl1TTEwZzIwODgxeDg5WkVxY2M5eEtCWmFjV2ZIYXRac3c1cEx1Zl9saHd2LVYzZzVoTHp5THhqWEJXTHBXSUphNTRqdWJJVC1fdURuY3lrS3h5NjYtLUgta21jM0pkWXVSSm95aGVJRTBF?oc=5",
+      "title": "Srinagar records heaviest single-day snowfall in over a decade as Kashmir stays cut off for second day - Goa Chronicle",
+      "description": "Srinagar records heaviest single-day snowfall in over a decade as Kashmir stays cut off for second day&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZzVKZVdnTkhFVGtZYmNJYmhBQ1ExR2c3MTFmVE1QYVJFQnRrUE45VEtTbm1FUThkQmNzMndIbl96RTV4UktCZDlvdHdWTVdYWmNDRnZicms3bEIxekl1TTEwZzIwODgxeDg5WkVxY2M5eEtCWmFjV2ZIYXRac3c1cEx1Zl9saHd2LVYzZzVoTHp5THhqWEJXTHBXSUphNTRqdWJJVC1fdURuY3lrS3h5NjYtLUgta21jM0pkWXVSSm95aGVJRTBF?oc=5",
+      "source": "Google News",
+      "topic": "current-affairs",
+      "topicLabel": "Current Affairs",
+      "publishedAt": "2026-12-27T06:00:46.000Z"
+    },
+    {
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVnFrRkVqM3VpbUZweGM3VktNZ3BsLU01dkFzUmpsRF9ENzZhT0pxQXdKM203VE1ta1l1VEJhOWhXRTd4TUR0SFJYbkpKRWtKSXl5RjZ6czc3M1I0djJVb0Z6VW9WY1MyQnhsRTFPc0Zwd04xVGVqX1ZoLWdjNWhPSmJmQ290R3VNTm1LdDZGeXlWMjczaGJKY3RtZTFKV2dJN3lqZ1FNQzhCOFpPTUdJQW9wN3VoZTBQSzdKNTJpcURBWllLOXlqSQ?oc=5",
+      "title": "Nine Tirupati pilgrims, including two children, killed as SUV hits divider on Bengaluru-Mysuru Expressway - Goa Chronicle",
+      "description": "Nine Tirupati pilgrims, including two children, killed as SUV hits divider on Bengaluru-Mysuru Expressway&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVnFrRkVqM3VpbUZweGM3VktNZ3BsLU01dkFzUmpsRF9ENzZhT0pxQXdKM203VE1ta1l1VEJhOWhXRTd4TUR0SFJYbkpKRWtKSXl5RjZ6czc3M1I0djJVb0Z6VW9WY1MyQnhsRTFPc0Zwd04xVGVqX1ZoLWdjNWhPSmJmQ290R3VNTm1LdDZGeXlWMjczaGJKY3RtZTFKV2dJN3lqZ1FNQzhCOFpPTUdJQW9wN3VoZTBQSzdKNTJpcURBWllLOXlqSQ?oc=5",
+      "source": "Google News",
+      "topic": "current-affairs",
+      "topicLabel": "Current Affairs",
+      "publishedAt": "2026-12-27T05:59:37.000Z"
+    },
+    {
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMixAFBVV95cUxOU25QSm53b0s2aFpneUlNYjlKdXVpa2RYeTRsUXBPQ09WNlI3cnVLRm95SXQzdVZtai1QV2UzSXpWajVtNl9hdERWdkpuTk4tR3hhX2hFb1BSSVdac1NPRjFCdmN0Y3lpTEtNUU5ZZFdRdDE4SjBQZG9McE1sc0dfa0xtaVFuWVR5c0hGVUtzUFJHTkc4MlpmR0NrQ2hjS0pZMVU5M2oteFU5UlBPRVRRTWc0ck94cXR1MGFHb1RZV0Y1aGlj?oc=5",
+      "title": "Centre to bring Bill for separate safety regime for bullet trains, NIA powers to probe train wrecking - Goa Chronicle",
+      "description": "Centre to bring Bill for separate safety regime for bullet trains, NIA powers to probe train wrecking&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU25QSm53b0s2aFpneUlNYjlKdXVpa2RYeTRsUXBPQ09WNlI3cnVLRm95SXQzdVZtai1QV2UzSXpWajVtNl9hdERWdkpuTk4tR3hhX2hFb1BSSVdac1NPRjFCdmN0Y3lpTEtNUU5ZZFdRdDE4SjBQZG9McE1sc0dfa0xtaVFuWVR5c0hGVUtzUFJHTkc4MlpmR0NrQ2hjS0pZMVU5M2oteFU5UlBPRVRRTWc0ck94cXR1MGFHb1RZV0Y1aGlj?oc=5",
+      "source": "Google News",
+      "topic": "current-affairs",
+      "topicLabel": "Current Affairs",
+      "publishedAt": "2026-12-27T02:44:22.000Z"
+    },
+    {
+      "id": "current-affairs-https://news.google.com/rss/articles/CBMioAFBVV95cUxNV2g4Q0RNZ0gzZEVNXzAzaFBaLWg2dEtxSHg3UmRIRldEb09UMU5iaWNGZXZMR2UzUjlhT2tsbnFsLW14bk5MdGxOek9ZSUZQZ3pQTE4yendIZWpRb1FBWmZsWEtBZktXV193SE5QeEpzdklxclJxcHpkdjBvUEkwNE45V2JzS29BanU3QlZvaUJpYTVwenh6VVhqWGUyWVRI?oc=5",
+      "title": "Modi’s three trade deals in eight days astonished the world, says Amit Shah - Goa Chronicle",
+      "description": "Modi’s three trade deals in eight days astonished the world, says Amit Shah&nbsp;&nbsp;Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV2g4Q0RNZ0gzZEVNXzAzaFBaLWg2dEtxSHg3UmRIRldEb09UMU5iaWNGZXZMR2UzUjlhT2tsbnFsLW14bk5MdGxOek9ZSUZQZ3pQTE4yendIZWpRb1FBWmZsWEtBZktXV193SE5QeEpzdklxclJxcHpkdjBvUEkwNE45V2JzS29BanU3QlZvaUJpYTVwenh6VVhqWGUyWVRI?oc=5",
+      "source": "Google News",
+      "topic": "current-affairs",
+      "topicLabel": "Current Affairs",
+      "publishedAt": "2026-12-26T19:13:17.000Z"
     }
   ]
 }
